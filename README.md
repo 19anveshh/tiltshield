@@ -12,7 +12,7 @@
 
 ```mermaid
 flowchart LR
-    Order["Pre-Trade OrderRequest"] --> Feat["Deterministic Risk Features"]
+    UI["Dark OLED Terminal UI (frontend/)"] -->|"FastAPI REST"| Feat["Deterministic Risk Features"]
     Feat --> Coach["TiltShieldCoach (agent/coach.py)"]
     Coach -->|"1. arecall(query, tags)"| HS["Hindsight Cloud + LocalMemoryMirror"]
     Coach -->|"2. areflect(profile, directives)"| HS
@@ -27,7 +27,7 @@ flowchart LR
 
 ---
 
-## Core Capabilities Implemented (Phases 1–3)
+## Core Capabilities (Complete Architecture)
 
 1. **Deterministic Market Simulator & 3 Trader Personas (`sim/`):**
    - Synthetic 5-minute intraday OHLCV candles (`seed=42`, `75` trading days): `data/prices/banknifty_5m.csv` (`5,625` bars) and `data/prices/solusdt_5m.csv` (`21,600` bars), plus candle-walked counterfactuals with normal stops (`-1.0R` to `-1.15R`) vs stop-removal bleeds (`-2.1R` to `-3.4R`).
@@ -46,6 +46,11 @@ flowchart LR
 
 4. **3-Way Scientific Evaluation Harness (`eval/`):**
    - Fair side-by-side comparison across `No Memory`, `Naive TF-IDF RAG (ngram_range=(1, 2))`, and `Hindsight Memory` across `0 / 5 / 20 / 60` days and `3` seeds (`[42, 43, 44]`).
+
+5. **FastAPI Backend, Binance Futures Client & Dark OLED Terminal UI (`backend/`, `frontend/`):**
+   - Async REST backend (`/api/health`, `/api/personas`, `/api/presets`, `/api/market/ticker`, `/api/firewall/check`, `/api/firewall/split-check`, `/api/firewall/outcome`, `/api/memory/{persona_id}`, `/api/eval/results`, `/api/config/offline`).
+   - Live Binance Futures public `SOLUSDT` ticker + optional HMAC-SHA256 Testnet order routing with automatic 5m candle fallback.
+   - Five-view Dark OLED terminal UI (`#080B10`) featuring Split-Screen `Day 1 vs Day 60` verdicts, interactive SVG Risk Dial, live post-trade `aretain()` feedback loop, Hindsight Memory Inspector, Arjun Belief Revision chart, interactive Plotly.js Learning Curves, and Intervention Ledger.
 
 ---
 
@@ -86,8 +91,11 @@ python -m sim.generate_data
 # 3. Run 3-way offline benchmark & regenerate high-DPI PNG charts
 python -m eval.run_eval --offline
 
-# 4. Run automated verification suite (21 tests across sim, guards, coach, and eval)
+# 4. Run full automated verification suite (sim, guards, eval, FastAPI API)
 pytest -v
+
+# 5. Launch Dark OLED Terminal UI
+uvicorn backend.main:app --host 127.0.0.1 --port 8000
 
 # Optional: Seed Hindsight Cloud banks with consolidation
 python -m memory.load_history --all --wait-consolidation
@@ -107,8 +115,10 @@ tiltshield/
 │   ├── prices/           # Deterministic BANKNIFTY & SOLUSDT 5m candles
 │   ├── generated/        # 60d trader JSONs & held_out_eval_points.json
 │   └── memory_mirror/    # Deterministic offline fallback mirror JSONs
-├── tests/                # test_sim.py, test_guards.py, test_eval.py (21 passing tests)
-├── backend/              # FastAPI API & Dark OLED Terminal UI (Phase 4 roadmap)
+├── tests/                # test_sim.py, test_guards.py, test_eval.py, test_api.py
+├── backend/              # Binance exchange/testnet client & FastAPI backend
+├── frontend/             # Dark OLED Terminal UI + interactive Plotly.js charts
+├── docs/                 # how_hindsight_is_used.md, architecture.md, demo_script.md
 ├── PLAN.md               # Master hackathon engineering specification
 ├── requirements.txt
 └── .env.example
@@ -116,6 +126,7 @@ tiltshield/
 
 ---
 
-## Roadmap (Phase 4)
-- FastAPI backend (`backend/exchange_client.py`, `backend/main.py`) with live Binance Futures ticker + split-screen `Day 1 vs Day 60` check & real-time override retain.
-- Dark OLED web terminal (`frontend/`) + interactive Plotly.js views + `tests/test_api.py` & Band AI documentation (`docs/`).
+## Deep-Dive Documentation
+- [How Hindsight Powers TiltShield](docs/how_hindsight_is_used.md)
+- [System Architecture & Resilience Guards](docs/architecture.md)
+- [60-Second Stage Demo Script & Judge Q&A](docs/demo_script.md)
