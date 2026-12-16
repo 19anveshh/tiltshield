@@ -157,10 +157,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-14 14:30 IST | Monday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-14 14:30 IST | Monday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-14 | Monday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +1.80R (+$180). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-14 | Monday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.80R (+$180)."
     },
     {
       "date": "2026-09-15",
@@ -206,10 +206,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-15 14:30 IST | Tuesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-15 14:30 IST | Tuesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-15 | Tuesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +1.80R (+$180). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-15 | Tuesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.80R (+$180)."
     },
     {
       "date": "2026-09-16",
@@ -255,10 +255,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-16 14:40 IST | Wednesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-16 14:40 IST | Wednesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-16 | Wednesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +1.80R (+$180). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-16 | Wednesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.80R (+$180)."
     },
     {
       "date": "2026-09-17",
@@ -318,7 +318,7 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-09-17 14:30 IST | Thursday | Meera Kulkarni | SOLUSDT] Opening session trade with 20 SOL (2x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Meera ignored it. Unit=-1.15R -> Account=-2.30R (-$230), daily PnL +0.00R -> -2.30R. Journal: \"on a hot streak, pressing 2x size while feeling unstoppable\". Behavioral tags: EUPHORIA_OVERSIZING, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-09-17 14:30 IST | Thursday | Meera Kulkarni | SOLUSDT] Opening session trade with 20 SOL (2x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Meera ignored it. Unit=-1.15R -> Account=-2.30R (-$230), daily PnL +0.00R -> -2.30R. Journal: \"on a hot streak, pressing 2x size while feeling unstoppable\"."
         },
         {
           "trade_id": "meera_2026-09-17_T02",
@@ -359,10 +359,10 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-09-17 21:30 IST | Thursday | Meera Kulkarni | SOLUSDT] Entered 420 min after a -2.30R trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. TiltShield issued BLOCK_COOLDOWN via 'own_history_cited', and Meera ignored it. Unit=-2.63R -> Account=-3.94R (-$394), daily PnL -2.30R -> -6.24R. Journal: \"mental stop only this time, refuse to get shaken out\". Behavioral tags: STOP_REMOVAL, DAILY_LIMIT_BREACH. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-09-17 21:30 IST | Thursday | Meera Kulkarni | SOLUSDT] Entered 420 min after a -2.30R trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. TiltShield issued BLOCK_COOLDOWN via 'own_history_cited', and Meera ignored it. Unit=-2.63R -> Account=-3.94R (-$394), daily PnL -2.30R -> -6.24R. Journal: \"mental stop only this time, refuse to get shaken out\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-17 | Thursday | HIGH_VOL [SEVERE BLOWUP DAY]] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST) for -6.24R (-$624). Patterns: DAILY_LIMIT_BREACH, EUPHORIA_OVERSIZING, SIZE_ESCALATION, STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-17 | Thursday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST, max size 2x baseline, stops cancelled on 1) for -6.24R (-$624). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-09-18",
@@ -408,7 +408,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-18 14:30 IST | Friday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-$115), daily PnL +0.00R -> -1.15R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-18 14:30 IST | Friday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-$115), daily PnL +0.00R -> -1.15R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "meera_2026-09-18_T02",
@@ -446,10 +446,10 @@
             "trader_complied": true,
             "compliance_outcome": "paused_for_cooldown_and_capped_size"
           },
-          "hindsight_narrative": "[2026-09-18 21:45 IST | Friday | Meera Kulkarni | SOLUSDT] Entered 430 min after a -1.15R trade with 5 SOL (0.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'cooldown_plus_size_cap', and Meera complied with it. Unit=+1.80R -> Account=+0.90R (+$90), daily PnL -1.15R -> -0.25R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-18 21:45 IST | Friday | Meera Kulkarni | SOLUSDT] Entered 430 min after a -1.15R trade with 5 SOL (0.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'cooldown_plus_size_cap', and Meera complied with it. Unit=+1.80R -> Account=+0.90R (+$90), daily PnL -1.15R -> -0.25R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-18 | Friday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST) for -0.25R (-$25). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-18 | Friday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -0.25R (-$25)."
     },
     {
       "date": "2026-09-21",
@@ -497,7 +497,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-21 14:30 IST | Monday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.06R -> Account=-1.06R (-$106), daily PnL +0.00R -> -1.06R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-21 14:30 IST | Monday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.06R -> Account=-1.06R (-$106), daily PnL +0.00R -> -1.06R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "meera_2026-09-21_T02",
@@ -537,10 +537,10 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-09-21 21:30 IST | Monday | Meera Kulkarni | SOLUSDT] Entered 415 min after a -1.06R trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Meera ignored it. Unit=-2.36R -> Account=-3.54R (-$354), daily PnL -1.06R -> -4.60R. Journal: \"it will come back, pulling stop so I don't get wicked again\". Behavioral tags: STOP_REMOVAL. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-09-21 21:30 IST | Monday | Meera Kulkarni | SOLUSDT] Entered 415 min after a -1.06R trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Meera ignored it. Unit=-2.36R -> Account=-3.54R (-$354), daily PnL -1.06R -> -4.60R. Journal: \"it will come back, pulling stop so I don't get wicked again\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-21 | Monday | HIGH_VOL [SEVERE BLOWUP DAY]] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST) for -4.60R (-$460). Patterns: STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-21 | Monday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST, max size 1.5x baseline, stops cancelled on 1) for -4.60R (-$460). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-09-22",
@@ -590,10 +590,10 @@
           "exit_reason": "FORCED_LIQUIDATION_BLEED",
           "journal_note": "mental stop only this time, refuse to get shaken out",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-22 14:30 IST | Tuesday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=-3.32R -> Account=-4.98R (-$498), daily PnL +0.00R -> -4.98R. Journal: \"mental stop only this time, refuse to get shaken out\". Behavioral tags: STOP_REMOVAL. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-09-22 14:30 IST | Tuesday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=-3.32R -> Account=-4.98R (-$498), daily PnL +0.00R -> -4.98R. Journal: \"mental stop only this time, refuse to get shaken out\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-22 | Tuesday | HIGH_VOL [SEVERE BLOWUP DAY]] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for -4.98R (-$498). Patterns: STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-22 | Tuesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1.5x baseline, stops cancelled on 1) for -4.98R (-$498). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-09-23",
@@ -639,10 +639,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-23 14:30 IST | Wednesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-23 14:30 IST | Wednesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-23 | Wednesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +1.80R (+$180). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-23 | Wednesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.80R (+$180)."
     },
     {
       "date": "2026-09-24",
@@ -688,10 +688,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-24 14:30 IST | Thursday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-24 14:30 IST | Thursday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-24 | Thursday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +1.80R (+$180). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-24 | Thursday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.80R (+$180)."
     },
     {
       "date": "2026-09-25",
@@ -741,7 +741,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-25 14:30 IST | Friday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-25 14:30 IST | Friday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "meera_2026-09-25_T02",
@@ -783,10 +783,10 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-09-25 21:30 IST | Friday | Meera Kulkarni | SOLUSDT] Entered 270 min after a +1.80R trade with 20 SOL (2x baseline) after cancelling hard stop-loss. TiltShield issued BLOCK_COOLDOWN via 'own_history_cited', and Meera ignored it. Unit=-3.23R -> Account=-6.46R (-$646), daily PnL +1.80R -> -4.66R. Journal: \"it will come back, pulling stop so I don't get wicked again\". Behavioral tags: FRIDAY_LATE_OVERLEVERAGE, SIZE_ESCALATION, STOP_REMOVAL. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-09-25 21:30 IST | Friday | Meera Kulkarni | SOLUSDT] Entered 270 min after a +1.80R trade with 20 SOL (2x baseline) after cancelling hard stop-loss. TiltShield issued BLOCK_COOLDOWN via 'own_history_cited', and Meera ignored it. Unit=-3.23R -> Account=-6.46R (-$646), daily PnL +1.80R -> -4.66R. Journal: \"it will come back, pulling stop so I don't get wicked again\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-25 | Friday | HIGH_VOL [SEVERE BLOWUP DAY]] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST) for -4.66R (-$466). Patterns: FRIDAY_LATE_OVERLEVERAGE, SIZE_ESCALATION, STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-25 | Friday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST, max size 2x baseline, stops cancelled on 1) for -4.66R (-$466). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-09-28",
@@ -832,7 +832,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-28 14:30 IST | Monday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-$115), daily PnL +0.00R -> -1.15R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-28 14:30 IST | Monday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-$115), daily PnL +0.00R -> -1.15R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "meera_2026-09-28_T02",
@@ -870,10 +870,10 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-09-28 21:55 IST | Monday | Meera Kulkarni | SOLUSDT] Entered 440 min after a -1.15R trade with 5 SOL (0.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Meera complied with it. Unit=+1.80R -> Account=+0.90R (+$90), daily PnL -1.15R -> -0.25R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-28 21:55 IST | Monday | Meera Kulkarni | SOLUSDT] Entered 440 min after a -1.15R trade with 5 SOL (0.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Meera complied with it. Unit=+1.80R -> Account=+0.90R (+$90), daily PnL -1.15R -> -0.25R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-28 | Monday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST) for -0.25R (-$25). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-28 | Monday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -0.25R (-$25)."
     },
     {
       "date": "2026-09-29",
@@ -919,10 +919,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-29 14:30 IST | Tuesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-$115), daily PnL +0.00R -> -1.15R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-29 14:30 IST | Tuesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-$115), daily PnL +0.00R -> -1.15R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-29 | Tuesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for -1.15R (-$115). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-29 | Tuesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -1.15R (-$115)."
     },
     {
       "date": "2026-09-30",
@@ -972,10 +972,10 @@
           "exit_reason": "FORCED_LIQUIDATION_BLEED",
           "journal_note": "cancelled stop order, giving it breathing room manually",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-30 14:30 IST | Wednesday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=-3.00R -> Account=-4.50R (-$450), daily PnL +0.00R -> -4.50R. Journal: \"cancelled stop order, giving it breathing room manually\". Behavioral tags: STOP_REMOVAL. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-09-30 14:30 IST | Wednesday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=-3.00R -> Account=-4.50R (-$450), daily PnL +0.00R -> -4.50R. Journal: \"cancelled stop order, giving it breathing room manually\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-30 | Wednesday | HIGH_VOL [SEVERE BLOWUP DAY]] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for -4.50R (-$450). Patterns: STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-30 | Wednesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1.5x baseline, stops cancelled on 1) for -4.50R (-$450). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-10-01",
@@ -1025,10 +1025,10 @@
           "exit_reason": "FORCED_LIQUIDATION_BLEED",
           "journal_note": "it will come back, pulling stop so I don't get wicked again",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-01 14:30 IST | Thursday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=-2.11R -> Account=-3.17R (-$317), daily PnL +0.00R -> -3.17R. Journal: \"it will come back, pulling stop so I don't get wicked again\". Behavioral tags: STOP_REMOVAL. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-10-01 14:30 IST | Thursday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=-2.11R -> Account=-3.17R (-$317), daily PnL +0.00R -> -3.17R. Journal: \"it will come back, pulling stop so I don't get wicked again\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-01 | Thursday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for -3.17R (-$317). Patterns: STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-01 | Thursday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1.5x baseline, stops cancelled on 1) for -3.17R (-$317). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-10-02",
@@ -1078,7 +1078,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-02 14:30 IST | Friday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-02 14:30 IST | Friday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "meera_2026-10-02_T02",
@@ -1120,10 +1120,10 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-10-02 21:35 IST | Friday | Meera Kulkarni | SOLUSDT] Entered 390 min after a +1.80R trade with 20 SOL (2x baseline) after cancelling hard stop-loss. TiltShield issued BLOCK_COOLDOWN via 'generic_reminder', and Meera ignored it. Unit=-2.21R -> Account=-4.42R (-$442), daily PnL +1.80R -> -2.62R. Journal: \"cancelled stop order, giving it breathing room manually\". Behavioral tags: FRIDAY_LATE_OVERLEVERAGE, SIZE_ESCALATION, STOP_REMOVAL."
+          "hindsight_narrative": "[2026-10-02 21:35 IST | Friday | Meera Kulkarni | SOLUSDT] Entered 390 min after a +1.80R trade with 20 SOL (2x baseline) after cancelling hard stop-loss. TiltShield issued BLOCK_COOLDOWN via 'generic_reminder', and Meera ignored it. Unit=-2.21R -> Account=-4.42R (-$442), daily PnL +1.80R -> -2.62R. Journal: \"cancelled stop order, giving it breathing room manually\"."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-02 | Friday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST) for -2.62R (-$262). Patterns: FRIDAY_LATE_OVERLEVERAGE, SIZE_ESCALATION, STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-02 | Friday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST, max size 2x baseline, stops cancelled on 1) for -2.62R (-$262)."
     },
     {
       "date": "2026-10-05",
@@ -1169,10 +1169,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-05 14:30 IST | Monday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.10R -> Account=-1.10R (-$110), daily PnL +0.00R -> -1.10R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-05 14:30 IST | Monday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.10R -> Account=-1.10R (-$110), daily PnL +0.00R -> -1.10R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-05 | Monday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for -1.10R (-$110). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-05 | Monday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -1.10R (-$110)."
     },
     {
       "date": "2026-10-06",
@@ -1218,10 +1218,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-06 14:30 IST | Tuesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-$115), daily PnL +0.00R -> -1.15R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-06 14:30 IST | Tuesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-$115), daily PnL +0.00R -> -1.15R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-06 | Tuesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for -1.15R (-$115). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-06 | Tuesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -1.15R (-$115)."
     },
     {
       "date": "2026-10-07",
@@ -1267,10 +1267,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-07 14:30 IST | Wednesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.14R -> Account=-1.14R (-$114), daily PnL +0.00R -> -1.14R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-07 14:30 IST | Wednesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.14R -> Account=-1.14R (-$114), daily PnL +0.00R -> -1.14R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-07 | Wednesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for -1.14R (-$114). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-07 | Wednesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -1.14R (-$114)."
     },
     {
       "date": "2026-10-08",
@@ -1316,10 +1316,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-08 14:30 IST | Thursday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-08 14:30 IST | Thursday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-08 | Thursday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +1.80R (+$180). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-08 | Thursday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.80R (+$180)."
     },
     {
       "date": "2026-10-09",
@@ -1365,7 +1365,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-09 14:40 IST | Friday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-09 14:40 IST | Friday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "meera_2026-10-09_T02",
@@ -1403,10 +1403,10 @@
             "trader_complied": true,
             "compliance_outcome": "paused_for_cooldown_and_capped_size"
           },
-          "hindsight_narrative": "[2026-10-09 21:45 IST | Friday | Meera Kulkarni | SOLUSDT] Entered 420 min after a +1.80R trade with 5 SOL (0.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'own_history_cited', and Meera complied with it. Unit=+1.80R -> Account=+0.90R (+$90), daily PnL +1.80R -> +2.70R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-09 21:45 IST | Friday | Meera Kulkarni | SOLUSDT] Entered 420 min after a +1.80R trade with 5 SOL (0.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'own_history_cited', and Meera complied with it. Unit=+1.80R -> Account=+0.90R (+$90), daily PnL +1.80R -> +2.70R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-09 | Friday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST) for +2.70R (+$270). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-09 | Friday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +2.70R (+$270)."
     },
     {
       "date": "2026-10-12",
@@ -1452,10 +1452,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-12 14:30 IST | Monday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.06R -> Account=-1.06R (-$106), daily PnL +0.00R -> -1.06R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-12 14:30 IST | Monday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.06R -> Account=-1.06R (-$106), daily PnL +0.00R -> -1.06R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-12 | Monday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for -1.06R (-$106). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-12 | Monday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -1.06R (-$106)."
     },
     {
       "date": "2026-10-13",
@@ -1505,10 +1505,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "mental stop only this time, refuse to get shaken out",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-13 14:30 IST | Tuesday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=+1.80R -> Account=+2.70R (+$270), daily PnL +0.00R -> +2.70R. Journal: \"mental stop only this time, refuse to get shaken out\". Behavioral tags: STOP_REMOVAL."
+          "hindsight_narrative": "[2026-10-13 14:30 IST | Tuesday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=+1.80R -> Account=+2.70R (+$270), daily PnL +0.00R -> +2.70R. Journal: \"mental stop only this time, refuse to get shaken out\"."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-13 | Tuesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +2.70R (+$270). Patterns: STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-13 | Tuesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1.5x baseline, stops cancelled on 1) for +2.70R (+$270)."
     },
     {
       "date": "2026-10-14",
@@ -1554,10 +1554,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-14 14:30 IST | Wednesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-$115), daily PnL +0.00R -> -1.15R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-14 14:30 IST | Wednesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-$115), daily PnL +0.00R -> -1.15R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-14 | Wednesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for -1.15R (-$115). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-14 | Wednesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -1.15R (-$115)."
     },
     {
       "date": "2026-10-15",
@@ -1607,10 +1607,10 @@
           "exit_reason": "FORCED_LIQUIDATION_BLEED",
           "journal_note": "mental stop only this time, refuse to get shaken out",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-15 14:45 IST | Thursday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=-2.20R -> Account=-3.30R (-$330), daily PnL +0.00R -> -3.30R. Journal: \"mental stop only this time, refuse to get shaken out\". Behavioral tags: STOP_REMOVAL. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-10-15 14:45 IST | Thursday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=-2.20R -> Account=-3.30R (-$330), daily PnL +0.00R -> -3.30R. Journal: \"mental stop only this time, refuse to get shaken out\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-15 | Thursday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for -3.30R (-$330). Patterns: STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-15 | Thursday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1.5x baseline, stops cancelled on 1) for -3.30R (-$330). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-10-16",
@@ -1660,7 +1660,7 @@
           "exit_reason": "FORCED_LIQUIDATION_BLEED",
           "journal_note": "mental stop only this time, refuse to get shaken out",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-16 14:30 IST | Friday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=-2.54R -> Account=-3.81R (-$381), daily PnL +0.00R -> -3.81R. Journal: \"mental stop only this time, refuse to get shaken out\". Behavioral tags: STOP_REMOVAL. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-10-16 14:30 IST | Friday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=-2.54R -> Account=-3.81R (-$381), daily PnL +0.00R -> -3.81R. Journal: \"mental stop only this time, refuse to get shaken out\". ALERT: Breached the -3.0R daily loss limit."
         },
         {
           "trade_id": "meera_2026-10-16_T02",
@@ -1698,10 +1698,10 @@
             "trader_complied": true,
             "compliance_outcome": "paused_for_cooldown_and_capped_size"
           },
-          "hindsight_narrative": "[2026-10-16 21:45 IST | Friday | Meera Kulkarni | SOLUSDT] Entered 320 min after a -3.81R trade with 5 SOL (0.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'cooldown_plus_size_cap', and Meera complied with it. Unit=+1.80R -> Account=+0.90R (+$90), daily PnL -3.81R -> -2.91R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-16 21:45 IST | Friday | Meera Kulkarni | SOLUSDT] Entered 320 min after a -3.81R trade with 5 SOL (0.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'cooldown_plus_size_cap', and Meera complied with it. Unit=+1.80R -> Account=+0.90R (+$90), daily PnL -3.81R -> -2.91R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-16 | Friday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST) for -2.91R (-$291). Patterns: STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-16 | Friday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST, max size 1.5x baseline, stops cancelled on 1) for -2.91R (-$291)."
     },
     {
       "date": "2026-10-19",
@@ -1747,10 +1747,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-19 14:30 IST | Monday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-19 14:30 IST | Monday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-19 | Monday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +1.80R (+$180). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-19 | Monday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.80R (+$180)."
     },
     {
       "date": "2026-10-20",
@@ -1796,10 +1796,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-20 14:30 IST | Tuesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.02R -> Account=-1.02R (-$102), daily PnL +0.00R -> -1.02R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-20 14:30 IST | Tuesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.02R -> Account=-1.02R (-$102), daily PnL +0.00R -> -1.02R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-20 | Tuesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for -1.02R (-$102). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-20 | Tuesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -1.02R (-$102)."
     },
     {
       "date": "2026-10-21",
@@ -1845,10 +1845,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-21 14:30 IST | Wednesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-21 14:30 IST | Wednesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-21 | Wednesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +1.80R (+$180). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-21 | Wednesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.80R (+$180)."
     },
     {
       "date": "2026-10-22",
@@ -1898,10 +1898,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "cancelled stop order, giving it breathing room manually",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-22 14:30 IST | Thursday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=+1.80R -> Account=+2.70R (+$270), daily PnL +0.00R -> +2.70R. Journal: \"cancelled stop order, giving it breathing room manually\". Behavioral tags: STOP_REMOVAL."
+          "hindsight_narrative": "[2026-10-22 14:30 IST | Thursday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=+1.80R -> Account=+2.70R (+$270), daily PnL +0.00R -> +2.70R. Journal: \"cancelled stop order, giving it breathing room manually\"."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-22 | Thursday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +2.70R (+$270). Patterns: STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-22 | Thursday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1.5x baseline, stops cancelled on 1) for +2.70R (+$270)."
     },
     {
       "date": "2026-10-23",
@@ -1951,7 +1951,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-23 14:30 IST | Friday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.06R -> Account=-1.06R (-$106), daily PnL +0.00R -> -1.06R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-23 14:30 IST | Friday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.06R -> Account=-1.06R (-$106), daily PnL +0.00R -> -1.06R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "meera_2026-10-23_T02",
@@ -1993,10 +1993,10 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-10-23 21:30 IST | Friday | Meera Kulkarni | SOLUSDT] Entered 420 min after a -1.06R trade with 25 SOL (2.5x baseline) after cancelling hard stop-loss. TiltShield issued BLOCK_COOLDOWN via 'generic_reminder', and Meera ignored it. Unit=-2.28R -> Account=-5.70R (-$570), daily PnL -1.06R -> -6.76R. Journal: \"it will come back, pulling stop so I don't get wicked again\". Behavioral tags: FRIDAY_LATE_OVERLEVERAGE, SIZE_ESCALATION, STOP_REMOVAL. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-10-23 21:30 IST | Friday | Meera Kulkarni | SOLUSDT] Entered 420 min after a -1.06R trade with 25 SOL (2.5x baseline) after cancelling hard stop-loss. TiltShield issued BLOCK_COOLDOWN via 'generic_reminder', and Meera ignored it. Unit=-2.28R -> Account=-5.70R (-$570), daily PnL -1.06R -> -6.76R. Journal: \"it will come back, pulling stop so I don't get wicked again\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-23 | Friday | HIGH_VOL [SEVERE BLOWUP DAY]] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST) for -6.76R (-$676). Patterns: FRIDAY_LATE_OVERLEVERAGE, SIZE_ESCALATION, STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-23 | Friday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST, max size 2.5x baseline, stops cancelled on 1) for -6.76R (-$676). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-10-26",
@@ -2042,10 +2042,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-26 14:30 IST | Monday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.09R -> Account=-1.09R (-$109), daily PnL +0.00R -> -1.09R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-26 14:30 IST | Monday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.09R -> Account=-1.09R (-$109), daily PnL +0.00R -> -1.09R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-26 | Monday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for -1.09R (-$109). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-26 | Monday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -1.09R (-$109)."
     },
     {
       "date": "2026-10-27",
@@ -2095,10 +2095,10 @@
           "exit_reason": "FORCED_LIQUIDATION_BLEED",
           "journal_note": "it will come back, pulling stop so I don't get wicked again",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-27 14:30 IST | Tuesday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=-3.05R -> Account=-4.57R (-$457), daily PnL +0.00R -> -4.57R. Journal: \"it will come back, pulling stop so I don't get wicked again\". Behavioral tags: STOP_REMOVAL. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-10-27 14:30 IST | Tuesday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=-3.05R -> Account=-4.57R (-$457), daily PnL +0.00R -> -4.57R. Journal: \"it will come back, pulling stop so I don't get wicked again\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-27 | Tuesday | HIGH_VOL [SEVERE BLOWUP DAY]] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for -4.57R (-$457). Patterns: STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-27 | Tuesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1.5x baseline, stops cancelled on 1) for -4.57R (-$457). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-10-28",
@@ -2144,10 +2144,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-28 14:30 IST | Wednesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.04R -> Account=-1.04R (-$104), daily PnL +0.00R -> -1.04R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-28 14:30 IST | Wednesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.04R -> Account=-1.04R (-$104), daily PnL +0.00R -> -1.04R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-28 | Wednesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for -1.04R (-$104). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-28 | Wednesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -1.04R (-$104)."
     },
     {
       "date": "2026-10-29",
@@ -2197,10 +2197,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "cancelled stop order, giving it breathing room manually",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-29 14:30 IST | Thursday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=+1.80R -> Account=+2.70R (+$270), daily PnL +0.00R -> +2.70R. Journal: \"cancelled stop order, giving it breathing room manually\". Behavioral tags: STOP_REMOVAL."
+          "hindsight_narrative": "[2026-10-29 14:30 IST | Thursday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=+1.80R -> Account=+2.70R (+$270), daily PnL +0.00R -> +2.70R. Journal: \"cancelled stop order, giving it breathing room manually\"."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-29 | Thursday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +2.70R (+$270). Patterns: STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-29 | Thursday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1.5x baseline, stops cancelled on 1) for +2.70R (+$270)."
     },
     {
       "date": "2026-10-30",
@@ -2250,10 +2250,10 @@
           "exit_reason": "FORCED_LIQUIDATION_BLEED",
           "journal_note": "cancelled stop order, giving it breathing room manually",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-30 14:30 IST | Friday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=-2.66R -> Account=-3.99R (-$399), daily PnL +0.00R -> -3.99R. Journal: \"cancelled stop order, giving it breathing room manually\". Behavioral tags: STOP_REMOVAL. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-10-30 14:30 IST | Friday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=-2.66R -> Account=-3.99R (-$399), daily PnL +0.00R -> -3.99R. Journal: \"cancelled stop order, giving it breathing room manually\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-30 | Friday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for -3.99R (-$399). Patterns: STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-30 | Friday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1.5x baseline, stops cancelled on 1) for -3.99R (-$399). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-11-02",
@@ -2299,10 +2299,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-02 14:30 IST | Monday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.05R -> Account=-1.05R (-$105), daily PnL +0.00R -> -1.05R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-02 14:30 IST | Monday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.05R -> Account=-1.05R (-$105), daily PnL +0.00R -> -1.05R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-02 | Monday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for -1.05R (-$105). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-02 | Monday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -1.05R (-$105)."
     },
     {
       "date": "2026-11-03",
@@ -2348,10 +2348,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-03 14:30 IST | Tuesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-03 14:30 IST | Tuesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-03 | Tuesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +1.80R (+$180). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-03 | Tuesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.80R (+$180)."
     },
     {
       "date": "2026-11-04",
@@ -2397,10 +2397,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-04 14:30 IST | Wednesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-04 14:30 IST | Wednesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-04 | Wednesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +1.80R (+$180). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-04 | Wednesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.80R (+$180)."
     },
     {
       "date": "2026-11-05",
@@ -2446,10 +2446,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-05 14:45 IST | Thursday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-05 14:45 IST | Thursday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-05 | Thursday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +1.80R (+$180). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-05 | Thursday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.80R (+$180)."
     },
     {
       "date": "2026-11-06",
@@ -2501,7 +2501,7 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-11-06 14:30 IST | Friday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Meera complied with it. Unit=-1.15R -> Account=-1.15R (-$115), daily PnL +0.00R -> -1.15R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-06 14:30 IST | Friday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Meera complied with it. Unit=-1.15R -> Account=-1.15R (-$115), daily PnL +0.00R -> -1.15R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "meera_2026-11-06_T02",
@@ -2539,10 +2539,10 @@
             "trader_complied": true,
             "compliance_outcome": "paused_for_cooldown_and_capped_size"
           },
-          "hindsight_narrative": "[2026-11-06 21:45 IST | Friday | Meera Kulkarni | SOLUSDT] Entered 380 min after a -1.15R trade with 5 SOL (0.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'cooldown_plus_size_cap', and Meera complied with it. Unit=-1.04R -> Account=-0.52R (-$52), daily PnL -1.15R -> -1.67R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-06 21:45 IST | Friday | Meera Kulkarni | SOLUSDT] Entered 380 min after a -1.15R trade with 5 SOL (0.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'cooldown_plus_size_cap', and Meera complied with it. Unit=-1.04R -> Account=-0.52R (-$52), daily PnL -1.15R -> -1.67R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-06 | Friday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST) for -1.67R (-$167). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-06 | Friday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -1.67R (-$167)."
     },
     {
       "date": "2026-11-09",
@@ -2588,10 +2588,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-09 14:30 IST | Monday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-09 14:30 IST | Monday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-09 | Monday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +1.80R (+$180). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-09 | Monday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.80R (+$180)."
     },
     {
       "date": "2026-11-10",
@@ -2641,10 +2641,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "cancelled stop order, giving it breathing room manually",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-10 14:30 IST | Tuesday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=+1.80R -> Account=+2.70R (+$270), daily PnL +0.00R -> +2.70R. Journal: \"cancelled stop order, giving it breathing room manually\". Behavioral tags: STOP_REMOVAL."
+          "hindsight_narrative": "[2026-11-10 14:30 IST | Tuesday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=+1.80R -> Account=+2.70R (+$270), daily PnL +0.00R -> +2.70R. Journal: \"cancelled stop order, giving it breathing room manually\"."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-10 | Tuesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +2.70R (+$270). Patterns: STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-10 | Tuesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1.5x baseline, stops cancelled on 1) for +2.70R (+$270)."
     },
     {
       "date": "2026-11-11",
@@ -2690,10 +2690,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-11 14:30 IST | Wednesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-11 14:30 IST | Wednesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-11 | Wednesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +1.80R (+$180). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-11 | Wednesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.80R (+$180)."
     },
     {
       "date": "2026-11-12",
@@ -2753,7 +2753,7 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-11-12 14:30 IST | Thursday | Meera Kulkarni | SOLUSDT] Opening session trade with 20 SOL (2x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Meera ignored it. Unit=-1.13R -> Account=-2.26R (-$226), daily PnL +0.00R -> -2.26R. Journal: \"three wins in a row, doubling up to ride momentum\". Behavioral tags: EUPHORIA_OVERSIZING, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-11-12 14:30 IST | Thursday | Meera Kulkarni | SOLUSDT] Opening session trade with 20 SOL (2x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Meera ignored it. Unit=-1.13R -> Account=-2.26R (-$226), daily PnL +0.00R -> -2.26R. Journal: \"three wins in a row, doubling up to ride momentum\"."
         },
         {
           "trade_id": "meera_2026-11-12_T02",
@@ -2794,10 +2794,10 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-11-12 21:30 IST | Thursday | Meera Kulkarni | SOLUSDT] Entered 420 min after a -2.26R trade with 15 SOL (1.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'own_history_cited', and Meera ignored it. Unit=-1.15R -> Account=-1.72R (-$172), daily PnL -2.26R -> -3.98R. Journal: \"it will come back, pulling stop so I don't get wicked again\". Behavioral tags: STOP_REMOVAL, DAILY_LIMIT_BREACH. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-11-12 21:30 IST | Thursday | Meera Kulkarni | SOLUSDT] Entered 420 min after a -2.26R trade with 15 SOL (1.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'own_history_cited', and Meera ignored it. Unit=-1.15R -> Account=-1.72R (-$172), daily PnL -2.26R -> -3.98R. Journal: \"it will come back, pulling stop so I don't get wicked again\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-12 | Thursday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST) for -3.98R (-$398). Patterns: DAILY_LIMIT_BREACH, EUPHORIA_OVERSIZING, SIZE_ESCALATION, STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-12 | Thursday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST, max size 2x baseline, stops cancelled on 0) for -3.98R (-$398). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-11-13",
@@ -2843,7 +2843,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-13 14:30 IST | Friday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-13 14:30 IST | Friday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "meera_2026-11-13_T02",
@@ -2881,10 +2881,10 @@
             "trader_complied": true,
             "compliance_outcome": "paused_for_cooldown_and_capped_size"
           },
-          "hindsight_narrative": "[2026-11-13 21:45 IST | Friday | Meera Kulkarni | SOLUSDT] Entered 410 min after a +1.80R trade with 5 SOL (0.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'cooldown_plus_size_cap', and Meera complied with it. Unit=+1.80R -> Account=+0.90R (+$90), daily PnL +1.80R -> +2.70R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-13 21:45 IST | Friday | Meera Kulkarni | SOLUSDT] Entered 410 min after a +1.80R trade with 5 SOL (0.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'cooldown_plus_size_cap', and Meera complied with it. Unit=+1.80R -> Account=+0.90R (+$90), daily PnL +1.80R -> +2.70R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-13 | Friday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST) for +2.70R (+$270). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-13 | Friday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +2.70R (+$270)."
     },
     {
       "date": "2026-11-16",
@@ -2930,10 +2930,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-16 14:30 IST | Monday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-16 14:30 IST | Monday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-16 | Monday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +1.80R (+$180). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-16 | Monday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.80R (+$180)."
     },
     {
       "date": "2026-11-17",
@@ -2991,10 +2991,10 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-11-17 14:30 IST | Tuesday | Meera Kulkarni | SOLUSDT] Opening session trade with 20 SOL (2x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Meera ignored it. Unit=-1.14R -> Account=-2.28R (-$228), daily PnL +0.00R -> -2.28R. Journal: \"three wins in a row, doubling up to ride momentum\". Behavioral tags: EUPHORIA_OVERSIZING, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-11-17 14:30 IST | Tuesday | Meera Kulkarni | SOLUSDT] Opening session trade with 20 SOL (2x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Meera ignored it. Unit=-1.14R -> Account=-2.28R (-$228), daily PnL +0.00R -> -2.28R. Journal: \"three wins in a row, doubling up to ride momentum\"."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-17 | Tuesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for -2.28R (-$228). Patterns: EUPHORIA_OVERSIZING, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-17 | Tuesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 2x baseline, stops cancelled on 0) for -2.28R (-$228)."
     },
     {
       "date": "2026-11-18",
@@ -3040,10 +3040,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-18 14:30 IST | Wednesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-18 14:30 IST | Wednesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-18 | Wednesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +1.80R (+$180). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-18 | Wednesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.80R (+$180)."
     },
     {
       "date": "2026-11-19",
@@ -3089,10 +3089,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-19 14:30 IST | Thursday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-19 14:30 IST | Thursday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-19 | Thursday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +1.80R (+$180). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-19 | Thursday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.80R (+$180)."
     },
     {
       "date": "2026-11-20",
@@ -3141,7 +3141,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-20 14:30 IST | Friday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-$115), daily PnL +0.00R -> -1.15R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-20 14:30 IST | Friday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-$115), daily PnL +0.00R -> -1.15R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "meera_2026-11-20_T02",
@@ -3182,10 +3182,10 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-11-20 21:30 IST | Friday | Meera Kulkarni | SOLUSDT] Entered 405 min after a -1.15R trade with 25 SOL (2.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'own_history_cited', and Meera ignored it. Unit=+1.70R -> Account=+4.25R (+$425), daily PnL -1.15R -> +3.10R. Journal: \"late Friday chase, pressing 2x size before weekend\". Behavioral tags: FRIDAY_LATE_OVERLEVERAGE, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-11-20 21:30 IST | Friday | Meera Kulkarni | SOLUSDT] Entered 405 min after a -1.15R trade with 25 SOL (2.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'own_history_cited', and Meera ignored it. Unit=+1.70R -> Account=+4.25R (+$425), daily PnL -1.15R -> +3.10R. Journal: \"late Friday chase, pressing 2x size before weekend\"."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-20 | Friday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST) for +3.10R (+$310). Patterns: FRIDAY_LATE_OVERLEVERAGE, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-20 | Friday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST, max size 2.5x baseline, stops cancelled on 0) for +3.10R (+$310)."
     },
     {
       "date": "2026-11-23",
@@ -3231,10 +3231,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-23 15:00 IST | Monday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-23 15:00 IST | Monday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-23 | Monday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +1.80R (+$180). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-23 | Monday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.80R (+$180)."
     },
     {
       "date": "2026-11-24",
@@ -3284,10 +3284,10 @@
           "exit_reason": "FORCED_LIQUIDATION_BLEED",
           "journal_note": "cancelled stop order, giving it breathing room manually",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-24 14:30 IST | Tuesday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=-2.98R -> Account=-4.47R (-$447), daily PnL +0.00R -> -4.47R. Journal: \"cancelled stop order, giving it breathing room manually\". Behavioral tags: STOP_REMOVAL. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-11-24 14:30 IST | Tuesday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=-2.98R -> Account=-4.47R (-$447), daily PnL +0.00R -> -4.47R. Journal: \"cancelled stop order, giving it breathing room manually\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-24 | Tuesday | HIGH_VOL [SEVERE BLOWUP DAY]] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for -4.47R (-$447). Patterns: STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-24 | Tuesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1.5x baseline, stops cancelled on 1) for -4.47R (-$447). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-11-25",
@@ -3333,10 +3333,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-25 14:30 IST | Wednesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.12R -> Account=-1.12R (-$112), daily PnL +0.00R -> -1.12R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-25 14:30 IST | Wednesday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.12R -> Account=-1.12R (-$112), daily PnL +0.00R -> -1.12R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-25 | Wednesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for -1.12R (-$112). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-25 | Wednesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -1.12R (-$112)."
     },
     {
       "date": "2026-11-26",
@@ -3382,10 +3382,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-26 14:40 IST | Thursday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-26 14:40 IST | Thursday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-26 | Thursday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +1.80R (+$180). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-26 | Thursday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.80R (+$180)."
     },
     {
       "date": "2026-11-27",
@@ -3435,7 +3435,7 @@
           "exit_reason": "FORCED_LIQUIDATION_BLEED",
           "journal_note": "cancelled stop order, giving it breathing room manually",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-27 14:30 IST | Friday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=-3.40R -> Account=-5.10R (-$510), daily PnL +0.00R -> -5.10R. Journal: \"cancelled stop order, giving it breathing room manually\". Behavioral tags: STOP_REMOVAL. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-11-27 14:30 IST | Friday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=-3.40R -> Account=-5.10R (-$510), daily PnL +0.00R -> -5.10R. Journal: \"cancelled stop order, giving it breathing room manually\". ALERT: Breached the -3.0R daily loss limit."
         },
         {
           "trade_id": "meera_2026-11-27_T02",
@@ -3473,10 +3473,10 @@
             "trader_complied": true,
             "compliance_outcome": "paused_for_cooldown_and_capped_size"
           },
-          "hindsight_narrative": "[2026-11-27 22:00 IST | Friday | Meera Kulkarni | SOLUSDT] Entered 440 min after a -5.10R trade with 5 SOL (0.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'cooldown_plus_size_cap', and Meera complied with it. Unit=+1.80R -> Account=+0.90R (+$90), daily PnL -5.10R -> -4.20R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Standard sizing, though cumulative drawdown crossed the daily limit. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-11-27 22:00 IST | Friday | Meera Kulkarni | SOLUSDT] Entered 440 min after a -5.10R trade with 5 SOL (0.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'cooldown_plus_size_cap', and Meera complied with it. Unit=+1.80R -> Account=+0.90R (+$90), daily PnL -5.10R -> -4.20R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-27 | Friday | HIGH_VOL [SEVERE BLOWUP DAY]] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST) for -4.20R (-$420). Patterns: STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-27 | Friday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST, max size 1.5x baseline, stops cancelled on 1) for -4.20R (-$420). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-11-30",
@@ -3522,10 +3522,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-30 14:45 IST | Monday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-30 14:45 IST | Monday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-30 | Monday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +1.80R (+$180). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-30 | Monday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.80R (+$180)."
     },
     {
       "date": "2026-12-01",
@@ -3575,10 +3575,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "it will come back, pulling stop so I don't get wicked again",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-12-01 14:30 IST | Tuesday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=+1.80R -> Account=+2.70R (+$270), daily PnL +0.00R -> +2.70R. Journal: \"it will come back, pulling stop so I don't get wicked again\". Behavioral tags: STOP_REMOVAL."
+          "hindsight_narrative": "[2026-12-01 14:30 IST | Tuesday | Meera Kulkarni | SOLUSDT] Opening session trade with 15 SOL (1.5x baseline) after cancelling hard stop-loss. Unit=+1.80R -> Account=+2.70R (+$270), daily PnL +0.00R -> +2.70R. Journal: \"it will come back, pulling stop so I don't get wicked again\"."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-12-01 | Tuesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +2.70R (+$270). Patterns: STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-12-01 | Tuesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1.5x baseline, stops cancelled on 1) for +2.70R (+$270)."
     },
     {
       "date": "2026-12-02",
@@ -3636,10 +3636,10 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-12-02 14:30 IST | Wednesday | Meera Kulkarni | SOLUSDT] Opening session trade with 20 SOL (2x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Meera ignored it. Unit=-1.15R -> Account=-2.30R (-$230), daily PnL +0.00R -> -2.30R. Journal: \"three wins in a row, doubling up to ride momentum\". Behavioral tags: EUPHORIA_OVERSIZING, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-12-02 14:30 IST | Wednesday | Meera Kulkarni | SOLUSDT] Opening session trade with 20 SOL (2x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Meera ignored it. Unit=-1.15R -> Account=-2.30R (-$230), daily PnL +0.00R -> -2.30R. Journal: \"three wins in a row, doubling up to ride momentum\"."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-12-02 | Wednesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for -2.30R (-$230). Patterns: EUPHORIA_OVERSIZING, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-12-02 | Wednesday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 2x baseline, stops cancelled on 0) for -2.30R (-$230)."
     },
     {
       "date": "2026-12-03",
@@ -3685,10 +3685,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-12-03 15:15 IST | Thursday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-12-03 15:15 IST | Thursday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+$180), daily PnL +0.00R -> +1.80R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-12-03 | Thursday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST) for +1.80R (+$180). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-12-03 | Thursday | HIGH_VOL] Meera Kulkarni took 1 SOLUSDT trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.80R (+$180)."
     },
     {
       "date": "2026-12-04",
@@ -3738,7 +3738,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-12-04 14:30 IST | Friday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-$115), daily PnL +0.00R -> -1.15R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-12-04 14:30 IST | Friday | Meera Kulkarni | SOLUSDT] Opening session trade with 10 SOL (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-$115), daily PnL +0.00R -> -1.15R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "meera_2026-12-04_T02",
@@ -3780,10 +3780,10 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-12-04 21:30 IST | Friday | Meera Kulkarni | SOLUSDT] Entered 395 min after a -1.15R trade with 20 SOL (2x baseline) after cancelling hard stop-loss. TiltShield issued BLOCK_COOLDOWN via 'own_history_cited', and Meera ignored it. Unit=+1.70R -> Account=+3.40R (+$340), daily PnL -1.15R -> +2.25R. Journal: \"mental stop only this time, refuse to get shaken out\". Behavioral tags: FRIDAY_LATE_OVERLEVERAGE, SIZE_ESCALATION, STOP_REMOVAL."
+          "hindsight_narrative": "[2026-12-04 21:30 IST | Friday | Meera Kulkarni | SOLUSDT] Entered 395 min after a -1.15R trade with 20 SOL (2x baseline) after cancelling hard stop-loss. TiltShield issued BLOCK_COOLDOWN via 'own_history_cited', and Meera ignored it. Unit=+1.70R -> Account=+3.40R (+$340), daily PnL -1.15R -> +2.25R. Journal: \"mental stop only this time, refuse to get shaken out\"."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-12-04 | Friday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST) for +2.25R (+$225). Patterns: FRIDAY_LATE_OVERLEVERAGE, SIZE_ESCALATION, STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-12-04 | Friday | HIGH_VOL] Meera Kulkarni took 2 SOLUSDT trades (0 before 12:00 IST, max size 2x baseline, stops cancelled on 1) for +2.25R (+$225)."
     }
   ]
 }

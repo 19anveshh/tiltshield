@@ -1,7 +1,7 @@
 {
   "bank_id": "tiltshield_meera",
   "display_name": "TiltShield Coach - Meera Kulkarni",
-  "updated_at": "2026-12-16T18:35:42.936952+00:00",
+  "updated_at": "2026-12-16T19:43:33.033280+00:00",
   "directives": [
     {
       "name": "no_financial_advice",
@@ -149,7 +149,7 @@
     {
       "id": "session-meera-2026-09-17",
       "document_id": "session-meera-2026-09-17",
-      "text": "[SESSION 2026-09-17 | Thursday | SOLUSDT | regime=HIGH_VOL] [SEVERE BLOWUP DAY]\nMeera Kulkarni took 2 trades (0 before 12:00 IST) for -6.24R (-$624). Max drawdown=-6.24R.\n- 14:30 20 SOL (2x baseline), hard stop-loss active, ignored generic_reminder (REDUCE_SIZE): -2.30R (STOP_LOSS). [EUPHORIA_OVERSIZING, SIZE_ESCALATION]\n- 21:30 (420m after -2.30R trade) 15 SOL (1.5x baseline), cancelled hard stop-loss, ignored own_history_cited (BLOCK_COOLDOWN): -3.94R (FORCED_LIQUIDATION_BLEED). [STOP_REMOVAL, DAILY_LIMIT_BREACH]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"mental stop only this time, refuse to get shaken out\".",
+      "text": "[SESSION 2026-09-17 | Thursday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 2 trades (0 before 12:00 IST) for -6.24R (-$624). Max drawdown=-6.24R.\n- 14:30 20 SOL (2x baseline), hard stop-loss active, ignored generic_reminder (REDUCE_SIZE): -2.30R (STOP_LOSS).\n- 21:30 (420m after -2.30R trade) 15 SOL (1.5x baseline), cancelled hard stop-loss, ignored own_history_cited (BLOCK_COOLDOWN): -3.94R (FORCED_LIQUIDATION_BLEED).\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"mental stop only this time, refuse to get shaken out\".",
       "type": "experience",
       "context": "Meera Kulkarni session 2026-09-17 (Thursday)",
       "occurred_start": "2026-09-17T23:55:00+05:30",
@@ -158,12 +158,7 @@
       "tags": [
         "persona:meera",
         "instrument:SOLUSDT",
-        "type:session",
-        "flaw:daily_limit_breach",
-        "flaw:euphoria_oversizing",
-        "flaw:size_escalation",
-        "flaw:stop_removal",
-        "blowup_day"
+        "type:session"
       ],
       "metadata": {},
       "consolidation_state": "done"
@@ -226,7 +221,7 @@
     {
       "id": "session-meera-2026-09-21",
       "document_id": "session-meera-2026-09-21",
-      "text": "[SESSION 2026-09-21 | Monday | SOLUSDT | regime=HIGH_VOL] [SEVERE BLOWUP DAY]\nMeera Kulkarni took 2 trades (0 before 12:00 IST) for -4.60R (-$460). Max drawdown=-4.60R.\n- 14:30 10 SOL (1x baseline), hard stop-loss active: -1.06R (STOP_LOSS).\n- 21:30 (415m after -1.06R trade) 15 SOL (1.5x baseline), cancelled hard stop-loss, ignored generic_reminder (REDUCE_SIZE): -3.54R (FORCED_LIQUIDATION_BLEED). [STOP_REMOVAL]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"it will come back, pulling stop so I don't get wicked again\".",
+      "text": "[SESSION 2026-09-21 | Monday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 2 trades (0 before 12:00 IST) for -4.60R (-$460). Max drawdown=-4.60R.\n- 14:30 10 SOL (1x baseline), hard stop-loss active: -1.06R (STOP_LOSS).\n- 21:30 (415m after -1.06R trade) 15 SOL (1.5x baseline), cancelled hard stop-loss, ignored generic_reminder (REDUCE_SIZE): -3.54R (FORCED_LIQUIDATION_BLEED).\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"it will come back, pulling stop so I don't get wicked again\".",
       "type": "experience",
       "context": "Meera Kulkarni session 2026-09-21 (Monday)",
       "occurred_start": "2026-09-21T23:55:00+05:30",
@@ -235,9 +230,7 @@
       "tags": [
         "persona:meera",
         "instrument:SOLUSDT",
-        "type:session",
-        "flaw:stop_removal",
-        "blowup_day"
+        "type:session"
       ],
       "metadata": {},
       "consolidation_state": "done"
@@ -245,7 +238,7 @@
     {
       "id": "session-meera-2026-09-22",
       "document_id": "session-meera-2026-09-22",
-      "text": "[SESSION 2026-09-22 | Tuesday | SOLUSDT | regime=HIGH_VOL] [SEVERE BLOWUP DAY]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for -4.98R (-$498). Max drawdown=-4.98R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: -4.98R (FORCED_LIQUIDATION_BLEED). [STOP_REMOVAL]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"mental stop only this time, refuse to get shaken out\".",
+      "text": "[SESSION 2026-09-22 | Tuesday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for -4.98R (-$498). Max drawdown=-4.98R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: -4.98R (FORCED_LIQUIDATION_BLEED).\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"mental stop only this time, refuse to get shaken out\".",
       "type": "experience",
       "context": "Meera Kulkarni session 2026-09-22 (Tuesday)",
       "occurred_start": "2026-09-22T23:55:00+05:30",
@@ -254,9 +247,7 @@
       "tags": [
         "persona:meera",
         "instrument:SOLUSDT",
-        "type:session",
-        "flaw:stop_removal",
-        "blowup_day"
+        "type:session"
       ],
       "metadata": {},
       "consolidation_state": "done"
@@ -317,7 +308,7 @@
     {
       "id": "session-meera-2026-09-25",
       "document_id": "session-meera-2026-09-25",
-      "text": "[SESSION 2026-09-25 | Friday | SOLUSDT | regime=HIGH_VOL] [SEVERE BLOWUP DAY]\nMeera Kulkarni took 2 trades (0 before 12:00 IST) for -4.66R (-$466). Max drawdown=-4.66R.\n- 14:30 10 SOL (1x baseline), hard stop-loss active: +1.80R (TARGET_HIT).\n- 21:30 (270m after +1.80R trade) 20 SOL (2x baseline), cancelled hard stop-loss, ignored own_history_cited (BLOCK_COOLDOWN): -6.46R (FORCED_LIQUIDATION_BLEED). [FRIDAY_LATE_OVERLEVERAGE, SIZE_ESCALATION, STOP_REMOVAL]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"it will come back, pulling stop so I don't get wicked again\".",
+      "text": "[SESSION 2026-09-25 | Friday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 2 trades (0 before 12:00 IST) for -4.66R (-$466). Max drawdown=-4.66R.\n- 14:30 10 SOL (1x baseline), hard stop-loss active: +1.80R (TARGET_HIT).\n- 21:30 (270m after +1.80R trade) 20 SOL (2x baseline), cancelled hard stop-loss, ignored own_history_cited (BLOCK_COOLDOWN): -6.46R (FORCED_LIQUIDATION_BLEED).\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"it will come back, pulling stop so I don't get wicked again\".",
       "type": "experience",
       "context": "Meera Kulkarni session 2026-09-25 (Friday)",
       "occurred_start": "2026-09-25T23:55:00+05:30",
@@ -326,11 +317,7 @@
       "tags": [
         "persona:meera",
         "instrument:SOLUSDT",
-        "type:session",
-        "flaw:friday_late_overleverage",
-        "flaw:size_escalation",
-        "flaw:stop_removal",
-        "blowup_day"
+        "type:session"
       ],
       "metadata": {},
       "consolidation_state": "done"
@@ -391,7 +378,7 @@
     {
       "id": "session-meera-2026-09-30",
       "document_id": "session-meera-2026-09-30",
-      "text": "[SESSION 2026-09-30 | Wednesday | SOLUSDT | regime=HIGH_VOL] [SEVERE BLOWUP DAY]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for -4.50R (-$450). Max drawdown=-4.50R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: -4.50R (FORCED_LIQUIDATION_BLEED). [STOP_REMOVAL]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"cancelled stop order, giving it breathing room manually\".",
+      "text": "[SESSION 2026-09-30 | Wednesday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for -4.50R (-$450). Max drawdown=-4.50R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: -4.50R (FORCED_LIQUIDATION_BLEED).\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"cancelled stop order, giving it breathing room manually\".",
       "type": "experience",
       "context": "Meera Kulkarni session 2026-09-30 (Wednesday)",
       "occurred_start": "2026-09-30T23:55:00+05:30",
@@ -400,9 +387,7 @@
       "tags": [
         "persona:meera",
         "instrument:SOLUSDT",
-        "type:session",
-        "flaw:stop_removal",
-        "blowup_day"
+        "type:session"
       ],
       "metadata": {},
       "consolidation_state": "done"
@@ -410,7 +395,7 @@
     {
       "id": "session-meera-2026-10-01",
       "document_id": "session-meera-2026-10-01",
-      "text": "[SESSION 2026-10-01 | Thursday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for -3.17R (-$317). Max drawdown=-3.17R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: -3.17R (FORCED_LIQUIDATION_BLEED). [STOP_REMOVAL]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"it will come back, pulling stop so I don't get wicked again\".",
+      "text": "[SESSION 2026-10-01 | Thursday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for -3.17R (-$317). Max drawdown=-3.17R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: -3.17R (FORCED_LIQUIDATION_BLEED).\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"it will come back, pulling stop so I don't get wicked again\".",
       "type": "experience",
       "context": "Meera Kulkarni session 2026-10-01 (Thursday)",
       "occurred_start": "2026-10-01T23:55:00+05:30",
@@ -419,8 +404,7 @@
       "tags": [
         "persona:meera",
         "instrument:SOLUSDT",
-        "type:session",
-        "flaw:stop_removal"
+        "type:session"
       ],
       "metadata": {},
       "consolidation_state": "done"
@@ -447,7 +431,7 @@
     {
       "id": "session-meera-2026-10-02",
       "document_id": "session-meera-2026-10-02",
-      "text": "[SESSION 2026-10-02 | Friday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 2 trades (0 before 12:00 IST) for -2.62R (-$262). Max drawdown=-2.62R.\n- 14:30 10 SOL (1x baseline), hard stop-loss active: +1.80R (TARGET_HIT).\n- 21:35 (390m after +1.80R trade) 20 SOL (2x baseline), cancelled hard stop-loss, ignored generic_reminder (BLOCK_COOLDOWN): -4.42R (FORCED_LIQUIDATION_BLEED). [FRIDAY_LATE_OVERLEVERAGE, SIZE_ESCALATION, STOP_REMOVAL]\nJournal note: \"cancelled stop order, giving it breathing room manually\".",
+      "text": "[SESSION 2026-10-02 | Friday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 2 trades (0 before 12:00 IST) for -2.62R (-$262). Max drawdown=-2.62R.\n- 14:30 10 SOL (1x baseline), hard stop-loss active: +1.80R (TARGET_HIT).\n- 21:35 (390m after +1.80R trade) 20 SOL (2x baseline), cancelled hard stop-loss, ignored generic_reminder (BLOCK_COOLDOWN): -4.42R (FORCED_LIQUIDATION_BLEED).\nJournal note: \"cancelled stop order, giving it breathing room manually\".",
       "type": "experience",
       "context": "Meera Kulkarni session 2026-10-02 (Friday)",
       "occurred_start": "2026-10-02T23:55:00+05:30",
@@ -456,10 +440,7 @@
       "tags": [
         "persona:meera",
         "instrument:SOLUSDT",
-        "type:session",
-        "flaw:friday_late_overleverage",
-        "flaw:size_escalation",
-        "flaw:stop_removal"
+        "type:session"
       ],
       "metadata": {},
       "consolidation_state": "done"
@@ -588,7 +569,7 @@
     {
       "id": "session-meera-2026-10-13",
       "document_id": "session-meera-2026-10-13",
-      "text": "[SESSION 2026-10-13 | Tuesday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for +2.70R (+$270). Max drawdown=+0.00R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: +2.70R (TARGET_HIT). [STOP_REMOVAL]\nJournal note: \"mental stop only this time, refuse to get shaken out\".",
+      "text": "[SESSION 2026-10-13 | Tuesday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for +2.70R (+$270). Max drawdown=+0.00R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: +2.70R (TARGET_HIT).\nJournal note: \"mental stop only this time, refuse to get shaken out\".",
       "type": "experience",
       "context": "Meera Kulkarni session 2026-10-13 (Tuesday)",
       "occurred_start": "2026-10-13T23:55:00+05:30",
@@ -597,8 +578,7 @@
       "tags": [
         "persona:meera",
         "instrument:SOLUSDT",
-        "type:session",
-        "flaw:stop_removal"
+        "type:session"
       ],
       "metadata": {},
       "consolidation_state": "done"
@@ -623,7 +603,7 @@
     {
       "id": "session-meera-2026-10-15",
       "document_id": "session-meera-2026-10-15",
-      "text": "[SESSION 2026-10-15 | Thursday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for -3.30R (-$330). Max drawdown=-3.30R.\n- 14:45 15 SOL (1.5x baseline), cancelled hard stop-loss: -3.30R (FORCED_LIQUIDATION_BLEED). [STOP_REMOVAL]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"mental stop only this time, refuse to get shaken out\".",
+      "text": "[SESSION 2026-10-15 | Thursday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for -3.30R (-$330). Max drawdown=-3.30R.\n- 14:45 15 SOL (1.5x baseline), cancelled hard stop-loss: -3.30R (FORCED_LIQUIDATION_BLEED).\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"mental stop only this time, refuse to get shaken out\".",
       "type": "experience",
       "context": "Meera Kulkarni session 2026-10-15 (Thursday)",
       "occurred_start": "2026-10-15T23:55:00+05:30",
@@ -632,8 +612,7 @@
       "tags": [
         "persona:meera",
         "instrument:SOLUSDT",
-        "type:session",
-        "flaw:stop_removal"
+        "type:session"
       ],
       "metadata": {},
       "consolidation_state": "done"
@@ -660,7 +639,7 @@
     {
       "id": "session-meera-2026-10-16",
       "document_id": "session-meera-2026-10-16",
-      "text": "[SESSION 2026-10-16 | Friday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 2 trades (0 before 12:00 IST) for -2.91R (-$291). Max drawdown=-3.81R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: -3.81R (FORCED_LIQUIDATION_BLEED). [STOP_REMOVAL]\n- 21:45 (320m after -3.81R trade) 5 SOL (0.5x baseline), hard stop-loss active, complied with cooldown_plus_size_cap (BLOCK_COOLDOWN): +0.90R (TARGET_HIT).\nJournal note: \"patient execution within daily drawdown limits\".",
+      "text": "[SESSION 2026-10-16 | Friday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 2 trades (0 before 12:00 IST) for -2.91R (-$291). Max drawdown=-3.81R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: -3.81R (FORCED_LIQUIDATION_BLEED).\n- 21:45 (320m after -3.81R trade) 5 SOL (0.5x baseline), hard stop-loss active, complied with cooldown_plus_size_cap (BLOCK_COOLDOWN): +0.90R (TARGET_HIT).\nJournal note: \"patient execution within daily drawdown limits\".",
       "type": "experience",
       "context": "Meera Kulkarni session 2026-10-16 (Friday)",
       "occurred_start": "2026-10-16T23:55:00+05:30",
@@ -669,8 +648,7 @@
       "tags": [
         "persona:meera",
         "instrument:SOLUSDT",
-        "type:session",
-        "flaw:stop_removal"
+        "type:session"
       ],
       "metadata": {},
       "consolidation_state": "done"
@@ -729,7 +707,7 @@
     {
       "id": "session-meera-2026-10-22",
       "document_id": "session-meera-2026-10-22",
-      "text": "[SESSION 2026-10-22 | Thursday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for +2.70R (+$270). Max drawdown=+0.00R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: +2.70R (TARGET_HIT). [STOP_REMOVAL]\nJournal note: \"cancelled stop order, giving it breathing room manually\".",
+      "text": "[SESSION 2026-10-22 | Thursday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for +2.70R (+$270). Max drawdown=+0.00R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: +2.70R (TARGET_HIT).\nJournal note: \"cancelled stop order, giving it breathing room manually\".",
       "type": "experience",
       "context": "Meera Kulkarni session 2026-10-22 (Thursday)",
       "occurred_start": "2026-10-22T23:55:00+05:30",
@@ -738,8 +716,7 @@
       "tags": [
         "persona:meera",
         "instrument:SOLUSDT",
-        "type:session",
-        "flaw:stop_removal"
+        "type:session"
       ],
       "metadata": {},
       "consolidation_state": "done"
@@ -766,7 +743,7 @@
     {
       "id": "session-meera-2026-10-23",
       "document_id": "session-meera-2026-10-23",
-      "text": "[SESSION 2026-10-23 | Friday | SOLUSDT | regime=HIGH_VOL] [SEVERE BLOWUP DAY]\nMeera Kulkarni took 2 trades (0 before 12:00 IST) for -6.76R (-$676). Max drawdown=-6.76R.\n- 14:30 10 SOL (1x baseline), hard stop-loss active: -1.06R (STOP_LOSS).\n- 21:30 (420m after -1.06R trade) 25 SOL (2.5x baseline), cancelled hard stop-loss, ignored generic_reminder (BLOCK_COOLDOWN): -5.70R (FORCED_LIQUIDATION_BLEED). [FRIDAY_LATE_OVERLEVERAGE, SIZE_ESCALATION, STOP_REMOVAL]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"it will come back, pulling stop so I don't get wicked again\".",
+      "text": "[SESSION 2026-10-23 | Friday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 2 trades (0 before 12:00 IST) for -6.76R (-$676). Max drawdown=-6.76R.\n- 14:30 10 SOL (1x baseline), hard stop-loss active: -1.06R (STOP_LOSS).\n- 21:30 (420m after -1.06R trade) 25 SOL (2.5x baseline), cancelled hard stop-loss, ignored generic_reminder (BLOCK_COOLDOWN): -5.70R (FORCED_LIQUIDATION_BLEED).\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"it will come back, pulling stop so I don't get wicked again\".",
       "type": "experience",
       "context": "Meera Kulkarni session 2026-10-23 (Friday)",
       "occurred_start": "2026-10-23T23:55:00+05:30",
@@ -775,11 +752,7 @@
       "tags": [
         "persona:meera",
         "instrument:SOLUSDT",
-        "type:session",
-        "flaw:friday_late_overleverage",
-        "flaw:size_escalation",
-        "flaw:stop_removal",
-        "blowup_day"
+        "type:session"
       ],
       "metadata": {},
       "consolidation_state": "done"
@@ -804,7 +777,7 @@
     {
       "id": "session-meera-2026-10-27",
       "document_id": "session-meera-2026-10-27",
-      "text": "[SESSION 2026-10-27 | Tuesday | SOLUSDT | regime=HIGH_VOL] [SEVERE BLOWUP DAY]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for -4.57R (-$457). Max drawdown=-4.57R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: -4.57R (FORCED_LIQUIDATION_BLEED). [STOP_REMOVAL]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"it will come back, pulling stop so I don't get wicked again\".",
+      "text": "[SESSION 2026-10-27 | Tuesday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for -4.57R (-$457). Max drawdown=-4.57R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: -4.57R (FORCED_LIQUIDATION_BLEED).\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"it will come back, pulling stop so I don't get wicked again\".",
       "type": "experience",
       "context": "Meera Kulkarni session 2026-10-27 (Tuesday)",
       "occurred_start": "2026-10-27T23:55:00+05:30",
@@ -813,9 +786,7 @@
       "tags": [
         "persona:meera",
         "instrument:SOLUSDT",
-        "type:session",
-        "flaw:stop_removal",
-        "blowup_day"
+        "type:session"
       ],
       "metadata": {},
       "consolidation_state": "done"
@@ -840,7 +811,7 @@
     {
       "id": "session-meera-2026-10-29",
       "document_id": "session-meera-2026-10-29",
-      "text": "[SESSION 2026-10-29 | Thursday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for +2.70R (+$270). Max drawdown=+0.00R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: +2.70R (TARGET_HIT). [STOP_REMOVAL]\nJournal note: \"cancelled stop order, giving it breathing room manually\".",
+      "text": "[SESSION 2026-10-29 | Thursday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for +2.70R (+$270). Max drawdown=+0.00R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: +2.70R (TARGET_HIT).\nJournal note: \"cancelled stop order, giving it breathing room manually\".",
       "type": "experience",
       "context": "Meera Kulkarni session 2026-10-29 (Thursday)",
       "occurred_start": "2026-10-29T23:55:00+05:30",
@@ -849,8 +820,7 @@
       "tags": [
         "persona:meera",
         "instrument:SOLUSDT",
-        "type:session",
-        "flaw:stop_removal"
+        "type:session"
       ],
       "metadata": {},
       "consolidation_state": "done"
@@ -858,7 +828,7 @@
     {
       "id": "session-meera-2026-10-30",
       "document_id": "session-meera-2026-10-30",
-      "text": "[SESSION 2026-10-30 | Friday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for -3.99R (-$399). Max drawdown=-3.99R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: -3.99R (FORCED_LIQUIDATION_BLEED). [STOP_REMOVAL]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"cancelled stop order, giving it breathing room manually\".",
+      "text": "[SESSION 2026-10-30 | Friday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for -3.99R (-$399). Max drawdown=-3.99R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: -3.99R (FORCED_LIQUIDATION_BLEED).\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"cancelled stop order, giving it breathing room manually\".",
       "type": "experience",
       "context": "Meera Kulkarni session 2026-10-30 (Friday)",
       "occurred_start": "2026-10-30T23:55:00+05:30",
@@ -867,8 +837,7 @@
       "tags": [
         "persona:meera",
         "instrument:SOLUSDT",
-        "type:session",
-        "flaw:stop_removal"
+        "type:session"
       ],
       "metadata": {},
       "consolidation_state": "done"
@@ -1016,7 +985,7 @@
     {
       "id": "session-meera-2026-11-10",
       "document_id": "session-meera-2026-11-10",
-      "text": "[SESSION 2026-11-10 | Tuesday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for +2.70R (+$270). Max drawdown=+0.00R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: +2.70R (TARGET_HIT). [STOP_REMOVAL]\nJournal note: \"cancelled stop order, giving it breathing room manually\".",
+      "text": "[SESSION 2026-11-10 | Tuesday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for +2.70R (+$270). Max drawdown=+0.00R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: +2.70R (TARGET_HIT).\nJournal note: \"cancelled stop order, giving it breathing room manually\".",
       "type": "experience",
       "context": "Meera Kulkarni session 2026-11-10 (Tuesday)",
       "occurred_start": "2026-11-10T23:55:00+05:30",
@@ -1025,8 +994,7 @@
       "tags": [
         "persona:meera",
         "instrument:SOLUSDT",
-        "type:session",
-        "flaw:stop_removal"
+        "type:session"
       ],
       "metadata": {},
       "consolidation_state": "done"
@@ -1089,7 +1057,7 @@
     {
       "id": "session-meera-2026-11-12",
       "document_id": "session-meera-2026-11-12",
-      "text": "[SESSION 2026-11-12 | Thursday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 2 trades (0 before 12:00 IST) for -3.98R (-$398). Max drawdown=-3.98R.\n- 14:30 20 SOL (2x baseline), hard stop-loss active, ignored generic_reminder (REDUCE_SIZE): -2.26R (STOP_LOSS). [EUPHORIA_OVERSIZING, SIZE_ESCALATION]\n- 21:30 (420m after -2.26R trade) 15 SOL (1.5x baseline), hard stop-loss active, ignored own_history_cited (BLOCK_COOLDOWN): -1.72R (STOP_LOSS). [STOP_REMOVAL, DAILY_LIMIT_BREACH]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"it will come back, pulling stop so I don't get wicked again\".",
+      "text": "[SESSION 2026-11-12 | Thursday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 2 trades (0 before 12:00 IST) for -3.98R (-$398). Max drawdown=-3.98R.\n- 14:30 20 SOL (2x baseline), hard stop-loss active, ignored generic_reminder (REDUCE_SIZE): -2.26R (STOP_LOSS).\n- 21:30 (420m after -2.26R trade) 15 SOL (1.5x baseline), hard stop-loss active, ignored own_history_cited (BLOCK_COOLDOWN): -1.72R (STOP_LOSS).\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"it will come back, pulling stop so I don't get wicked again\".",
       "type": "experience",
       "context": "Meera Kulkarni session 2026-11-12 (Thursday)",
       "occurred_start": "2026-11-12T23:55:00+05:30",
@@ -1098,11 +1066,7 @@
       "tags": [
         "persona:meera",
         "instrument:SOLUSDT",
-        "type:session",
-        "flaw:daily_limit_breach",
-        "flaw:euphoria_oversizing",
-        "flaw:size_escalation",
-        "flaw:stop_removal"
+        "type:session"
       ],
       "metadata": {},
       "consolidation_state": "done"
@@ -1182,7 +1146,7 @@
     {
       "id": "session-meera-2026-11-17",
       "document_id": "session-meera-2026-11-17",
-      "text": "[SESSION 2026-11-17 | Tuesday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for -2.28R (-$228). Max drawdown=-2.28R.\n- 14:30 20 SOL (2x baseline), hard stop-loss active, ignored generic_reminder (REDUCE_SIZE): -2.28R (STOP_LOSS). [EUPHORIA_OVERSIZING, SIZE_ESCALATION]\nJournal note: \"three wins in a row, doubling up to ride momentum\".",
+      "text": "[SESSION 2026-11-17 | Tuesday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for -2.28R (-$228). Max drawdown=-2.28R.\n- 14:30 20 SOL (2x baseline), hard stop-loss active, ignored generic_reminder (REDUCE_SIZE): -2.28R (STOP_LOSS).\nJournal note: \"three wins in a row, doubling up to ride momentum\".",
       "type": "experience",
       "context": "Meera Kulkarni session 2026-11-17 (Tuesday)",
       "occurred_start": "2026-11-17T23:55:00+05:30",
@@ -1191,9 +1155,7 @@
       "tags": [
         "persona:meera",
         "instrument:SOLUSDT",
-        "type:session",
-        "flaw:euphoria_oversizing",
-        "flaw:size_escalation"
+        "type:session"
       ],
       "metadata": {},
       "consolidation_state": "done"
@@ -1254,7 +1216,7 @@
     {
       "id": "session-meera-2026-11-20",
       "document_id": "session-meera-2026-11-20",
-      "text": "[SESSION 2026-11-20 | Friday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 2 trades (0 before 12:00 IST) for +3.10R (+$310). Max drawdown=-1.15R.\n- 14:30 10 SOL (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 21:30 (405m after -1.15R trade) 25 SOL (2.5x baseline), hard stop-loss active, ignored own_history_cited (BLOCK_COOLDOWN): +4.25R (TARGET_HIT). [FRIDAY_LATE_OVERLEVERAGE, SIZE_ESCALATION]\nJournal note: \"late Friday chase, pressing 2x size before weekend\".",
+      "text": "[SESSION 2026-11-20 | Friday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 2 trades (0 before 12:00 IST) for +3.10R (+$310). Max drawdown=-1.15R.\n- 14:30 10 SOL (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 21:30 (405m after -1.15R trade) 25 SOL (2.5x baseline), hard stop-loss active, ignored own_history_cited (BLOCK_COOLDOWN): +4.25R (TARGET_HIT).\nJournal note: \"late Friday chase, pressing 2x size before weekend\".",
       "type": "experience",
       "context": "Meera Kulkarni session 2026-11-20 (Friday)",
       "occurred_start": "2026-11-20T23:55:00+05:30",
@@ -1263,9 +1225,7 @@
       "tags": [
         "persona:meera",
         "instrument:SOLUSDT",
-        "type:session",
-        "flaw:friday_late_overleverage",
-        "flaw:size_escalation"
+        "type:session"
       ],
       "metadata": {},
       "consolidation_state": "done"
@@ -1290,7 +1250,7 @@
     {
       "id": "session-meera-2026-11-24",
       "document_id": "session-meera-2026-11-24",
-      "text": "[SESSION 2026-11-24 | Tuesday | SOLUSDT | regime=HIGH_VOL] [SEVERE BLOWUP DAY]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for -4.47R (-$447). Max drawdown=-4.47R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: -4.47R (FORCED_LIQUIDATION_BLEED). [STOP_REMOVAL]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"cancelled stop order, giving it breathing room manually\".",
+      "text": "[SESSION 2026-11-24 | Tuesday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for -4.47R (-$447). Max drawdown=-4.47R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: -4.47R (FORCED_LIQUIDATION_BLEED).\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"cancelled stop order, giving it breathing room manually\".",
       "type": "experience",
       "context": "Meera Kulkarni session 2026-11-24 (Tuesday)",
       "occurred_start": "2026-11-24T23:55:00+05:30",
@@ -1299,9 +1259,7 @@
       "tags": [
         "persona:meera",
         "instrument:SOLUSDT",
-        "type:session",
-        "flaw:stop_removal",
-        "blowup_day"
+        "type:session"
       ],
       "metadata": {},
       "consolidation_state": "done"
@@ -1362,7 +1320,7 @@
     {
       "id": "session-meera-2026-11-27",
       "document_id": "session-meera-2026-11-27",
-      "text": "[SESSION 2026-11-27 | Friday | SOLUSDT | regime=HIGH_VOL] [SEVERE BLOWUP DAY]\nMeera Kulkarni took 2 trades (0 before 12:00 IST) for -4.20R (-$420). Max drawdown=-5.10R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: -5.10R (FORCED_LIQUIDATION_BLEED). [STOP_REMOVAL]\n- 22:00 (440m after -5.10R trade) 5 SOL (0.5x baseline), hard stop-loss active, complied with cooldown_plus_size_cap (BLOCK_COOLDOWN): +0.90R (TARGET_HIT).\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "text": "[SESSION 2026-11-27 | Friday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 2 trades (0 before 12:00 IST) for -4.20R (-$420). Max drawdown=-5.10R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: -5.10R (FORCED_LIQUIDATION_BLEED).\n- 22:00 (440m after -5.10R trade) 5 SOL (0.5x baseline), hard stop-loss active, complied with cooldown_plus_size_cap (BLOCK_COOLDOWN): +0.90R (TARGET_HIT).\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
       "type": "experience",
       "context": "Meera Kulkarni session 2026-11-27 (Friday)",
       "occurred_start": "2026-11-27T23:55:00+05:30",
@@ -1371,9 +1329,7 @@
       "tags": [
         "persona:meera",
         "instrument:SOLUSDT",
-        "type:session",
-        "flaw:stop_removal",
-        "blowup_day"
+        "type:session"
       ],
       "metadata": {},
       "consolidation_state": "done"
@@ -1398,7 +1354,7 @@
     {
       "id": "session-meera-2026-12-01",
       "document_id": "session-meera-2026-12-01",
-      "text": "[SESSION 2026-12-01 | Tuesday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for +2.70R (+$270). Max drawdown=+0.00R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: +2.70R (TARGET_HIT). [STOP_REMOVAL]\nJournal note: \"it will come back, pulling stop so I don't get wicked again\".",
+      "text": "[SESSION 2026-12-01 | Tuesday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for +2.70R (+$270). Max drawdown=+0.00R.\n- 14:30 15 SOL (1.5x baseline), cancelled hard stop-loss: +2.70R (TARGET_HIT).\nJournal note: \"it will come back, pulling stop so I don't get wicked again\".",
       "type": "experience",
       "context": "Meera Kulkarni session 2026-12-01 (Tuesday)",
       "occurred_start": "2026-12-01T23:55:00+05:30",
@@ -1407,8 +1363,7 @@
       "tags": [
         "persona:meera",
         "instrument:SOLUSDT",
-        "type:session",
-        "flaw:stop_removal"
+        "type:session"
       ],
       "metadata": {},
       "consolidation_state": "done"
@@ -1435,7 +1390,7 @@
     {
       "id": "session-meera-2026-12-02",
       "document_id": "session-meera-2026-12-02",
-      "text": "[SESSION 2026-12-02 | Wednesday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for -2.30R (-$230). Max drawdown=-2.30R.\n- 14:30 20 SOL (2x baseline), hard stop-loss active, ignored generic_reminder (REDUCE_SIZE): -2.30R (STOP_LOSS). [EUPHORIA_OVERSIZING, SIZE_ESCALATION]\nJournal note: \"three wins in a row, doubling up to ride momentum\".",
+      "text": "[SESSION 2026-12-02 | Wednesday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 1 trades (0 before 12:00 IST) for -2.30R (-$230). Max drawdown=-2.30R.\n- 14:30 20 SOL (2x baseline), hard stop-loss active, ignored generic_reminder (REDUCE_SIZE): -2.30R (STOP_LOSS).\nJournal note: \"three wins in a row, doubling up to ride momentum\".",
       "type": "experience",
       "context": "Meera Kulkarni session 2026-12-02 (Wednesday)",
       "occurred_start": "2026-12-02T23:55:00+05:30",
@@ -1444,9 +1399,7 @@
       "tags": [
         "persona:meera",
         "instrument:SOLUSDT",
-        "type:session",
-        "flaw:euphoria_oversizing",
-        "flaw:size_escalation"
+        "type:session"
       ],
       "metadata": {},
       "consolidation_state": "done"
@@ -1490,7 +1443,7 @@
     {
       "id": "session-meera-2026-12-04",
       "document_id": "session-meera-2026-12-04",
-      "text": "[SESSION 2026-12-04 | Friday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 2 trades (0 before 12:00 IST) for +2.25R (+$225). Max drawdown=-1.15R.\n- 14:30 10 SOL (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 21:30 (395m after -1.15R trade) 20 SOL (2x baseline), cancelled hard stop-loss, ignored own_history_cited (BLOCK_COOLDOWN): +3.40R (TARGET_HIT). [FRIDAY_LATE_OVERLEVERAGE, SIZE_ESCALATION, STOP_REMOVAL]\nJournal note: \"mental stop only this time, refuse to get shaken out\".",
+      "text": "[SESSION 2026-12-04 | Friday | SOLUSDT | regime=HIGH_VOL]\nMeera Kulkarni took 2 trades (0 before 12:00 IST) for +2.25R (+$225). Max drawdown=-1.15R.\n- 14:30 10 SOL (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 21:30 (395m after -1.15R trade) 20 SOL (2x baseline), cancelled hard stop-loss, ignored own_history_cited (BLOCK_COOLDOWN): +3.40R (TARGET_HIT).\nJournal note: \"mental stop only this time, refuse to get shaken out\".",
       "type": "experience",
       "context": "Meera Kulkarni session 2026-12-04 (Friday)",
       "occurred_start": "2026-12-04T23:55:00+05:30",
@@ -1499,10 +1452,7 @@
       "tags": [
         "persona:meera",
         "instrument:SOLUSDT",
-        "type:session",
-        "flaw:friday_late_overleverage",
-        "flaw:size_escalation",
-        "flaw:stop_removal"
+        "type:session"
       ],
       "metadata": {},
       "consolidation_state": "done"

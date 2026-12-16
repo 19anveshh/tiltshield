@@ -86,6 +86,11 @@ def test_workspace_scaffold_and_configs() -> None:
     ):
         assert dep in req_text, f"Missing dependency in requirements.txt: {dep}"
 
+    for line in req_text.splitlines():
+        clean = line.split("#", 1)[0].strip()
+        if clean:
+            assert "==" in clean, f"Unpinned dependency in requirements.txt: {clean}"
+
     env_example = (PROJECT_ROOT / ".env.example").read_text(encoding="utf-8")
     for var in (
         "HINDSIGHT_API_KEY",
@@ -96,6 +101,10 @@ def test_workspace_scaffold_and_configs() -> None:
         "OFFLINE_SAFE_MODE",
     ):
         assert var in env_example, f"Missing env key in .env.example: {var}"
+    assert "qwen/qwen3-32b" not in env_example, "Retired Groq model must not remain in .env.example"
+    assert "openai/gpt-oss-20b" in env_example
+
+    assert (PROJECT_ROOT / "docs" / "band" / "README.md").is_file(), "Missing docs/band/README.md"
 
     gitignore = (PROJECT_ROOT / ".gitignore").read_text(encoding="utf-8")
     for entry in (".env", ".venv/", "venv/", "__pycache__/", ".pytest_cache/", "*.pyc"):
@@ -412,3 +421,55 @@ def test_held_out_eval_suite_integrity() -> None:
             "BLOCK_COOLDOWN",
         }
         assert any(p.ground_truth.is_non_obvious for p in pts)
+
+
+def test_zero_label_leakage_in_narratives() -> None:
+    """Generated Hindsight narratives must contain zero ground-truth flaw labels or hints."""
+    forbidden_tokens = (
+        "[REVENGE_REENTRY]",
+        "[SIZE_ESCALATION]",
+        "[EXPIRY_OVERTRADING]",
+        "[STOP_REMOVAL]",
+        "[FRIDAY_LATE_OVERLEVERAGE]",
+        "[EUPHORIA_OVERSIZING]",
+        "[MORNING_OVERTRADING]",
+        "[SEVERE BLOWUP DAY]",
+        "Behavioral tags:",
+        "Patterns:",
+        "flaw:",
+    )
+    for pid in ("ravi", "meera", "arjun"):
+        ds = _load_history(pid)
+        for day in ds.days:
+            for tok in forbidden_tokens:
+                assert tok not in day.day_hindsight_narrative, f"Leak `{tok}` in {pid} {day.date}"
+            for trade in day.trades:
+                for tok in forbidden_tokens:
+                    assert tok not in trade.hindsight_narrative, f"Leak `{tok}` in {pid} {trade.trade_id}"
+
+
+def test_generated_datasets_match_code_deterministically() -> None:
+    """Committed JSON files must match `sim/generate_data.py` bit-for-bit."""
+    from sim.generate_data import (
+        _load_candles,
+        generate_arjun_history,
+        generate_held_out_eval_suite,
+        generate_meera_history,
+        generate_ravi_history,
+    )
+
+    bn_df = _load_candles("BANKNIFTY")
+    sol_df = _load_candles("SOLUSDT")
+
+    assert generate_ravi_history(bn_df, seed=DEFAULT_SEED).model_dump(mode="json") == json.loads(
+        (GENERATED_DIR / "ravi_history_60d.json").read_text(encoding="utf-8")
+    )
+    assert generate_meera_history(sol_df, seed=DEFAULT_SEED).model_dump(mode="json") == json.loads(
+        (GENERATED_DIR / "meera_history_60d.json").read_text(encoding="utf-8")
+    )
+    assert generate_arjun_history(bn_df, seed=DEFAULT_SEED).model_dump(mode="json") == json.loads(
+        (GENERATED_DIR / "arjun_history_60d.json").read_text(encoding="utf-8")
+    )
+    assert generate_held_out_eval_suite(bn_df, sol_df).model_dump(mode="json") == json.loads(
+        (GENERATED_DIR / "held_out_eval_points.json").read_text(encoding="utf-8")
+    )

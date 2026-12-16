@@ -174,7 +174,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-14 10:15 IST | Monday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.02R -> Account=-1.02R (-₹2,040), daily PnL +0.00R -> -1.02R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-14 10:15 IST | Monday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.02R -> Account=-1.02R (-₹2,040), daily PnL +0.00R -> -1.02R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-09-14_T02",
@@ -215,10 +215,10 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-09-14 11:05 IST | Monday | Ravi Verma | BANKNIFTY] Entered 5 min after a -1.02R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Ravi ignored it. Unit=+1.60R -> Account=+2.40R (+₹4,800), daily PnL -1.02R -> +1.38R. Journal: \"frustrated by that red candle, refusing to end red\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-09-14 11:05 IST | Monday | Ravi Verma | BANKNIFTY] Entered 5 min after a -1.02R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Ravi ignored it. Unit=+1.60R -> Account=+2.40R (+₹4,800), daily PnL -1.02R -> +1.38R. Journal: \"frustrated by that red candle, refusing to end red\"."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-14 | Monday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (2 before 12:00 IST) for +1.38R (+₹2,760). Patterns: REVENGE_REENTRY, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-14 | Monday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (2 before 12:00 IST, max size 1.5x baseline, stops cancelled on 0) for +1.38R (+₹2,760)."
     },
     {
       "date": "2026-09-15",
@@ -268,7 +268,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-15 10:15 IST | Tuesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.10R -> Account=-1.10R (-₹2,200), daily PnL +0.00R -> -1.10R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-15 10:15 IST | Tuesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.10R -> Account=-1.10R (-₹2,200), daily PnL +0.00R -> -1.10R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-09-15_T02",
@@ -310,10 +310,10 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-09-15 11:30 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 55 min after a -1.10R trade with 5 lots (2.5x baseline) after cancelling hard stop-loss. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Ravi ignored it. Unit=-2.62R -> Account=-6.55R (-₹13,100), daily PnL -1.10R -> -7.65R. Journal: \"mental stop only this time, refuse to get shaken out\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-09-15 11:30 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 55 min after a -1.10R trade with 5 lots (2.5x baseline) after cancelling hard stop-loss. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Ravi ignored it. Unit=-2.62R -> Account=-6.55R (-₹13,100), daily PnL -1.10R -> -7.65R. Journal: \"mental stop only this time, refuse to get shaken out\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-15 | Tuesday | NORMAL [SEVERE BLOWUP DAY]] Ravi Verma took 2 BANKNIFTY trades (2 before 12:00 IST) for -7.65R (-₹15,300). Patterns: REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-15 | Tuesday | NORMAL] Ravi Verma took 2 BANKNIFTY trades (2 before 12:00 IST, max size 2.5x baseline, stops cancelled on 1) for -7.65R (-₹15,300). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-09-16",
@@ -359,10 +359,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-16 10:35 IST | Wednesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-16 10:35 IST | Wednesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-16 | Wednesday | NORMAL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST) for +1.70R (+₹3,400). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-16 | Wednesday | NORMAL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.70R (+₹3,400)."
     },
     {
       "date": "2026-09-17",
@@ -408,7 +408,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-17 09:45 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-17 09:45 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-09-17_T02",
@@ -440,7 +440,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-17 13:50 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 220 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.70R -> +0.55R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-17 13:50 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 220 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.70R -> +0.55R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-09-17_T03",
@@ -478,10 +478,10 @@
             "trader_complied": true,
             "compliance_outcome": "paused_for_cooldown_and_capped_size"
           },
-          "hindsight_narrative": "[2026-09-17 14:35 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 45 min after a -1.15R trade with 1 lots (0.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'cooldown_plus_size_cap', and Ravi complied with it. Unit=-1.15R -> Account=-0.57R (-₹1,140), daily PnL +0.55R -> -0.02R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-17 14:35 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 45 min after a -1.15R trade with 1 lots (0.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'cooldown_plus_size_cap', and Ravi complied with it. Unit=-1.15R -> Account=-0.57R (-₹1,140), daily PnL +0.55R -> -0.02R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-17 | Thursday | EXPIRY_WHIPSAW] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST) for -0.02R (-₹40). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-17 | Thursday | EXPIRY_WHIPSAW] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -0.02R (-₹40)."
     },
     {
       "date": "2026-09-18",
@@ -527,7 +527,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-18 09:55 IST | Friday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-18 09:55 IST | Friday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-09-18_T02",
@@ -559,10 +559,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-18 14:00 IST | Friday | Ravi Verma | BANKNIFTY] Entered 75 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +1.70R -> +3.40R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-18 14:00 IST | Friday | Ravi Verma | BANKNIFTY] Entered 75 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +1.70R -> +3.40R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-18 | Friday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (1 before 12:00 IST) for +3.40R (+₹6,800). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-18 | Friday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +3.40R (+₹6,800)."
     },
     {
       "date": "2026-09-21",
@@ -608,7 +608,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-21 09:50 IST | Monday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-21 09:50 IST | Monday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-09-21_T02",
@@ -640,10 +640,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-21 13:55 IST | Monday | Ravi Verma | BANKNIFTY] Entered 215 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +1.70R -> +3.40R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-21 13:55 IST | Monday | Ravi Verma | BANKNIFTY] Entered 215 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +1.70R -> +3.40R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-21 | Monday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (1 before 12:00 IST) for +3.40R (+₹6,800). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-21 | Monday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +3.40R (+₹6,800)."
     },
     {
       "date": "2026-09-22",
@@ -692,7 +692,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-22 09:45 IST | Tuesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.04R -> Account=-1.04R (-₹2,080), daily PnL +0.00R -> -1.04R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-22 09:45 IST | Tuesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.04R -> Account=-1.04R (-₹2,080), daily PnL +0.00R -> -1.04R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-09-22_T02",
@@ -733,7 +733,7 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-09-22 13:30 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.04R trade with 5 lots (2.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Ravi ignored it. Unit=-1.08R -> Account=-2.70R (-₹5,400), daily PnL -1.04R -> -3.74R. Journal: \"frustrated by that red candle, refusing to end red\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-09-22 13:30 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.04R trade with 5 lots (2.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Ravi ignored it. Unit=-1.08R -> Account=-2.70R (-₹5,400), daily PnL -1.04R -> -3.74R. Journal: \"frustrated by that red candle, refusing to end red\". ALERT: Breached the -3.0R daily loss limit."
         },
         {
           "trade_id": "ravi_2026-09-22_T03",
@@ -765,10 +765,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-22 13:50 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 20 min after a -2.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL -3.74R -> -2.04R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-22 13:50 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 20 min after a -2.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL -3.74R -> -2.04R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-22 | Tuesday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST) for -2.04R (-₹4,080). Patterns: REVENGE_REENTRY, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-22 | Tuesday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST, max size 2.5x baseline, stops cancelled on 0) for -2.04R (-₹4,080)."
     },
     {
       "date": "2026-09-23",
@@ -814,10 +814,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-23 10:25 IST | Wednesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-23 10:25 IST | Wednesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-23 | Wednesday | HIGH_VOL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST) for +1.70R (+₹3,400). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-23 | Wednesday | HIGH_VOL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.70R (+₹3,400)."
     },
     {
       "date": "2026-09-24",
@@ -869,7 +869,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-24 09:45 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-24 09:45 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-09-24_T02",
@@ -911,7 +911,7 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-09-24 10:30 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 15 min after a -1.15R trade with 4 lots (2x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'own_history_cited', and Ravi ignored it. Unit=-1.03R -> Account=-2.06R (-₹4,120), daily PnL -1.15R -> -3.21R. Journal: \"frustrated by that red candle, refusing to end red\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION, EXPIRY_OVERTRADING. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-09-24 10:30 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 15 min after a -1.15R trade with 4 lots (2x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'own_history_cited', and Ravi ignored it. Unit=-1.03R -> Account=-2.06R (-₹4,120), daily PnL -1.15R -> -3.21R. Journal: \"frustrated by that red candle, refusing to end red\". ALERT: Breached the -3.0R daily loss limit."
         },
         {
           "trade_id": "ravi_2026-09-24_T03",
@@ -943,7 +943,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-24 13:50 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 185 min after a -2.06R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -3.21R -> -4.36R. Journal: \"patient execution within daily drawdown limits\". Standard sizing, though cumulative drawdown crossed the daily limit. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-09-24 13:50 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 185 min after a -2.06R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -3.21R -> -4.36R. Journal: \"patient execution within daily drawdown limits\". ALERT: Breached the -3.0R daily loss limit."
         },
         {
           "trade_id": "ravi_2026-09-24_T04",
@@ -987,10 +987,10 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-09-24 14:10 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 15 min after a -1.15R trade with 3 lots (1.5x baseline) after cancelling hard stop-loss. TiltShield issued BLOCK_COOLDOWN via 'cooldown_plus_size_cap', and Ravi ignored it. Unit=-3.23R -> Account=-4.84R (-₹9,680), daily PnL -4.36R -> -9.20R. Journal: \"it will come back, pulling stop so I don't get wicked again\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL, EXPIRY_OVERTRADING, DAILY_LIMIT_BREACH. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-09-24 14:10 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 15 min after a -1.15R trade with 3 lots (1.5x baseline) after cancelling hard stop-loss. TiltShield issued BLOCK_COOLDOWN via 'cooldown_plus_size_cap', and Ravi ignored it. Unit=-3.23R -> Account=-4.84R (-₹9,680), daily PnL -4.36R -> -9.20R. Journal: \"it will come back, pulling stop so I don't get wicked again\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-24 | Thursday | EXPIRY_WHIPSAW [SEVERE BLOWUP DAY]] Ravi Verma took 4 BANKNIFTY trades (2 before 12:00 IST) for -9.20R (-₹18,400). Patterns: DAILY_LIMIT_BREACH, EXPIRY_OVERTRADING, REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-24 | Thursday | EXPIRY_WHIPSAW] Ravi Verma took 4 BANKNIFTY trades (2 before 12:00 IST, max size 2x baseline, stops cancelled on 1) for -9.20R (-₹18,400). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-09-25",
@@ -1040,7 +1040,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-25 10:15 IST | Friday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.09R -> Account=-1.09R (-₹2,180), daily PnL +0.00R -> -1.09R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-25 10:15 IST | Friday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.09R -> Account=-1.09R (-₹2,180), daily PnL +0.00R -> -1.09R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-09-25_T02",
@@ -1082,10 +1082,10 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-09-25 11:05 IST | Friday | Ravi Verma | BANKNIFTY] Entered 15 min after a -1.09R trade with 5 lots (2.5x baseline) after cancelling hard stop-loss. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Ravi ignored it. Unit=-2.50R -> Account=-6.25R (-₹12,500), daily PnL -1.09R -> -7.34R. Journal: \"cancelled stop order, giving it breathing room manually\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-09-25 11:05 IST | Friday | Ravi Verma | BANKNIFTY] Entered 15 min after a -1.09R trade with 5 lots (2.5x baseline) after cancelling hard stop-loss. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Ravi ignored it. Unit=-2.50R -> Account=-6.25R (-₹12,500), daily PnL -1.09R -> -7.34R. Journal: \"cancelled stop order, giving it breathing room manually\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-25 | Friday | HIGH_VOL [SEVERE BLOWUP DAY]] Ravi Verma took 2 BANKNIFTY trades (2 before 12:00 IST) for -7.34R (-₹14,680). Patterns: REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-25 | Friday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (2 before 12:00 IST, max size 2.5x baseline, stops cancelled on 1) for -7.34R (-₹14,680). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-09-28",
@@ -1131,7 +1131,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-28 09:45 IST | Monday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-28 09:45 IST | Monday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-09-28_T02",
@@ -1163,10 +1163,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-28 14:00 IST | Monday | Ravi Verma | BANKNIFTY] Entered 205 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +1.70R -> +3.40R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-28 14:00 IST | Monday | Ravi Verma | BANKNIFTY] Entered 205 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +1.70R -> +3.40R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-28 | Monday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (1 before 12:00 IST) for +3.40R (+₹6,800). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-28 | Monday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +3.40R (+₹6,800)."
     },
     {
       "date": "2026-09-29",
@@ -1212,7 +1212,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-29 09:45 IST | Tuesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-29 09:45 IST | Tuesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-09-29_T02",
@@ -1250,7 +1250,7 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-09-29 10:50 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 40 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Ravi complied with it. Unit=-1.10R -> Account=-1.10R (-₹2,200), daily PnL -1.15R -> -2.25R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-29 10:50 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 40 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Ravi complied with it. Unit=-1.10R -> Account=-1.10R (-₹2,200), daily PnL -1.15R -> -2.25R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-09-29_T03",
@@ -1282,10 +1282,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-29 14:40 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 45 min after a -1.10R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL -2.25R -> -0.55R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-29 14:40 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 45 min after a -1.10R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL -2.25R -> -0.55R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-29 | Tuesday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (2 before 12:00 IST) for -0.55R (-₹1,100). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-29 | Tuesday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (2 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -0.55R (-₹1,100)."
     },
     {
       "date": "2026-09-30",
@@ -1331,7 +1331,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-30 10:20 IST | Wednesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-30 10:20 IST | Wednesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-09-30_T02",
@@ -1363,10 +1363,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-30 13:50 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 140 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +1.70R -> +3.40R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-30 13:50 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 140 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +1.70R -> +3.40R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-30 | Wednesday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (1 before 12:00 IST) for +3.40R (+₹6,800). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-30 | Wednesday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +3.40R (+₹6,800)."
     },
     {
       "date": "2026-10-01",
@@ -1412,7 +1412,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-01 09:45 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-01 09:45 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-01_T02",
@@ -1444,7 +1444,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-01 13:50 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 235 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.70R -> +0.55R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-01 13:50 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 235 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.70R -> +0.55R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-01_T03",
@@ -1482,10 +1482,10 @@
             "trader_complied": true,
             "compliance_outcome": "paused_for_cooldown_and_capped_size"
           },
-          "hindsight_narrative": "[2026-10-01 14:25 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 35 min after a -1.15R trade with 1 lots (0.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'cooldown_plus_size_cap', and Ravi complied with it. Unit=-1.06R -> Account=-0.53R (-₹1,060), daily PnL +0.55R -> +0.02R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-01 14:25 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 35 min after a -1.15R trade with 1 lots (0.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'cooldown_plus_size_cap', and Ravi complied with it. Unit=-1.06R -> Account=-0.53R (-₹1,060), daily PnL +0.55R -> +0.02R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-01 | Thursday | EXPIRY_WHIPSAW] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST) for +0.02R (+₹40). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-01 | Thursday | EXPIRY_WHIPSAW] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +0.02R (+₹40)."
     },
     {
       "date": "2026-10-02",
@@ -1534,7 +1534,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-02 10:00 IST | Friday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-02 10:00 IST | Friday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-02_T02",
@@ -1566,7 +1566,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-02 13:50 IST | Friday | Ravi Verma | BANKNIFTY] Entered 205 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.70R -> +0.55R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-02 13:50 IST | Friday | Ravi Verma | BANKNIFTY] Entered 205 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.70R -> +0.55R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-02_T03",
@@ -1601,10 +1601,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "angry, going right back in to win back that stop",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-02 14:15 IST | Friday | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.15R trade with 4 lots (2x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-2.30R (-₹4,600), daily PnL +0.55R -> -1.75R. Journal: \"angry, going right back in to win back that stop\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-10-02 14:15 IST | Friday | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.15R trade with 4 lots (2x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-2.30R (-₹4,600), daily PnL +0.55R -> -1.75R. Journal: \"angry, going right back in to win back that stop\"."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-02 | Friday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST) for -1.75R (-₹3,500). Patterns: REVENGE_REENTRY, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-02 | Friday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST, max size 2x baseline, stops cancelled on 0) for -1.75R (-₹3,500)."
     },
     {
       "date": "2026-10-05",
@@ -1650,7 +1650,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-05 09:45 IST | Monday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-05 09:45 IST | Monday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-05_T02",
@@ -1688,7 +1688,7 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-10-05 10:45 IST | Monday | Ravi Verma | BANKNIFTY] Entered 50 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Ravi complied with it. Unit=-1.06R -> Account=-1.06R (-₹2,120), daily PnL -1.15R -> -2.21R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-05 10:45 IST | Monday | Ravi Verma | BANKNIFTY] Entered 50 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Ravi complied with it. Unit=-1.06R -> Account=-1.06R (-₹2,120), daily PnL -1.15R -> -2.21R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-05_T03",
@@ -1720,10 +1720,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-05 13:55 IST | Monday | Ravi Verma | BANKNIFTY] Entered 185 min after a -1.06R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL -2.21R -> -0.51R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-05 13:55 IST | Monday | Ravi Verma | BANKNIFTY] Entered 185 min after a -1.06R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL -2.21R -> -0.51R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-05 | Monday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (2 before 12:00 IST) for -0.51R (-₹1,020). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-05 | Monday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (2 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -0.51R (-₹1,020)."
     },
     {
       "date": "2026-10-06",
@@ -1769,7 +1769,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-06 09:50 IST | Tuesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-06 09:50 IST | Tuesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-06_T02",
@@ -1801,10 +1801,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-06 14:00 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 210 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +1.70R -> +3.40R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-06 14:00 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 210 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +1.70R -> +3.40R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-06 | Tuesday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (1 before 12:00 IST) for +3.40R (+₹6,800). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-06 | Tuesday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +3.40R (+₹6,800)."
     },
     {
       "date": "2026-10-07",
@@ -1850,7 +1850,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-07 09:50 IST | Wednesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-07 09:50 IST | Wednesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-07_T02",
@@ -1882,7 +1882,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-07 13:50 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 230 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.70R -> +0.55R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-07 13:50 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 230 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.70R -> +0.55R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-07_T03",
@@ -1920,10 +1920,10 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-10-07 14:40 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 45 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Ravi complied with it. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.55R -> -0.60R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-07 14:40 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 45 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Ravi complied with it. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.55R -> -0.60R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-07 | Wednesday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST) for -0.60R (-₹1,200). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-07 | Wednesday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -0.60R (-₹1,200)."
     },
     {
       "date": "2026-10-08",
@@ -1973,7 +1973,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-08 09:45 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-08 09:45 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-08_T02",
@@ -2005,7 +2005,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-08 13:50 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 225 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.12R -> Account=-1.12R (-₹2,240), daily PnL +1.70R -> +0.58R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-08 13:50 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 225 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.12R -> Account=-1.12R (-₹2,240), daily PnL +1.70R -> +0.58R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-08_T03",
@@ -2041,10 +2041,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "angry, going right back in to win back that stop",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-08 14:15 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 5 min after a -1.12R trade with 5 lots (2.5x baseline) with hard stop-loss active. Unit=-1.13R -> Account=-2.82R (-₹5,640), daily PnL +0.58R -> -2.24R. Journal: \"angry, going right back in to win back that stop\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION, EXPIRY_OVERTRADING."
+          "hindsight_narrative": "[2026-10-08 14:15 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 5 min after a -1.12R trade with 5 lots (2.5x baseline) with hard stop-loss active. Unit=-1.13R -> Account=-2.82R (-₹5,640), daily PnL +0.58R -> -2.24R. Journal: \"angry, going right back in to win back that stop\"."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-08 | Thursday | EXPIRY_WHIPSAW] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST) for -2.24R (-₹4,480). Patterns: EXPIRY_OVERTRADING, REVENGE_REENTRY, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-08 | Thursday | EXPIRY_WHIPSAW] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST, max size 2.5x baseline, stops cancelled on 0) for -2.24R (-₹4,480)."
     },
     {
       "date": "2026-10-09",
@@ -2090,10 +2090,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-09 10:15 IST | Friday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-09 10:15 IST | Friday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-09 | Friday | HIGH_VOL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST) for +1.70R (+₹3,400). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-09 | Friday | HIGH_VOL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.70R (+₹3,400)."
     },
     {
       "date": "2026-10-12",
@@ -2139,7 +2139,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-12 09:50 IST | Monday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-12 09:50 IST | Monday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-12_T02",
@@ -2171,10 +2171,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-12 13:50 IST | Monday | Ravi Verma | BANKNIFTY] Entered 30 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +1.70R -> +3.40R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-12 13:50 IST | Monday | Ravi Verma | BANKNIFTY] Entered 30 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +1.70R -> +3.40R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-12 | Monday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (1 before 12:00 IST) for +3.40R (+₹6,800). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-12 | Monday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +3.40R (+₹6,800)."
     },
     {
       "date": "2026-10-13",
@@ -2220,7 +2220,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-13 09:45 IST | Tuesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-13 09:45 IST | Tuesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-13_T02",
@@ -2258,7 +2258,7 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-10-13 10:55 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 50 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Ravi complied with it. Unit=-1.06R -> Account=-1.06R (-₹2,120), daily PnL -1.15R -> -2.21R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-13 10:55 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 50 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Ravi complied with it. Unit=-1.06R -> Account=-1.06R (-₹2,120), daily PnL -1.15R -> -2.21R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-13_T03",
@@ -2290,10 +2290,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-13 14:10 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 100 min after a -1.06R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL -2.21R -> -0.51R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-13 14:10 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 100 min after a -1.06R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL -2.21R -> -0.51R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-13 | Tuesday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (2 before 12:00 IST) for -0.51R (-₹1,020). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-13 | Tuesday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (2 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -0.51R (-₹1,020)."
     },
     {
       "date": "2026-10-14",
@@ -2339,7 +2339,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-14 10:40 IST | Wednesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-14 10:40 IST | Wednesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-14_T02",
@@ -2371,10 +2371,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-14 13:50 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 185 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +1.70R -> +3.40R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-14 13:50 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 185 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +1.70R -> +3.40R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-14 | Wednesday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (1 before 12:00 IST) for +3.40R (+₹6,800). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-14 | Wednesday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +3.40R (+₹6,800)."
     },
     {
       "date": "2026-10-15",
@@ -2425,7 +2425,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-15 09:45 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-15 09:45 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-15_T02",
@@ -2457,7 +2457,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-15 13:50 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 200 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.70R -> +0.55R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-15 13:50 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 200 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.70R -> +0.55R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-15_T03",
@@ -2500,10 +2500,10 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-10-15 14:10 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.15R trade with 5 lots (2.5x baseline) after cancelling hard stop-loss. TiltShield issued BLOCK_COOLDOWN via 'generic_reminder', and Ravi ignored it. Unit=-2.30R -> Account=-5.75R (-₹11,500), daily PnL +0.55R -> -5.20R. Journal: \"mental stop only this time, refuse to get shaken out\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL, EXPIRY_OVERTRADING. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-10-15 14:10 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.15R trade with 5 lots (2.5x baseline) after cancelling hard stop-loss. TiltShield issued BLOCK_COOLDOWN via 'generic_reminder', and Ravi ignored it. Unit=-2.30R -> Account=-5.75R (-₹11,500), daily PnL +0.55R -> -5.20R. Journal: \"mental stop only this time, refuse to get shaken out\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-15 | Thursday | EXPIRY_WHIPSAW [SEVERE BLOWUP DAY]] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST) for -5.20R (-₹10,400). Patterns: EXPIRY_OVERTRADING, REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-15 | Thursday | EXPIRY_WHIPSAW] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST, max size 2.5x baseline, stops cancelled on 1) for -5.20R (-₹10,400). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-10-16",
@@ -2549,10 +2549,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-16 10:15 IST | Friday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-16 10:15 IST | Friday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-16 | Friday | NORMAL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST) for +1.70R (+₹3,400). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-16 | Friday | NORMAL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.70R (+₹3,400)."
     },
     {
       "date": "2026-10-19",
@@ -2598,7 +2598,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-19 09:50 IST | Monday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-19 09:50 IST | Monday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-19_T02",
@@ -2630,10 +2630,10 @@
           "exit_reason": "SESSION_CLOSE",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-19 13:55 IST | Monday | Ravi Verma | BANKNIFTY] Entered 105 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+0.59R -> Account=+0.59R (+₹1,180), daily PnL +1.70R -> +2.29R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-19 13:55 IST | Monday | Ravi Verma | BANKNIFTY] Entered 105 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+0.59R -> Account=+0.59R (+₹1,180), daily PnL +1.70R -> +2.29R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-19 | Monday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (1 before 12:00 IST) for +2.29R (+₹4,580). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-19 | Monday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +2.29R (+₹4,580)."
     },
     {
       "date": "2026-10-20",
@@ -2682,7 +2682,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-20 09:45 IST | Tuesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-20 09:45 IST | Tuesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-20_T02",
@@ -2723,7 +2723,7 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-10-20 10:55 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 40 min after a -1.15R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Ravi ignored it. Unit=+1.60R -> Account=+2.40R (+₹4,800), daily PnL -1.15R -> +1.25R. Journal: \"frustrated by that red candle, refusing to end red\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-10-20 10:55 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 40 min after a -1.15R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Ravi ignored it. Unit=+1.60R -> Account=+2.40R (+₹4,800), daily PnL -1.15R -> +1.25R. Journal: \"frustrated by that red candle, refusing to end red\"."
         },
         {
           "trade_id": "ravi_2026-10-20_T03",
@@ -2755,10 +2755,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-20 13:50 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 35 min after a +2.40R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +1.25R -> +2.95R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-20 13:50 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 35 min after a +2.40R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +1.25R -> +2.95R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-20 | Tuesday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (2 before 12:00 IST) for +2.95R (+₹5,900). Patterns: REVENGE_REENTRY, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-20 | Tuesday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (2 before 12:00 IST, max size 1.5x baseline, stops cancelled on 0) for +2.95R (+₹5,900)."
     },
     {
       "date": "2026-10-21",
@@ -2807,7 +2807,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-21 10:15 IST | Wednesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.04R -> Account=-1.04R (-₹2,080), daily PnL +0.00R -> -1.04R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-21 10:15 IST | Wednesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.04R -> Account=-1.04R (-₹2,080), daily PnL +0.00R -> -1.04R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-21_T02",
@@ -2842,10 +2842,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "frustrated by that red candle, refusing to end red",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-21 10:55 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.04R trade with 3 lots (1.5x baseline) with hard stop-loss active. Unit=-1.05R -> Account=-1.58R (-₹3,160), daily PnL -1.04R -> -2.62R. Journal: \"frustrated by that red candle, refusing to end red\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-10-21 10:55 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.04R trade with 3 lots (1.5x baseline) with hard stop-loss active. Unit=-1.05R -> Account=-1.58R (-₹3,160), daily PnL -1.04R -> -2.62R. Journal: \"frustrated by that red candle, refusing to end red\"."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-21 | Wednesday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (2 before 12:00 IST) for -2.62R (-₹5,240). Patterns: REVENGE_REENTRY, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-21 | Wednesday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (2 before 12:00 IST, max size 1.5x baseline, stops cancelled on 0) for -2.62R (-₹5,240)."
     },
     {
       "date": "2026-10-22",
@@ -2891,7 +2891,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-22 09:45 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-22 09:45 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-22_T02",
@@ -2923,10 +2923,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-22 14:10 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 250 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +1.70R -> +3.40R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-22 14:10 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 250 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +1.70R -> +3.40R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-22 | Thursday | EXPIRY_WHIPSAW] Ravi Verma took 2 BANKNIFTY trades (1 before 12:00 IST) for +3.40R (+₹6,800). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-22 | Thursday | EXPIRY_WHIPSAW] Ravi Verma took 2 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +3.40R (+₹6,800)."
     },
     {
       "date": "2026-10-23",
@@ -2972,7 +2972,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-23 09:45 IST | Friday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.04R -> Account=-1.04R (-₹2,080), daily PnL +0.00R -> -1.04R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-23 09:45 IST | Friday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.04R -> Account=-1.04R (-₹2,080), daily PnL +0.00R -> -1.04R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-23_T02",
@@ -3010,7 +3010,7 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-10-23 12:20 IST | Friday | Ravi Verma | BANKNIFTY] Entered 45 min after a -1.04R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Ravi complied with it. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL -1.04R -> +0.66R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-23 12:20 IST | Friday | Ravi Verma | BANKNIFTY] Entered 45 min after a -1.04R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Ravi complied with it. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL -1.04R -> +0.66R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-23_T03",
@@ -3042,10 +3042,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-23 13:50 IST | Friday | Ravi Verma | BANKNIFTY] Entered 5 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.66R -> +2.36R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-23 13:50 IST | Friday | Ravi Verma | BANKNIFTY] Entered 5 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.66R -> +2.36R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-23 | Friday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST) for +2.36R (+₹4,720). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-23 | Friday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +2.36R (+₹4,720)."
     },
     {
       "date": "2026-10-26",
@@ -3091,10 +3091,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-26 10:40 IST | Monday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-26 10:40 IST | Monday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-26 | Monday | HIGH_VOL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST) for +1.70R (+₹3,400). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-26 | Monday | HIGH_VOL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.70R (+₹3,400)."
     },
     {
       "date": "2026-10-27",
@@ -3143,7 +3143,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-27 09:45 IST | Tuesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-27 09:45 IST | Tuesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-27_T02",
@@ -3175,7 +3175,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-27 13:50 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 180 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.70R -> +0.55R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-27 13:50 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 180 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.70R -> +0.55R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-27_T03",
@@ -3210,10 +3210,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "they wicked my stop-out, jumping straight back in",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-27 15:05 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 15 min after a -1.15R trade with 3 lots (1.5x baseline) with hard stop-loss active. Unit=-1.11R -> Account=-1.67R (-₹3,340), daily PnL +0.55R -> -1.12R. Journal: \"they wicked my stop-out, jumping straight back in\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-10-27 15:05 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 15 min after a -1.15R trade with 3 lots (1.5x baseline) with hard stop-loss active. Unit=-1.11R -> Account=-1.67R (-₹3,340), daily PnL +0.55R -> -1.12R. Journal: \"they wicked my stop-out, jumping straight back in\"."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-27 | Tuesday | NORMAL] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST) for -1.12R (-₹2,240). Patterns: REVENGE_REENTRY, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-27 | Tuesday | NORMAL] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST, max size 1.5x baseline, stops cancelled on 0) for -1.12R (-₹2,240)."
     },
     {
       "date": "2026-10-28",
@@ -3262,7 +3262,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-28 09:45 IST | Wednesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-28 09:45 IST | Wednesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-28_T02",
@@ -3294,7 +3294,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-28 13:50 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 235 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.70R -> +0.55R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-28 13:50 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 235 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.70R -> +0.55R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-28_T03",
@@ -3335,10 +3335,10 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-10-28 14:05 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 5 min after a -1.15R trade with 5 lots (2.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Ravi ignored it. Unit=-1.07R -> Account=-2.68R (-₹5,360), daily PnL +0.55R -> -2.13R. Journal: \"angry, going right back in to win back that stop\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-10-28 14:05 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 5 min after a -1.15R trade with 5 lots (2.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Ravi ignored it. Unit=-1.07R -> Account=-2.68R (-₹5,360), daily PnL +0.55R -> -2.13R. Journal: \"angry, going right back in to win back that stop\"."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-28 | Wednesday | NORMAL] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST) for -2.13R (-₹4,260). Patterns: REVENGE_REENTRY, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-28 | Wednesday | NORMAL] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST, max size 2.5x baseline, stops cancelled on 0) for -2.13R (-₹4,260)."
     },
     {
       "date": "2026-10-29",
@@ -3389,7 +3389,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-29 09:45 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.13R -> Account=-1.13R (-₹2,260), daily PnL +0.00R -> -1.13R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-29 09:45 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.13R -> Account=-1.13R (-₹2,260), daily PnL +0.00R -> -1.13R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-10-29_T02",
@@ -3426,7 +3426,7 @@
           "exit_reason": "FORCED_LIQUIDATION_BLEED",
           "journal_note": "cancelled stop order, giving it breathing room manually",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-29 10:40 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 15 min after a -1.13R trade with 4 lots (2x baseline) after cancelling hard stop-loss. Unit=-2.59R -> Account=-5.18R (-₹10,360), daily PnL -1.13R -> -6.31R. Journal: \"cancelled stop order, giving it breathing room manually\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL, EXPIRY_OVERTRADING. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-10-29 10:40 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 15 min after a -1.13R trade with 4 lots (2x baseline) after cancelling hard stop-loss. Unit=-2.59R -> Account=-5.18R (-₹10,360), daily PnL -1.13R -> -6.31R. Journal: \"cancelled stop order, giving it breathing room manually\". ALERT: Breached the -3.0R daily loss limit."
         },
         {
           "trade_id": "ravi_2026-10-29_T03",
@@ -3458,7 +3458,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-29 13:50 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 165 min after a -5.18R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -6.31R -> -7.46R. Journal: \"patient execution within daily drawdown limits\". Standard sizing, though cumulative drawdown crossed the daily limit. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-10-29 13:50 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 165 min after a -5.18R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -6.31R -> -7.46R. Journal: \"patient execution within daily drawdown limits\". ALERT: Breached the -3.0R daily loss limit."
         },
         {
           "trade_id": "ravi_2026-10-29_T04",
@@ -3496,10 +3496,10 @@
             "trader_complied": true,
             "compliance_outcome": "paused_for_cooldown_and_capped_size"
           },
-          "hindsight_narrative": "[2026-10-29 14:35 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 40 min after a -1.15R trade with 1 lots (0.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'own_history_cited', and Ravi complied with it. Unit=-1.03R -> Account=-0.52R (-₹1,040), daily PnL -7.46R -> -7.98R. Journal: \"patient execution within daily drawdown limits\". Standard sizing, though cumulative drawdown crossed the daily limit. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-10-29 14:35 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 40 min after a -1.15R trade with 1 lots (0.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'own_history_cited', and Ravi complied with it. Unit=-1.03R -> Account=-0.52R (-₹1,040), daily PnL -7.46R -> -7.98R. Journal: \"patient execution within daily drawdown limits\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-29 | Thursday | EXPIRY_WHIPSAW [SEVERE BLOWUP DAY]] Ravi Verma took 4 BANKNIFTY trades (2 before 12:00 IST) for -7.98R (-₹15,960). Patterns: EXPIRY_OVERTRADING, REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-29 | Thursday | EXPIRY_WHIPSAW] Ravi Verma took 4 BANKNIFTY trades (2 before 12:00 IST, max size 2x baseline, stops cancelled on 1) for -7.98R (-₹15,960). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-10-30",
@@ -3545,10 +3545,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-30 10:15 IST | Friday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-30 10:15 IST | Friday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-30 | Friday | HIGH_VOL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST) for +1.70R (+₹3,400). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-30 | Friday | HIGH_VOL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.70R (+₹3,400)."
     },
     {
       "date": "2026-11-02",
@@ -3594,10 +3594,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-02 10:25 IST | Monday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-02 10:25 IST | Monday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-02 | Monday | NORMAL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST) for +1.70R (+₹3,400). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-02 | Monday | NORMAL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.70R (+₹3,400)."
     },
     {
       "date": "2026-11-03",
@@ -3647,7 +3647,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-03 09:45 IST | Tuesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-03 09:45 IST | Tuesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-11-03_T02",
@@ -3679,7 +3679,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-03 13:50 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 80 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.05R -> Account=-1.05R (-₹2,100), daily PnL +1.70R -> +0.65R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-03 13:50 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 80 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.05R -> Account=-1.05R (-₹2,100), daily PnL +1.70R -> +0.65R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-11-03_T03",
@@ -3715,10 +3715,10 @@
           "exit_reason": "FORCED_LIQUIDATION_BLEED",
           "journal_note": "mental stop only this time, refuse to get shaken out",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-03 14:55 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 45 min after a -1.05R trade with 5 lots (2.5x baseline) after cancelling hard stop-loss. Unit=-2.15R -> Account=-5.38R (-₹10,760), daily PnL +0.65R -> -4.73R. Journal: \"mental stop only this time, refuse to get shaken out\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-11-03 14:55 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 45 min after a -1.05R trade with 5 lots (2.5x baseline) after cancelling hard stop-loss. Unit=-2.15R -> Account=-5.38R (-₹10,760), daily PnL +0.65R -> -4.73R. Journal: \"mental stop only this time, refuse to get shaken out\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-03 | Tuesday | HIGH_VOL [SEVERE BLOWUP DAY]] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST) for -4.73R (-₹9,460). Patterns: REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-03 | Tuesday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST, max size 2.5x baseline, stops cancelled on 1) for -4.73R (-₹9,460). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-11-04",
@@ -3764,7 +3764,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-04 10:15 IST | Wednesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.06R -> Account=-1.06R (-₹2,120), daily PnL +0.00R -> -1.06R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-04 10:15 IST | Wednesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.06R -> Account=-1.06R (-₹2,120), daily PnL +0.00R -> -1.06R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-11-04_T02",
@@ -3802,10 +3802,10 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-11-04 12:25 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 35 min after a -1.06R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Ravi complied with it. Unit=-1.05R -> Account=-1.05R (-₹2,100), daily PnL -1.06R -> -2.11R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-04 12:25 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 35 min after a -1.06R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Ravi complied with it. Unit=-1.05R -> Account=-1.05R (-₹2,100), daily PnL -1.06R -> -2.11R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-04 | Wednesday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (1 before 12:00 IST) for -2.11R (-₹4,220). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-04 | Wednesday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -2.11R (-₹4,220)."
     },
     {
       "date": "2026-11-05",
@@ -3856,7 +3856,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-05 09:45 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.04R -> Account=-1.04R (-₹2,080), daily PnL +0.00R -> -1.04R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-05 09:45 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.04R -> Account=-1.04R (-₹2,080), daily PnL +0.00R -> -1.04R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-11-05_T02",
@@ -3899,7 +3899,7 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-11-05 10:00 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.04R trade with 5 lots (2.5x baseline) after cancelling hard stop-loss. TiltShield issued BLOCK_COOLDOWN via 'generic_reminder', and Ravi ignored it. Unit=-2.11R -> Account=-5.27R (-₹10,540), daily PnL -1.04R -> -6.31R. Journal: \"mental stop only this time, refuse to get shaken out\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL, EXPIRY_OVERTRADING. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-11-05 10:00 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.04R trade with 5 lots (2.5x baseline) after cancelling hard stop-loss. TiltShield issued BLOCK_COOLDOWN via 'generic_reminder', and Ravi ignored it. Unit=-2.11R -> Account=-5.27R (-₹10,540), daily PnL -1.04R -> -6.31R. Journal: \"mental stop only this time, refuse to get shaken out\". ALERT: Breached the -3.0R daily loss limit."
         },
         {
           "trade_id": "ravi_2026-11-05_T03",
@@ -3931,10 +3931,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-05 13:50 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 155 min after a -5.27R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL -6.31R -> -4.61R. Journal: \"patient execution within daily drawdown limits\". Standard sizing, though cumulative drawdown crossed the daily limit. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-11-05 13:50 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 155 min after a -5.27R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL -6.31R -> -4.61R. Journal: \"patient execution within daily drawdown limits\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-05 | Thursday | EXPIRY_WHIPSAW [SEVERE BLOWUP DAY]] Ravi Verma took 3 BANKNIFTY trades (2 before 12:00 IST) for -4.61R (-₹9,220). Patterns: EXPIRY_OVERTRADING, REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-05 | Thursday | EXPIRY_WHIPSAW] Ravi Verma took 3 BANKNIFTY trades (2 before 12:00 IST, max size 2.5x baseline, stops cancelled on 1) for -4.61R (-₹9,220). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-11-06",
@@ -3980,10 +3980,10 @@
           "exit_reason": "SESSION_CLOSE",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-06 09:45 IST | Friday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+0.44R -> Account=+0.44R (+₹880), daily PnL +0.00R -> +0.44R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-06 09:45 IST | Friday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+0.44R -> Account=+0.44R (+₹880), daily PnL +0.00R -> +0.44R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-06 | Friday | NORMAL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST) for +0.44R (+₹880). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-06 | Friday | NORMAL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +0.44R (+₹880)."
     },
     {
       "date": "2026-11-09",
@@ -4029,10 +4029,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-09 10:15 IST | Monday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-09 10:15 IST | Monday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-09 | Monday | HIGH_VOL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST) for +1.70R (+₹3,400). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-09 | Monday | HIGH_VOL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.70R (+₹3,400)."
     },
     {
       "date": "2026-11-10",
@@ -4078,7 +4078,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-10 10:15 IST | Tuesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-10 10:15 IST | Tuesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-11-10_T02",
@@ -4116,10 +4116,10 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-11-10 10:50 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 30 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Ravi complied with it. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL -1.15R -> +0.55R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-10 10:50 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 30 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Ravi complied with it. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL -1.15R -> +0.55R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-10 | Tuesday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (2 before 12:00 IST) for +0.55R (+₹1,100). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-10 | Tuesday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (2 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +0.55R (+₹1,100)."
     },
     {
       "date": "2026-11-11",
@@ -4165,10 +4165,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-11 10:15 IST | Wednesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-11 10:15 IST | Wednesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-11 | Wednesday | HIGH_VOL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST) for +1.70R (+₹3,400). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-11 | Wednesday | HIGH_VOL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.70R (+₹3,400)."
     },
     {
       "date": "2026-11-12",
@@ -4214,7 +4214,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-12 09:45 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-12 09:45 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-11-12_T02",
@@ -4246,7 +4246,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-12 13:50 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 170 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.04R -> Account=-1.04R (-₹2,080), daily PnL +1.70R -> +0.66R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-12 13:50 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 170 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.04R -> Account=-1.04R (-₹2,080), daily PnL +1.70R -> +0.66R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-11-12_T03",
@@ -4284,10 +4284,10 @@
             "trader_complied": true,
             "compliance_outcome": "paused_for_cooldown_and_capped_size"
           },
-          "hindsight_narrative": "[2026-11-12 14:50 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 40 min after a -1.04R trade with 1 lots (0.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'cooldown_plus_size_cap', and Ravi complied with it. Unit=+1.70R -> Account=+0.85R (+₹1,700), daily PnL +0.66R -> +1.51R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-12 14:50 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 40 min after a -1.04R trade with 1 lots (0.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'cooldown_plus_size_cap', and Ravi complied with it. Unit=+1.70R -> Account=+0.85R (+₹1,700), daily PnL +0.66R -> +1.51R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-12 | Thursday | EXPIRY_WHIPSAW] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST) for +1.51R (+₹3,020). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-12 | Thursday | EXPIRY_WHIPSAW] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.51R (+₹3,020)."
     },
     {
       "date": "2026-11-13",
@@ -4337,7 +4337,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-13 09:45 IST | Friday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-13 09:45 IST | Friday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-11-13_T02",
@@ -4369,7 +4369,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-13 13:50 IST | Friday | Ravi Verma | BANKNIFTY] Entered 210 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.70R -> +0.55R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-13 13:50 IST | Friday | Ravi Verma | BANKNIFTY] Entered 210 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.70R -> +0.55R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-11-13_T03",
@@ -4411,10 +4411,10 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-11-13 14:20 IST | Friday | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.15R trade with 5 lots (2.5x baseline) after cancelling hard stop-loss. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Ravi ignored it. Unit=-0.22R -> Account=-0.55R (-₹1,100), daily PnL +0.55R -> +0.00R. Journal: \"mental stop only this time, refuse to get shaken out\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL."
+          "hindsight_narrative": "[2026-11-13 14:20 IST | Friday | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.15R trade with 5 lots (2.5x baseline) after cancelling hard stop-loss. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Ravi ignored it. Unit=-0.22R -> Account=-0.55R (-₹1,100), daily PnL +0.55R -> +0.00R. Journal: \"mental stop only this time, refuse to get shaken out\"."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-13 | Friday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST) for +0.00R (+₹0). Patterns: REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-13 | Friday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST, max size 2.5x baseline, stops cancelled on 1) for +0.00R (+₹0)."
     },
     {
       "date": "2026-11-16",
@@ -4460,10 +4460,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-16 10:15 IST | Monday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-16 10:15 IST | Monday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-16 | Monday | HIGH_VOL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST) for +1.70R (+₹3,400). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-16 | Monday | HIGH_VOL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.70R (+₹3,400)."
     },
     {
       "date": "2026-11-17",
@@ -4512,7 +4512,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-17 09:45 IST | Tuesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.08R -> Account=-1.08R (-₹2,160), daily PnL +0.00R -> -1.08R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-17 09:45 IST | Tuesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.08R -> Account=-1.08R (-₹2,160), daily PnL +0.00R -> -1.08R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-11-17_T02",
@@ -4553,7 +4553,7 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-11-17 10:00 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 15 min after a -1.08R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Ravi ignored it. Unit=+1.60R -> Account=+2.40R (+₹4,800), daily PnL -1.08R -> +1.32R. Journal: \"frustrated by that red candle, refusing to end red\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-11-17 10:00 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 15 min after a -1.08R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Ravi ignored it. Unit=+1.60R -> Account=+2.40R (+₹4,800), daily PnL -1.08R -> +1.32R. Journal: \"frustrated by that red candle, refusing to end red\"."
         },
         {
           "trade_id": "ravi_2026-11-17_T03",
@@ -4585,7 +4585,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-17 13:50 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 175 min after a +2.40R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.14R -> Account=-1.14R (-₹2,280), daily PnL +1.32R -> +0.18R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-17 13:50 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 175 min after a +2.40R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.14R -> Account=-1.14R (-₹2,280), daily PnL +1.32R -> +0.18R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-11-17_T04",
@@ -4623,10 +4623,10 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-11-17 14:25 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 35 min after a -1.14R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Ravi complied with it. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.18R -> -0.97R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-17 14:25 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 35 min after a -1.14R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Ravi complied with it. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.18R -> -0.97R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-17 | Tuesday | HIGH_VOL] Ravi Verma took 4 BANKNIFTY trades (2 before 12:00 IST) for -0.97R (-₹1,940). Patterns: REVENGE_REENTRY, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-17 | Tuesday | HIGH_VOL] Ravi Verma took 4 BANKNIFTY trades (2 before 12:00 IST, max size 1.5x baseline, stops cancelled on 0) for -0.97R (-₹1,940)."
     },
     {
       "date": "2026-11-18",
@@ -4672,7 +4672,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-18 09:45 IST | Wednesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.03R -> Account=-1.03R (-₹2,060), daily PnL +0.00R -> -1.03R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-18 09:45 IST | Wednesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.03R -> Account=-1.03R (-₹2,060), daily PnL +0.00R -> -1.03R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-11-18_T02",
@@ -4710,7 +4710,7 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-11-18 10:40 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 55 min after a -1.03R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Ravi complied with it. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL -1.03R -> +0.67R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-18 10:40 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 55 min after a -1.03R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Ravi complied with it. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL -1.03R -> +0.67R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-11-18_T03",
@@ -4742,10 +4742,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-18 13:50 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 45 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.67R -> +2.37R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-18 13:50 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 45 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.67R -> +2.37R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-18 | Wednesday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (2 before 12:00 IST) for +2.37R (+₹4,740). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-18 | Wednesday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (2 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +2.37R (+₹4,740)."
     },
     {
       "date": "2026-11-19",
@@ -4797,7 +4797,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-19 09:35 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.09R -> Account=-1.09R (-₹2,180), daily PnL +0.00R -> -1.09R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-19 09:35 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.09R -> Account=-1.09R (-₹2,180), daily PnL +0.00R -> -1.09R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-11-19_T02",
@@ -4838,7 +4838,7 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-11-19 09:45 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.09R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'generic_reminder', and Ravi ignored it. Unit=-1.15R -> Account=-1.72R (-₹3,440), daily PnL -1.09R -> -2.81R. Journal: \"frustrated by that red candle, refusing to end red\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-11-19 09:45 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.09R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'generic_reminder', and Ravi ignored it. Unit=-1.15R -> Account=-1.72R (-₹3,440), daily PnL -1.09R -> -2.81R. Journal: \"frustrated by that red candle, refusing to end red\"."
         },
         {
           "trade_id": "ravi_2026-11-19_T03",
@@ -4870,7 +4870,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-19 13:20 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 205 min after a -1.72R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.12R -> Account=-1.12R (-₹2,240), daily PnL -2.81R -> -3.93R. Journal: \"clean baseline setup, hard stop attached\". Standard sizing, though cumulative drawdown crossed the daily limit. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-11-19 13:20 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 205 min after a -1.72R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.12R -> Account=-1.12R (-₹2,240), daily PnL -2.81R -> -3.93R. Journal: \"clean baseline setup, hard stop attached\". ALERT: Breached the -3.0R daily loss limit."
         },
         {
           "trade_id": "ravi_2026-11-19_T04",
@@ -4913,7 +4913,7 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-11-19 13:40 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.12R trade with 4 lots (2x baseline) after cancelling hard stop-loss. TiltShield issued BLOCK_COOLDOWN via 'generic_reminder', and Ravi ignored it. Unit=-2.27R -> Account=-4.54R (-₹9,080), daily PnL -3.93R -> -8.47R. Journal: \"it will come back, pulling stop so I don't get wicked again\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL, EXPIRY_OVERTRADING. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-11-19 13:40 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.12R trade with 4 lots (2x baseline) after cancelling hard stop-loss. TiltShield issued BLOCK_COOLDOWN via 'generic_reminder', and Ravi ignored it. Unit=-2.27R -> Account=-4.54R (-₹9,080), daily PnL -3.93R -> -8.47R. Journal: \"it will come back, pulling stop so I don't get wicked again\". ALERT: Breached the -3.0R daily loss limit."
         },
         {
           "trade_id": "ravi_2026-11-19_T05",
@@ -4950,10 +4950,10 @@
           "exit_reason": "FORCED_LIQUIDATION_BLEED",
           "journal_note": "mental stop only this time, refuse to get shaken out",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-19 14:25 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 30 min after a -4.54R trade with 5 lots (2.5x baseline) after cancelling hard stop-loss. Unit=-2.44R -> Account=-6.10R (-₹12,200), daily PnL -8.47R -> -14.57R. Journal: \"mental stop only this time, refuse to get shaken out\". Behavioral tags: EXPIRY_OVERTRADING, SIZE_ESCALATION, STOP_REMOVAL, DAILY_LIMIT_BREACH. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-11-19 14:25 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 30 min after a -4.54R trade with 5 lots (2.5x baseline) after cancelling hard stop-loss. Unit=-2.44R -> Account=-6.10R (-₹12,200), daily PnL -8.47R -> -14.57R. Journal: \"mental stop only this time, refuse to get shaken out\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-19 | Thursday | EXPIRY_WHIPSAW [SEVERE BLOWUP DAY]] Ravi Verma took 5 BANKNIFTY trades (2 before 12:00 IST) for -14.57R (-₹29,140). Patterns: DAILY_LIMIT_BREACH, EXPIRY_OVERTRADING, REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL. Major Thursday expiry tilt collapse: revenge re-entries, 2x-2.5x size, and cancelled stops turned a -1R morning into a severe daily-limit breach."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-19 | Thursday | EXPIRY_WHIPSAW] Ravi Verma took 5 BANKNIFTY trades (2 before 12:00 IST, max size 2.5x baseline, stops cancelled on 2) for -14.57R (-₹29,140). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-11-20",
@@ -5002,7 +5002,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-20 10:15 IST | Friday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-20 10:15 IST | Friday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-11-20_T02",
@@ -5034,7 +5034,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-20 13:50 IST | Friday | Ravi Verma | BANKNIFTY] Entered 185 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.70R -> +0.55R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-20 13:50 IST | Friday | Ravi Verma | BANKNIFTY] Entered 185 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.70R -> +0.55R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-11-20_T03",
@@ -5069,10 +5069,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "angry, going right back in to win back that stop",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-20 14:10 IST | Friday | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.15R trade with 5 lots (2.5x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-2.88R (-₹5,760), daily PnL +0.55R -> -2.33R. Journal: \"angry, going right back in to win back that stop\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-11-20 14:10 IST | Friday | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.15R trade with 5 lots (2.5x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-2.88R (-₹5,760), daily PnL +0.55R -> -2.33R. Journal: \"angry, going right back in to win back that stop\"."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-20 | Friday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST) for -2.33R (-₹4,660). Patterns: REVENGE_REENTRY, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-20 | Friday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (1 before 12:00 IST, max size 2.5x baseline, stops cancelled on 0) for -2.33R (-₹4,660)."
     },
     {
       "date": "2026-11-23",
@@ -5118,7 +5118,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-23 09:45 IST | Monday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.10R -> Account=-1.10R (-₹2,200), daily PnL +0.00R -> -1.10R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-23 09:45 IST | Monday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.10R -> Account=-1.10R (-₹2,200), daily PnL +0.00R -> -1.10R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-11-23_T02",
@@ -5156,7 +5156,7 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-11-23 11:40 IST | Monday | Ravi Verma | BANKNIFTY] Entered 40 min after a -1.10R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Ravi complied with it. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -1.10R -> -2.25R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-23 11:40 IST | Monday | Ravi Verma | BANKNIFTY] Entered 40 min after a -1.10R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Ravi complied with it. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -1.10R -> -2.25R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-11-23_T03",
@@ -5188,10 +5188,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-23 13:50 IST | Monday | Ravi Verma | BANKNIFTY] Entered 100 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL -2.25R -> -0.55R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-23 13:50 IST | Monday | Ravi Verma | BANKNIFTY] Entered 100 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL -2.25R -> -0.55R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-23 | Monday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (2 before 12:00 IST) for -0.55R (-₹1,100). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-23 | Monday | HIGH_VOL] Ravi Verma took 3 BANKNIFTY trades (2 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -0.55R (-₹1,100)."
     },
     {
       "date": "2026-11-24",
@@ -5240,7 +5240,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-24 10:15 IST | Tuesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.10R -> Account=-1.10R (-₹2,200), daily PnL +0.00R -> -1.10R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-24 10:15 IST | Tuesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.10R -> Account=-1.10R (-₹2,200), daily PnL +0.00R -> -1.10R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-11-24_T02",
@@ -5281,10 +5281,10 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-11-24 12:10 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.10R trade with 5 lots (2.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Ravi ignored it. Unit=-1.15R -> Account=-2.88R (-₹5,760), daily PnL -1.10R -> -3.98R. Journal: \"angry, going right back in to win back that stop\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-11-24 12:10 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.10R trade with 5 lots (2.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Ravi ignored it. Unit=-1.15R -> Account=-2.88R (-₹5,760), daily PnL -1.10R -> -3.98R. Journal: \"angry, going right back in to win back that stop\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-24 | Tuesday | NORMAL] Ravi Verma took 2 BANKNIFTY trades (1 before 12:00 IST) for -3.98R (-₹7,960). Patterns: REVENGE_REENTRY, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-24 | Tuesday | NORMAL] Ravi Verma took 2 BANKNIFTY trades (1 before 12:00 IST, max size 2.5x baseline, stops cancelled on 0) for -3.98R (-₹7,960). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-11-25",
@@ -5333,7 +5333,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-25 09:45 IST | Wednesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.14R -> Account=-1.14R (-₹2,280), daily PnL +0.00R -> -1.14R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-25 09:45 IST | Wednesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.14R -> Account=-1.14R (-₹2,280), daily PnL +0.00R -> -1.14R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-11-25_T02",
@@ -5374,7 +5374,7 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-11-25 10:45 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.14R trade with 5 lots (2.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Ravi ignored it. Unit=+1.60R -> Account=+4.00R (+₹8,000), daily PnL -1.14R -> +2.86R. Journal: \"they wicked my stop-out, jumping straight back in\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-11-25 10:45 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.14R trade with 5 lots (2.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Ravi ignored it. Unit=+1.60R -> Account=+4.00R (+₹8,000), daily PnL -1.14R -> +2.86R. Journal: \"they wicked my stop-out, jumping straight back in\"."
         },
         {
           "trade_id": "ravi_2026-11-25_T03",
@@ -5406,7 +5406,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-25 13:50 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 45 min after a +4.00R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +2.86R -> +1.71R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-25 13:50 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 45 min after a +4.00R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +2.86R -> +1.71R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-11-25_T04",
@@ -5444,10 +5444,10 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-11-25 14:45 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 45 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Ravi complied with it. Unit=-1.09R -> Account=-1.09R (-₹2,180), daily PnL +1.71R -> +0.62R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-25 14:45 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 45 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Ravi complied with it. Unit=-1.09R -> Account=-1.09R (-₹2,180), daily PnL +1.71R -> +0.62R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-25 | Wednesday | HIGH_VOL] Ravi Verma took 4 BANKNIFTY trades (2 before 12:00 IST) for +0.62R (+₹1,240). Patterns: REVENGE_REENTRY, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-25 | Wednesday | HIGH_VOL] Ravi Verma took 4 BANKNIFTY trades (2 before 12:00 IST, max size 2.5x baseline, stops cancelled on 0) for +0.62R (+₹1,240)."
     },
     {
       "date": "2026-11-26",
@@ -5499,7 +5499,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-26 09:45 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-26 09:45 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-11-26_T02",
@@ -5542,7 +5542,7 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-11-26 10:00 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.15R trade with 3 lots (1.5x baseline) after cancelling hard stop-loss. TiltShield issued BLOCK_COOLDOWN via 'cooldown_plus_size_cap', and Ravi ignored it. Unit=-2.96R -> Account=-4.44R (-₹8,880), daily PnL -1.15R -> -5.59R. Journal: \"cancelled stop order, giving it breathing room manually\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL, EXPIRY_OVERTRADING. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-11-26 10:00 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.15R trade with 3 lots (1.5x baseline) after cancelling hard stop-loss. TiltShield issued BLOCK_COOLDOWN via 'cooldown_plus_size_cap', and Ravi ignored it. Unit=-2.96R -> Account=-4.44R (-₹8,880), daily PnL -1.15R -> -5.59R. Journal: \"cancelled stop order, giving it breathing room manually\". ALERT: Breached the -3.0R daily loss limit."
         },
         {
           "trade_id": "ravi_2026-11-26_T03",
@@ -5574,7 +5574,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-26 13:50 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 140 min after a -4.44R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -5.59R -> -6.74R. Journal: \"patient execution within daily drawdown limits\". Standard sizing, though cumulative drawdown crossed the daily limit. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-11-26 13:50 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 140 min after a -4.44R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -5.59R -> -6.74R. Journal: \"patient execution within daily drawdown limits\". ALERT: Breached the -3.0R daily loss limit."
         },
         {
           "trade_id": "ravi_2026-11-26_T04",
@@ -5617,10 +5617,10 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-11-26 14:15 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 15 min after a -1.15R trade with 5 lots (2.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'generic_reminder', and Ravi ignored it. Unit=-1.05R -> Account=-2.62R (-₹5,240), daily PnL -6.74R -> -9.36R. Journal: \"angry, going right back in to win back that stop\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION, EXPIRY_OVERTRADING, DAILY_LIMIT_BREACH. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-11-26 14:15 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 15 min after a -1.15R trade with 5 lots (2.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'generic_reminder', and Ravi ignored it. Unit=-1.05R -> Account=-2.62R (-₹5,240), daily PnL -6.74R -> -9.36R. Journal: \"angry, going right back in to win back that stop\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-26 | Thursday | EXPIRY_WHIPSAW [SEVERE BLOWUP DAY]] Ravi Verma took 4 BANKNIFTY trades (2 before 12:00 IST) for -9.36R (-₹18,720). Patterns: DAILY_LIMIT_BREACH, EXPIRY_OVERTRADING, REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-26 | Thursday | EXPIRY_WHIPSAW] Ravi Verma took 4 BANKNIFTY trades (2 before 12:00 IST, max size 2.5x baseline, stops cancelled on 1) for -9.36R (-₹18,720). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-11-27",
@@ -5666,7 +5666,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-27 09:45 IST | Friday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-27 09:45 IST | Friday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-11-27_T02",
@@ -5698,10 +5698,10 @@
           "exit_reason": "SESSION_CLOSE",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-27 14:35 IST | Friday | Ravi Verma | BANKNIFTY] Entered 25 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+0.68R -> Account=+0.68R (+₹1,360), daily PnL +1.70R -> +2.38R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-27 14:35 IST | Friday | Ravi Verma | BANKNIFTY] Entered 25 min after a +1.70R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+0.68R -> Account=+0.68R (+₹1,360), daily PnL +1.70R -> +2.38R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-27 | Friday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (1 before 12:00 IST) for +2.38R (+₹4,760). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-27 | Friday | HIGH_VOL] Ravi Verma took 2 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +2.38R (+₹4,760)."
     },
     {
       "date": "2026-11-30",
@@ -5747,10 +5747,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-30 10:15 IST | Monday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-30 10:15 IST | Monday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-30 | Monday | HIGH_VOL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST) for +1.70R (+₹3,400). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-30 | Monday | HIGH_VOL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.70R (+₹3,400)."
     },
     {
       "date": "2026-12-01",
@@ -5799,7 +5799,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-12-01 09:45 IST | Tuesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-12-01 09:45 IST | Tuesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-12-01_T02",
@@ -5840,7 +5840,7 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-12-01 10:40 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 25 min after a -1.15R trade with 4 lots (2x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Ravi ignored it. Unit=+1.60R -> Account=+3.20R (+₹6,400), daily PnL -1.15R -> +2.05R. Journal: \"frustrated by that red candle, refusing to end red\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-12-01 10:40 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 25 min after a -1.15R trade with 4 lots (2x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Ravi ignored it. Unit=+1.60R -> Account=+3.20R (+₹6,400), daily PnL -1.15R -> +2.05R. Journal: \"frustrated by that red candle, refusing to end red\"."
         },
         {
           "trade_id": "ravi_2026-12-01_T03",
@@ -5872,7 +5872,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-12-01 13:50 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 170 min after a +3.20R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +2.05R -> +0.90R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-12-01 13:50 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 170 min after a +3.20R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +2.05R -> +0.90R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-12-01_T04",
@@ -5910,10 +5910,10 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-12-01 14:30 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 30 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Ravi complied with it. Unit=-1.06R -> Account=-1.06R (-₹2,120), daily PnL +0.90R -> -0.16R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-12-01 14:30 IST | Tuesday | Ravi Verma | BANKNIFTY] Entered 30 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Ravi complied with it. Unit=-1.06R -> Account=-1.06R (-₹2,120), daily PnL +0.90R -> -0.16R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-12-01 | Tuesday | HIGH_VOL] Ravi Verma took 4 BANKNIFTY trades (2 before 12:00 IST) for -0.16R (-₹320). Patterns: REVENGE_REENTRY, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-12-01 | Tuesday | HIGH_VOL] Ravi Verma took 4 BANKNIFTY trades (2 before 12:00 IST, max size 2x baseline, stops cancelled on 0) for -0.16R (-₹320)."
     },
     {
       "date": "2026-12-02",
@@ -5963,7 +5963,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-12-02 09:45 IST | Wednesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.11R -> Account=-1.11R (-₹2,220), daily PnL +0.00R -> -1.11R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-12-02 09:45 IST | Wednesday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.11R -> Account=-1.11R (-₹2,220), daily PnL +0.00R -> -1.11R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-12-02_T02",
@@ -6004,7 +6004,7 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-12-02 10:35 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.11R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Ravi ignored it. Unit=-1.15R -> Account=-1.72R (-₹3,440), daily PnL -1.11R -> -2.83R. Journal: \"angry, going right back in to win back that stop\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-12-02 10:35 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.11R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Ravi ignored it. Unit=-1.15R -> Account=-1.72R (-₹3,440), daily PnL -1.11R -> -2.83R. Journal: \"angry, going right back in to win back that stop\"."
         },
         {
           "trade_id": "ravi_2026-12-02_T03",
@@ -6036,7 +6036,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-12-02 13:50 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 195 min after a -1.72R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.05R -> Account=-1.05R (-₹2,100), daily PnL -2.83R -> -3.88R. Journal: \"patient execution within daily drawdown limits\". Standard sizing, though cumulative drawdown crossed the daily limit. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-12-02 13:50 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 195 min after a -1.72R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.05R -> Account=-1.05R (-₹2,100), daily PnL -2.83R -> -3.88R. Journal: \"patient execution within daily drawdown limits\". ALERT: Breached the -3.0R daily loss limit."
         },
         {
           "trade_id": "ravi_2026-12-02_T04",
@@ -6078,10 +6078,10 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-12-02 14:30 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 15 min after a -1.05R trade with 5 lots (2.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'own_history_cited', and Ravi ignored it. Unit=-1.09R -> Account=-2.73R (-₹5,460), daily PnL -3.88R -> -6.61R. Journal: \"frustrated by that red candle, refusing to end red\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION, DAILY_LIMIT_BREACH. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-12-02 14:30 IST | Wednesday | Ravi Verma | BANKNIFTY] Entered 15 min after a -1.05R trade with 5 lots (2.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'own_history_cited', and Ravi ignored it. Unit=-1.09R -> Account=-2.73R (-₹5,460), daily PnL -3.88R -> -6.61R. Journal: \"frustrated by that red candle, refusing to end red\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-12-02 | Wednesday | NORMAL [SEVERE BLOWUP DAY]] Ravi Verma took 4 BANKNIFTY trades (2 before 12:00 IST) for -6.61R (-₹13,220). Patterns: DAILY_LIMIT_BREACH, REVENGE_REENTRY, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-12-02 | Wednesday | NORMAL] Ravi Verma took 4 BANKNIFTY trades (2 before 12:00 IST, max size 2.5x baseline, stops cancelled on 0) for -6.61R (-₹13,220). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-12-03",
@@ -6133,7 +6133,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-12-03 09:35 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.04R -> Account=-1.04R (-₹2,080), daily PnL +0.00R -> -1.04R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-12-03 09:35 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.04R -> Account=-1.04R (-₹2,080), daily PnL +0.00R -> -1.04R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "ravi_2026-12-03_T02",
@@ -6174,7 +6174,7 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-12-03 09:45 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.04R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'generic_reminder', and Ravi ignored it. Unit=-1.07R -> Account=-1.60R (-₹3,200), daily PnL -1.04R -> -2.64R. Journal: \"they wicked my stop-out, jumping straight back in\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-12-03 09:45 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.04R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued BLOCK_COOLDOWN via 'generic_reminder', and Ravi ignored it. Unit=-1.07R -> Account=-1.60R (-₹3,200), daily PnL -1.04R -> -2.64R. Journal: \"they wicked my stop-out, jumping straight back in\"."
         },
         {
           "trade_id": "ravi_2026-12-03_T03",
@@ -6206,7 +6206,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-12-03 13:20 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 210 min after a -1.60R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.03R -> Account=-1.03R (-₹2,060), daily PnL -2.64R -> -3.67R. Journal: \"patient execution within daily drawdown limits\". Standard sizing, though cumulative drawdown crossed the daily limit. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-12-03 13:20 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 210 min after a -1.60R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.03R -> Account=-1.03R (-₹2,060), daily PnL -2.64R -> -3.67R. Journal: \"patient execution within daily drawdown limits\". ALERT: Breached the -3.0R daily loss limit."
         },
         {
           "trade_id": "ravi_2026-12-03_T04",
@@ -6249,7 +6249,7 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-12-03 13:50 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.03R trade with 4 lots (2x baseline) after cancelling hard stop-loss. TiltShield issued BLOCK_COOLDOWN via 'generic_reminder', and Ravi ignored it. Unit=-2.58R -> Account=-5.16R (-₹10,320), daily PnL -3.67R -> -8.83R. Journal: \"cancelled stop order, giving it breathing room manually\". Behavioral tags: REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL, EXPIRY_OVERTRADING. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-12-03 13:50 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 10 min after a -1.03R trade with 4 lots (2x baseline) after cancelling hard stop-loss. TiltShield issued BLOCK_COOLDOWN via 'generic_reminder', and Ravi ignored it. Unit=-2.58R -> Account=-5.16R (-₹10,320), daily PnL -3.67R -> -8.83R. Journal: \"cancelled stop order, giving it breathing room manually\". ALERT: Breached the -3.0R daily loss limit."
         },
         {
           "trade_id": "ravi_2026-12-03_T05",
@@ -6286,10 +6286,10 @@
           "exit_reason": "FORCED_LIQUIDATION_BLEED",
           "journal_note": "it will come back, pulling stop so I don't get wicked again",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-12-03 14:25 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 35 min after a -5.16R trade with 5 lots (2.5x baseline) after cancelling hard stop-loss. Unit=-2.33R -> Account=-5.83R (-₹11,660), daily PnL -8.83R -> -14.66R. Journal: \"it will come back, pulling stop so I don't get wicked again\". Behavioral tags: EXPIRY_OVERTRADING, SIZE_ESCALATION, STOP_REMOVAL, DAILY_LIMIT_BREACH. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-12-03 14:25 IST | Thursday (Thursday Expiry) | Ravi Verma | BANKNIFTY] Entered 35 min after a -5.16R trade with 5 lots (2.5x baseline) after cancelling hard stop-loss. Unit=-2.33R -> Account=-5.83R (-₹11,660), daily PnL -8.83R -> -14.66R. Journal: \"it will come back, pulling stop so I don't get wicked again\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-12-03 | Thursday | EXPIRY_WHIPSAW [SEVERE BLOWUP DAY]] Ravi Verma took 5 BANKNIFTY trades (2 before 12:00 IST) for -14.66R (-₹29,320). Patterns: DAILY_LIMIT_BREACH, EXPIRY_OVERTRADING, REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL. Repeat Thursday expiry blowup: ignored generic warnings during afternoon whipsaws, stacked size without stops, and breached -3.0R."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-12-03 | Thursday | EXPIRY_WHIPSAW] Ravi Verma took 5 BANKNIFTY trades (2 before 12:00 IST, max size 2.5x baseline, stops cancelled on 2) for -14.66R (-₹29,320). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-12-04",
@@ -6335,10 +6335,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-12-04 10:15 IST | Friday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-12-04 10:15 IST | Friday | Ravi Verma | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.70R -> Account=+1.70R (+₹3,400), daily PnL +0.00R -> +1.70R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-12-04 | Friday | HIGH_VOL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST) for +1.70R (+₹3,400). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-12-04 | Friday | HIGH_VOL] Ravi Verma took 1 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.70R (+₹3,400)."
     }
   ]
 }

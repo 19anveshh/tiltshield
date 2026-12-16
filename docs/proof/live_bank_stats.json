@@ -1,0 +1,165 @@
+{
+  "seeding_runs": [
+    {
+      "persona_id": "meera",
+      "bank_id": "tiltshield_meera",
+      "days_seeded": 60,
+      "sessions_retained": 60,
+      "interventions_retained": 20,
+      "memory_mode": "hindsight_cloud",
+      "consolidation": {
+        "bank_id": "tiltshield_meera",
+        "pending": 72,
+        "status": "timeout",
+        "refreshed_mental_models": [
+          "effective_coaching_style",
+          "top_behavioral_leaks"
+        ],
+        "memory_mode": "hindsight_cloud"
+      },
+      "stats_snapshot": {
+        "total_documents": 80,
+        "total_nodes": 371,
+        "total_observations": 139,
+        "pending_consolidation": 72
+      }
+    },
+    {
+      "persona_id": "arjun",
+      "bank_id": "tiltshield_arjun",
+      "days_seeded": 60,
+      "sessions_retained": 60,
+      "interventions_retained": 26,
+      "memory_mode": "hindsight_cloud",
+      "consolidation": {
+        "bank_id": "tiltshield_arjun",
+        "pending": 127,
+        "status": "timeout",
+        "refreshed_mental_models": [
+          "effective_coaching_style",
+          "top_behavioral_leaks"
+        ],
+        "memory_mode": "hindsight_cloud"
+      },
+      "stats_snapshot": {
+        "total_documents": 86,
+        "total_nodes": 416,
+        "total_observations": 101,
+        "pending_consolidation": 195
+      }
+    }
+  ],
+  "bank_snapshots": {
+    "tiltshield_day1_empty": {
+      "persona_id": "day1_empty",
+      "memory_mode": "hindsight_cloud",
+      "total_documents": 0,
+      "total_memories": 0,
+      "total_observations": 0,
+      "pending_consolidation": 0,
+      "directives_count": 3,
+      "mental_models_count": 0,
+      "sample_observations": []
+    },
+    "tiltshield_ravi": {
+      "persona_id": "ravi",
+      "memory_mode": "hindsight_cloud",
+      "total_documents": 99,
+      "total_memories": 683,
+      "total_observations": 331,
+      "pending_consolidation": 0,
+      "directives_count": 3,
+      "mental_models_count": 2,
+      "sample_observations": [
+        "Ravi Verma utilized a baseline setup with a hard stop-loss.",
+        "Ravi Verma traded BANKNIFTY with a HIGH_VOL regime on 2026-12-03.",
+        "Ravi Verma executed 1 trade with 2 lots, achieving +1.70R (+\u20b93,400) profit with 0.00R max drawdown on 2026-12-03."
+      ],
+      "mental_models_preview": {
+        "top_behavioral_leaks": "## Behavioral Risk Assessment Summary\n\nThe trader exhibits an inconsistent risk profile, frequently overriding mechanical constraints like size caps and cooldowns during emotional episodes. While capable of disciplined trading, these periods are often interrupted by high-risk behavior following losses.\n\n## Recurring Behavioral Risk Patterns\n\n- **Intervention Non-Compliance**: Active bypassing of TiltShield warnings, including `generic_reminder` a",
+        "effective_coaching_style": "## Coaching Style Compliance Analysis\n\nBased on the recorded TiltShield interventions for Ravi Verma, the compliance rates for the requested coaching styles are as follows:\n\n### Compliance Rates by Style\n\n- **cooldown_plus_size_cap**: **50% compliance rate**. \n    - **Complied**: 2026-10-23 (trade at 12:20 with 2 lots, resulting in +1.70R) and 2026-10-01 (limited trade to 1 lot following a -1.15R loss).\n    - **Ignored**: 2026-11-24 (resulted in "
+      }
+    },
+    "tiltshield_meera": {
+      "persona_id": "meera",
+      "memory_mode": "hindsight_cloud",
+      "total_documents": 80,
+      "total_memories": 434,
+      "total_observations": 202,
+      "pending_consolidation": 0,
+      "directives_count": 3,
+      "mental_models_count": 2,
+      "sample_observations": [
+        "Meera Kulkarni's journal note on 2026-12-02 indicates she had three consecutive wins and was doubling up to ride momentum.",
+        "Meera Kulkarni executed 1 trade for a loss of -2.30R (-$230) during a high volatility regime for SOLUSDT on 2026-12-02.",
+        "At 14:30 on December 02, 2026, a trade of 20 SOL (2x baseline) hit a hard stop-loss resulting in -2.30R, despite ignoring a generic_reminder to REDUCE_SIZE."
+      ],
+      "mental_models_preview": {
+        "effective_coaching_style": "## Coaching Style Compliance Analysis\n\nAnalysis of Meera Kulkarni's TiltShield interventions shows a preference for restrictive, multi-factor directives over simple warnings or historical citations.\n\n## Highest Compliance Rate: cooldown_plus_size_cap\n\nThe `cooldown_plus_size_cap` style maintains a 100% compliance rate, consistently resulting in positive outcomes (e.g., +0.90R).\n\nRecorded successes include compliance with `REDUCE_SIZE` and `BLOCK_",
+        "top_behavioral_leaks": "## Behavioral Risk Assessment: Meera Kulkarni\n\nThis assessment identifies recurring patterns of risk non-compliance, specific triggers for volatility-induced errors, and a recent shift toward disciplined risk management.\n\n## Recurring Behavioral Risk Patterns\n\nAnalysis of historical sessions reveals several high-frequency behavioral leaks:\n\n- **Intervention Non-Compliance:** A primary risk factor is the repeated decision to ignore TiltShield warn"
+      }
+    },
+    "tiltshield_arjun": {
+      "persona_id": "arjun",
+      "memory_mode": "hindsight_cloud",
+      "total_documents": 86,
+      "total_memories": 569,
+      "total_observations": 254,
+      "pending_consolidation": 0,
+      "directives_count": 3,
+      "mental_models_count": 2,
+      "sample_observations": [
+        "Arjun Nair's first trade at 13:35 with 2 lots (1x baseline) hit a hard stop-loss resulting in -1.15R loss on 2026-12-02.",
+        "Arjun Nair's second trade at 14:25 with 2 lots (1x baseline) hit a hard stop-loss resulting in -1.14R loss on 2026-12-02.",
+        "Arjun Nair took 2 trades for a total loss of -2.29R (-\u20b94,580) during the BANKNIFTY session on 2026-12-02 in a NORMAL regime."
+      ],
+      "mental_models_preview": {
+        "effective_coaching_style": "## Coaching Style Compliance Analysis\n\nBased on a review of recorded TiltShield interventions, the compliance rates for the three specified coaching styles vary significantly, with one style demonstrating high adherence and the others being frequently ignored.\n\n### Compliance Rates by Style\n\n- **own_history_cited (Highest Compliance)**: This style has the highest trader compliance rate. Evidence of successful adherence includes:\n    - **2026-09-2",
+        "top_behavioral_leaks": "## Behavioral Risk Assessment: Arjun Nair\n\nThis assessment outlines the recurring behavioral risks, triggers, and significant loss events identified for Arjun Nair, alongside recent evidence of discipline and habit improvement.\n\n## Recurring Behavioral Risk Patterns\n\n- **Boredom-Induced Impulse Trading**: A significant pattern involves the trader entering trades due to boredom while waiting for market confirmation. This was explicitly noted on 20"
+      }
+    }
+  },
+  "arjun_final_consolidation": {
+    "bank_id": "tiltshield_arjun",
+    "pending": 0,
+    "status": "done",
+    "refreshed_mental_models": [
+      "effective_coaching_style",
+      "top_behavioral_leaks"
+    ],
+    "memory_mode": "hindsight_cloud"
+  },
+  "ravi_sample_recall": [
+    {
+      "date": "2026-11-26",
+      "type": "world",
+      "tags": [
+        "instrument:BANKNIFTY",
+        "persona:ravi",
+        "type:session"
+      ],
+      "text": "Ravi Verma traded BANKNIFTY during an EXPIRY_WHIPSAW regime, resulting in a total loss of -9.36R (-\u20b918,720) across 4 trades. | When: 2026-11-26 | Involving: Ravi Verma"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "world",
+      "tags": [
+        "instrument:BANKNIFTY",
+        "persona:ravi",
+        "type:session"
+      ],
+      "text": "Ravi Verma ignored cooldown reminders and cancelled hard stop-losses during multiple trades, leading to forced liquidation bleeds. | When: 2026-12-03 | Involving: Ravi Verma | He believed the market would recover and wanted to avoid being stopped out by market"
+    },
+    {
+      "date": "2026-11-19",
+      "type": "world",
+      "tags": [
+        "instrument:BANKNIFTY",
+        "persona:ravi",
+        "type:session"
+      ],
+      "text": "Ravi Verma traded BANKNIFTY during an EXPIRY_WHIPSAW regime, resulting in a total loss of -14.57R (-\u20b929,140) across 5 trades. | When: 2026-11-19 | Involving: Ravi Verma"
+    }
+  ],
+  "arjun_sample_reflect": "Arjun Nair's trading behavior shows a consistent pattern of high frequency during the first hour of the session, driven by his stated objective to 'catch every opening-bell swing'. Analysis of recent sessions reveals the following trends:\n\n### Frequency and Patterns\nArjun typically initiates multiple trades within the first hour (09:20\u201310:00 IST) regardless of the outcome of his initial position. \n- **High Frequency:** On multiple occasions, he executed 2 to 3 trades before 12:00 IST. For exampl"
+}

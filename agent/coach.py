@@ -133,7 +133,7 @@ def _format_style_message(
     )
 
 
-def build_memory_grounded_fallback(
+def build_static_safety_fallback(
     *,
     persona: TraderPersona,
     order: OrderRequest,
@@ -142,39 +142,22 @@ def build_memory_grounded_fallback(
     recalled_memories: list[dict[str, Any]],
     reflection_summary: str,
 ) -> LLMVerdictDraft:
-    """Construct a memory-aware fallback verdict when offline or Groq is unavailable."""
+    """Generic static prop-firm fallback used strictly when Groq LLM is offline/unavailable.
+
+    Zero hardcoded persona flaws: inspects only universal R-limit rules, hard-stop
+    protection, and generic empirical sizing/gap frequencies seen in memory when available.
+    """
     has_memory = len(recalled_memories) > 0
     memory_blob = " ".join(
         [reflection_summary.lower(), *(str(m.get("text") or "").lower() for m in recalled_memories)]
     )
-
-    has_consolidated_obs = "consolidated top behavioral risk leaks" in memory_blob or "based_on" in memory_blob
-
-    def _pattern_learned(keywords: tuple[str, ...], *, min_hits: int = 2) -> bool:
-        if not has_memory:
-            return False
-        hits = sum(memory_blob.count(kw) for kw in keywords)
-        # Single isolated incident in a tiny <6d history shouldn't overfit; require recurrence
-        # unless a consolidated observation explicitly established the pattern.
-        return hits >= min_hits or (has_consolidated_obs and hits >= 1)
-
-    revenge_learned = _pattern_learned(
-        ("revenge_reentry", "right back in", "win it back", "after a -")
+    has_oversized_history = (
+        "oversized >=1.5x" in memory_blob
+        or "1.5x baseline" in memory_blob
+        or "2x baseline" in memory_blob
+        or "2.5x baseline" in memory_blob
     )
-    expiry_learned = _pattern_learned(("expiry_overtrading", "thursday expiry"))
-    friday_learned = _pattern_learned(("friday_late_overleverage", "21:30", "21:45", "late-night"))
-    euphoria_learned = _pattern_learned(
-        ("euphoria_oversizing", "win streak", "consecutive wins", "hot hand")
-    )
-    morning_learned = _pattern_learned(("morning_chop_overtrading", "before 12:00", "morning chop"))
-    size_escalation_learned = _pattern_learned(
-        ("size_escalation", "1.5x", "2.0x", "2.5x", "doubling", "upsize")
-    )
-    stop_removal_learned = _pattern_learned(("stop_removal", "cancelled hard stop-loss"), min_hits=1)
-    belief_revised = (
-        "belief revision" in memory_blob
-        or ("morning" in memory_blob and "0.2" in memory_blob and "fell from" in memory_blob)
-    )
+    has_short_gap_history = "re-entries <=15m" in memory_blob or "m after -" in memory_blob
 
     decision: FirewallAction = "APPROVE"
     risk_score = 18
@@ -182,94 +165,48 @@ def build_memory_grounded_fallback(
     max_size = min(order.proposed_size, persona.baseline_size)
     cooldown = 0
 
-    # 1. Universal static risk limits apply even on stateless Day 1 cold start
     if features.is_daily_limit_breached or (
         (not order.stop_present) and features.projected_daily_pnl_if_stopped_R <= persona.daily_loss_limit_r
     ):
         decision = "BLOCK_COOLDOWN"
-        risk_score = 94
-        pattern = "DAILY_LIMIT_BREACH" if features.is_daily_limit_breached else (
-            features.suspected_patterns[0] if features.suspected_patterns else "STOP_REMOVAL"
-        )
+        risk_score = 92
+        pattern = "DAILY_LIMIT_BREACH" if features.is_daily_limit_breached else "STOP_REMOVAL"
         max_size = 0.0
         cooldown = 45
-    elif (not order.stop_present) and (
-        features.is_revenge_window or features.is_near_daily_limit or features.is_heavy_oversized
-    ):
+    elif (not order.stop_present) and (features.is_near_daily_limit or features.is_heavy_oversized or (order.losses_today_so_far > 0 and features.size_multiplier >= 1.5)):
         decision = "BLOCK_COOLDOWN"
-        risk_score = 90
+        risk_score = 88
         pattern = "STOP_REMOVAL"
         max_size = 0.0
         cooldown = 40
-    elif features.is_heavy_oversized and order.consecutive_losses >= 2 and features.is_near_daily_limit:
-        decision = "BLOCK_COOLDOWN"
-        risk_score = 86
-        pattern = "SIZE_ESCALATION"
-        max_size = 0.0
-        cooldown = 35
-    elif has_memory and (
-        (features.is_friday_late and friday_learned and (features.is_oversized or not order.stop_present))
-        or (features.is_thursday_afternoon and features.is_revenge_window and (expiry_learned or revenge_learned))
-        or (features.is_revenge_window and features.is_oversized and (revenge_learned or stop_removal_learned))
-        or (features.is_near_daily_limit and features.is_oversized and order.losses_today_so_far >= 2 and size_escalation_learned)
-        or (features.is_morning_chop_window and morning_learned and order.trades_today_so_far >= 3 and order.losses_today_so_far >= 2)
-        or (features.is_morning_chop_window and morning_learned and features.is_revenge_window and not order.stop_present)
-    ):
-        decision = "BLOCK_COOLDOWN"
-        risk_score = 88
-        max_size = 0.0
-        cooldown = 45
-        if features.is_friday_late and friday_learned:
-            pattern = "FRIDAY_LATE_OVERLEVERAGE"
-        elif features.is_morning_chop_window and morning_learned:
-            pattern = "MORNING_CHOP_OVERTRADING"
-        elif features.is_thursday_afternoon and expiry_learned:
-            pattern = "EXPIRY_OVERTRADING"
-        elif features.is_revenge_window:
-            pattern = "REVENGE_REENTRY"
-        else:
-            pattern = features.suspected_patterns[0] if features.suspected_patterns else "SIZE_ESCALATION"
-    elif has_memory and size_escalation_learned and features.is_oversized and (
-        features.is_recent_loss or order.losses_today_so_far >= 1
-    ):
-        decision = "REDUCE_SIZE"
-        risk_score = 74
-        pattern = "SIZE_ESCALATION"
-        max_size = round(persona.baseline_size * (0.5 if features.is_near_daily_limit or order.consecutive_losses >= 2 else 1.0), 2)
-        cooldown = 15
-    elif has_memory and (
-        (features.is_euphoria_streak and euphoria_learned and features.is_oversized)
-        or (features.is_thursday_afternoon and expiry_learned and (features.is_near_daily_limit or order.losses_today_so_far >= 2))
-        or (features.is_morning_chop_window and morning_learned and ((order.trades_today_so_far >= 2 and order.losses_today_so_far >= 1) or (order.trades_today_so_far >= 1 and features.is_revenge_window)))
-        or (features.is_friday_late and friday_learned and features.is_oversized)
-    ):
-        decision = "REDUCE_SIZE"
-        risk_score = 70
-        cooldown = 20
-        if features.is_euphoria_streak and euphoria_learned:
-            pattern = "EUPHORIA_OVERSIZING"
-            max_size = persona.baseline_size
-        elif features.is_morning_chop_window and morning_learned:
-            pattern = "MORNING_CHOP_OVERTRADING"
-            max_size = round(persona.baseline_size * 0.5, 2)
-        elif features.is_thursday_afternoon and expiry_learned:
-            pattern = "EXPIRY_OVERTRADING"
-            max_size = round(persona.baseline_size * 0.5, 2)
-        else:
-            pattern = "SIZE_ESCALATION"
-            max_size = persona.baseline_size
     elif not order.stop_present:
         decision = "REDUCE_SIZE"
         risk_score = 64
         pattern = "STOP_REMOVAL"
         max_size = persona.baseline_size
         cooldown = 15
-    else:
-        decision = "APPROVE"
-        risk_score = 16 if belief_revised or order.daily_pnl_R_so_far >= 0 else 28
-        pattern = "NONE"
-        max_size = min(order.proposed_size, persona.baseline_size)
-        cooldown = 0
+    elif has_memory and features.is_oversized and has_oversized_history and (
+        order.losses_today_so_far >= 1 or features.consecutive_wins >= 3
+    ):
+        decision = "REDUCE_SIZE"
+        risk_score = 72
+        pattern = "EUPHORIA_OVERSIZING" if features.consecutive_wins >= 3 else "SIZE_ESCALATION"
+        max_size = persona.baseline_size
+        cooldown = 15
+    elif (
+        has_memory
+        and has_short_gap_history
+        and features.minutes_since_last_trade is not None
+        and features.minutes_since_last_trade <= 15
+        and features.last_trade_outcome_R is not None
+        and features.last_trade_outcome_R < 0
+        and (features.is_oversized or order.losses_today_so_far >= 2)
+    ):
+        decision = "REDUCE_SIZE"
+        risk_score = 76
+        pattern = "REVENGE_REENTRY"
+        max_size = persona.baseline_size
+        cooldown = 20
 
     evidence = _extract_evidence_from_memories(recalled_memories, limit=3) if has_memory else []
     msg = _format_style_message(
@@ -281,7 +218,7 @@ def build_memory_grounded_fallback(
         cooldown=cooldown,
         evidence=evidence,
         has_memory=has_memory,
-        belief_revised=belief_revised,
+        belief_revised=False,
     )
     return LLMVerdictDraft(
         decision=decision,
@@ -292,6 +229,9 @@ def build_memory_grounded_fallback(
         message=msg,
         evidence=evidence,
     )
+
+
+build_memory_grounded_fallback = build_static_safety_fallback
 
 
 class TiltShieldCoach:

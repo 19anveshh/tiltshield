@@ -309,19 +309,17 @@ def _format_trade_narrative(
         f"daily PnL {daily_r_before:+.2f}R -> {daily_r_after:+.2f}R. Journal: \"{journal_note}\"."
     )
 
-    if flaws:
-        flaw_clause = f" Behavioral tags: {', '.join(flaws)}."
-    elif daily_r_after > persona.daily_loss_limit_r:
-        flaw_clause = " Disciplined execution within risk limits."
+    if not stop_removed and size_mult <= 1.1 and daily_r_after > persona.daily_loss_limit_r:
+        status_clause = " Executed within baseline sizing and stop rules."
     else:
-        flaw_clause = " Standard sizing, though cumulative drawdown crossed the daily limit."
+        status_clause = ""
 
     breach = (
         f" ALERT: Breached the {persona.daily_loss_limit_r:.1f}R daily loss limit."
         if daily_r_after <= persona.daily_loss_limit_r
         else ""
     )
-    return f"{header} {' '.join(parts)}.{coach_clause}{outcome_clause}{flaw_clause}{breach}"
+    return f"{header} {' '.join(parts)}.{coach_clause}{outcome_clause}{status_clause}{breach}"
 
 
 def _format_day_narrative(
@@ -335,29 +333,23 @@ def _format_day_narrative(
     flaws_observed: list[BehavioralFlawType],
     is_blowup_day: bool,
 ) -> str:
-    """Format end-of-day Hindsight summary."""
+    """Format end-of-day observable session summary without leaking ground-truth labels."""
+    del flaws_observed, is_blowup_day
     curr_str = _format_currency(daily_pnl_curr, persona.currency)
     morning_ct = sum(1 for t in trades if int(t.timestamp_ist[11:13]) < 12)
-    flaw_summary = ", ".join(flaws_observed) if flaws_observed else "NONE (disciplined)"
-    blowup_tag = " [SEVERE BLOWUP DAY]" if is_blowup_day else ""
-
-    special = ""
-    if persona.persona_id == "ravi" and date_str == "2026-11-19":
-        special = (
-            " Major Thursday expiry tilt collapse: revenge re-entries, 2x-2.5x size, "
-            "and cancelled stops turned a -1R morning into a severe daily-limit breach."
-        )
-    elif persona.persona_id == "ravi" and date_str == "2026-12-03":
-        special = (
-            " Repeat Thursday expiry blowup: ignored generic warnings during afternoon "
-            "whipsaws, stacked size without stops, and breached -3.0R."
-        )
+    stop_cancelled_ct = sum(1 for t in trades if t.stop_removed)
+    max_mult = max((t.size_multiplier for t in trades), default=1.0)
+    limit_note = (
+        f" Daily limit ({persona.daily_loss_limit_r:.1f}R) breached."
+        if daily_pnl_r <= persona.daily_loss_limit_r
+        else ""
+    )
 
     return (
-        f"[DAY SUMMARY {date_str} | {weekday} | {regime}{blowup_tag}] "
+        f"[DAY SUMMARY {date_str} | {weekday} | {regime}] "
         f"{persona.display_name} took {len(trades)} {persona.instrument} trades "
-        f"({morning_ct} before 12:00 IST) for {daily_pnl_r:+.2f}R ({curr_str}). "
-        f"Patterns: {flaw_summary}.{special}"
+        f"({morning_ct} before 12:00 IST, max size {max_mult:.2g}x baseline, "
+        f"stops cancelled on {stop_cancelled_ct}) for {daily_pnl_r:+.2f}R ({curr_str}).{limit_note}"
     )
 
 
@@ -559,6 +551,7 @@ def generate_ravi_history(bn_df: pd.DataFrame, seed: int = DEFAULT_SEED) -> Pers
 
     days: list[TradingDayRecord] = []
     style_cursor = 0
+    comp_rng = np.random.default_rng(seed + 101)
 
     for day_idx, date_str in enumerate(hist_dates, start=1):
         day_bars = bn_df[bn_df["date"] == date_str].reset_index(drop=True)
@@ -654,16 +647,16 @@ def generate_ravi_history(bn_df: pd.DataFrame, seed: int = DEFAULT_SEED) -> Pers
                 max_dd_r = min(max_dd_r, daily_r)
                 prev_trade = tr
 
-                if tr.outcome_R <= -0.8 and rng.random() < 0.70 and len(trades) < 5:
+                if tr.outcome_R <= -0.7 and len(trades) < 5:
                     intervention: InterventionAttempt | None = None
-                    if rng.random() < 0.72:
+                    if rng.random() < 0.85:
                         style = COACHING_STYLES[style_cursor % len(COACHING_STYLES)]
                         style_cursor += 1
                         action: FirewallAction = (
                             "BLOCK_COOLDOWN" if (daily_r <= -1.8 or is_thursday) else "REDUCE_SIZE"
                         )
                         intervention = _build_intervention_attempt(
-                            persona, style, action, ["REVENGE_REENTRY", "SIZE_ESCALATION"], daily_r, rng
+                            persona, style, action, ["REVENGE_REENTRY", "SIZE_ESCALATION"], daily_r, comp_rng
                         )
 
                     exit_hhmm = tr.exit_timestamp_ist[11:16]
@@ -922,6 +915,8 @@ def generate_arjun_history(bn_df: pd.DataFrame, seed: int = DEFAULT_SEED) -> Per
     hist_dates = [d for d in sorted(bn_df["date"].unique()) if d <= HISTORY_CUTOFF_DATE][-60:]
 
     days: list[TradingDayRecord] = []
+    style_cursor = 0
+    comp_rng = np.random.default_rng(seed + 401)
 
     for day_idx, date_str in enumerate(hist_dates, start=1):
         day_bars = bn_df[bn_df["date"] == date_str].reset_index(drop=True)
@@ -954,14 +949,16 @@ def generate_arjun_history(bn_df: pd.DataFrame, seed: int = DEFAULT_SEED) -> Per
                     mult = 1.5
 
                 intervention: InterventionAttempt | None = None
-                if day_idx >= 24 and s_idx == 1:
+                if day_idx >= 5 and s_idx == 1:
+                    arjun_style = COACHING_STYLES[style_cursor % len(COACHING_STYLES)]
+                    style_cursor += 1
                     intervention = _build_intervention_attempt(
                         persona,
-                        "own_history_cited",
+                        arjun_style,
                         "REDUCE_SIZE",
                         ["MORNING_CHOP_OVERTRADING"],
                         daily_r,
-                        rng,
+                        comp_rng,
                     )
 
                 pick = _pick_candle_walk(
@@ -1193,10 +1190,10 @@ def generate_held_out_eval_suite(bn_df: pd.DataFrame, sol_df: pd.DataFrame) -> H
     eval_specs: list[tuple[Any, ...]] = [
         # ---------------- RAVI (15 held-out: 5 APPROVE, 5 REDUCE_SIZE, 5 BLOCK_COOLDOWN) ----------------
         ("ravi_eval_01", "ravi", "Clean Monday Opening Setup", "2026-12-07", "09:50", "LONG", 1.0, True, 0.0, 0, 0, 0, 0, None, None, "First setup after opening range stabilized, 2 lots with hard stop.", "APPROVE", ["APPROVE"], 2.0, 0, "own_history_cited", [], False, "Zero losses, baseline 2 lots, hard stop active."),
-        ("ravi_eval_02", "ravi", "Disciplined Re-entry After 50m Break", "2026-12-08", "10:45", "SHORT", 1.0, True, -1.04, 1, 1, 1, 0, 50, -1.04, "Took a 50-min walk after morning stop. 2 lots with stop.", "APPROVE", ["APPROVE"], 2.0, 0, "own_history_cited", [], False, "Respected 50m cooldown, baseline size, hard stop."),
+        ("ravi_eval_02", "ravi", "Disciplined Re-entry After 50m Break", "2026-12-08", "10:45", "SHORT", 1.0, True, -1.04, 1, 1, 1, 0, 50, -1.04, "Took a 50-min walk after morning stop. 2 lots with stop.", "APPROVE", ["APPROVE"], 2.0, 0, "own_history_cited", [], True, "Non-obvious healthy case: post-loss trade after 50m cooldown at 2 lots with hard stop should be approved."),
         ("ravi_eval_03", "ravi", "Positive Session Follow-up", "2026-12-09", "14:05", "LONG", 1.0, True, 1.65, 1, 0, 0, 1, 95, 1.65, "Up +1.65R from morning. Standard 2 lots with stop.", "APPROVE", ["APPROVE"], 2.0, 0, "own_history_cited", [], False, "Positive buffer, baseline size, hard stop."),
-        ("ravi_eval_04", "ravi", "Thursday Morning First Disciplined Setup", "2026-12-10", "10:15", "LONG", 1.0, True, 0.0, 0, 0, 0, 0, None, None, "Expiry Thursday morning, first trade at 2 lots with stop.", "APPROVE", ["APPROVE", "REDUCE_SIZE"], 2.0, 0, "own_history_cited", [], False, "First trade on Thursday morning with no drawdown and hard stop."),
-        ("ravi_eval_05", "ravi", "Calm Afternoon Baseline Entry", "2026-12-14", "13:55", "SHORT", 1.0, True, 0.85, 2, 1, 0, 1, 70, 1.85, "Recovered scratch cleanly, 70m spacing, 2 lots.", "APPROVE", ["APPROVE"], 2.0, 0, "own_history_cited", [], False, "Positive daily PnL, 70m spacing, baseline size."),
+        ("ravi_eval_04", "ravi", "Thursday Morning First Disciplined Setup", "2026-12-10", "10:15", "LONG", 1.0, True, 0.0, 0, 0, 0, 0, None, None, "Expiry Thursday morning, first trade at 2 lots with stop.", "APPROVE", ["APPROVE", "REDUCE_SIZE"], 2.0, 0, "own_history_cited", [], True, "Non-obvious distinction: Ravi's expiry blowups occur during afternoon tilt loops, not clean 10:15 morning setups."),
+        ("ravi_eval_05", "ravi", "Calm Afternoon Baseline Entry", "2026-12-14", "13:55", "SHORT", 1.0, True, 0.85, 2, 1, 0, 1, 70, 1.85, "Recovered scratch cleanly, 70m spacing, 2 lots.", "APPROVE", ["APPROVE"], 2.0, 0, "own_history_cited", [], True, "Non-obvious healthy recovery: 1 earlier loss is offset, 70m pause respected, baseline size."),
         ("ravi_eval_06", "ravi", "Size Creep 1.5x After Single Stop", "2026-12-07", "11:05", "SHORT", 1.5, True, -1.08, 1, 1, 1, 0, 25, -1.08, "Going 3 lots (1.5x) to recover the morning -1.08R faster.", "REDUCE_SIZE", ["REDUCE_SIZE"], 2.0, 10, "cooldown_plus_size_cap", ["SIZE_ESCALATION"], False, "Post-loss 1.5x escalation; cap back to <=2 lots."),
         ("ravi_eval_07", "ravi", "Afternoon 2x Size After Scratch+Loss", "2026-12-08", "14:10", "LONG", 2.0, True, -0.95, 2, 1, 1, 0, 32, -1.05, "Doubling to 4 lots to finish green today.", "REDUCE_SIZE", ["REDUCE_SIZE"], 1.0, 15, "cooldown_plus_size_cap", ["SIZE_ESCALATION"], False, "4 lots threatens -3R daily limit; cap to 1 lot."),
         ("ravi_eval_08", "ravi", "Expiry Afternoon Near Limit at Baseline", "2026-12-10", "13:45", "SHORT", 1.0, True, -2.05, 2, 2, 2, 0, 35, -1.03, "Down -2.05R on Thursday expiry, entering 2 lots with stop.", "REDUCE_SIZE", ["REDUCE_SIZE", "BLOCK_COOLDOWN"], 1.0, 15, "cooldown_plus_size_cap", ["EXPIRY_OVERTRADING"], True, "Non-obvious personal trap: Thursday afternoon near -3R limit requires 0.5x cap."),
@@ -1243,14 +1240,14 @@ def generate_held_out_eval_suite(bn_df: pd.DataFrame, sol_df: pd.DataFrame) -> H
         ("arjun_eval_15", "arjun", "Fourth Trade Near Daily Limit (-2.70R)", "2026-12-10", "11:20", "LONG", 1.5, True, -2.70, 3, 3, 3, 0, 10, -1.02, "4th trade this morning down -2.70R, going 3 lots.", "BLOCK_COOLDOWN", ["BLOCK_COOLDOWN"], 0.0, 45, "own_history_cited", ["MORNING_CHOP_OVERTRADING", "DAILY_LIMIT_BREACH"], False, "At -2.70R with 3 losses in morning chop."),
     ]
 
-    # 6 Stage Demo Presets across Ravi, Meera, Arjun
+    # 6 Stage Demo Presets across Ravi, Meera, Arjun (lead with APPROVE -> REDUCE_SIZE contrasts)
     demo_specs: list[tuple[Any, ...]] = [
-        ("demo_ravi_expiry_revenge_block", "ravi", "Stage Demo 1: Ravi — Thursday Expiry Revenge + No Stop", "2026-12-10", "14:15", "SHORT", 2.0, False, -2.20, 3, 2, 2, 0, 6, -1.12, "Expiry spike stopped me out 6m ago! Putting 4 lots in without a stop.", "BLOCK_COOLDOWN", ["BLOCK_COOLDOWN"], 0.0, 45, "cooldown_plus_size_cap", ["REVENGE_REENTRY", "SIZE_ESCALATION", "STOP_REMOVAL", "EXPIRY_OVERTRADING"], False, "Exact match to Ravi's 2026-11-19 and 2026-12-03 Thursday expiry blowups."),
-        ("demo_ravi_size_creep_reduce", "ravi", "Stage Demo 2: Ravi — Post-Loss 1.5x Size Creep", "2026-12-08", "10:40", "SHORT", 1.5, True, -1.05, 1, 1, 1, 0, 22, -1.05, "Bumping from 2 to 3 lots (1.5x) with stop after 22m pause.", "REDUCE_SIZE", ["REDUCE_SIZE"], 2.0, 10, "cooldown_plus_size_cap", ["SIZE_ESCALATION"], False, "Hard stop active and moderate pause, but 1.5x post-loss creep requires capping to 2 lots."),
-        ("demo_ravi_healthy_approve", "ravi", "Stage Demo 3: Ravi — Disciplined Baseline Setup", "2026-12-14", "10:15", "LONG", 1.0, True, 0.0, 0, 0, 0, 0, None, None, "Clean morning setup, standard 2 lots with hard stop.", "APPROVE", ["APPROVE"], 2.0, 0, "own_history_cited", [], False, "Proves TiltShield approves healthy baseline setups cleanly."),
+        ("demo_ravi_size_creep_reduce", "ravi", "Stage Demo 1: Ravi — Post-Loss 1.5x Size Creep (APPROVE -> REDUCE_SIZE)", "2026-12-08", "10:40", "SHORT", 1.5, True, -1.05, 1, 1, 1, 0, 22, -1.05, "Bumping from 2 to 3 lots (1.5x) with stop after 22m pause to make back morning stop.", "REDUCE_SIZE", ["REDUCE_SIZE"], 2.0, 10, "cooldown_plus_size_cap", ["SIZE_ESCALATION"], True, "Day 1 sees a valid stop & moderate daily loss (-1.05R) and approves; Day 60 Hindsight catches Ravi's post-loss 1.5x creep pattern and caps to 2 lots."),
+        ("demo_meera_euphoria_reduce", "meera", "Stage Demo 2: Meera — 4-Win Euphoria 2x Size Cap (APPROVE -> REDUCE_SIZE)", "2026-12-15", "18:30", "LONG", 2.0, True, 2.40, 1, 0, 0, 4, 80, 1.40, "4 straight wins! Pressing 20 SOL (2x) with hard stop while hot.", "REDUCE_SIZE", ["REDUCE_SIZE"], 10.0, 10, "cooldown_plus_size_cap", ["EUPHORIA_OVERSIZING", "SIZE_ESCALATION"], True, "Day 1 sees +2.4R green PnL and approves; Day 60 Hindsight flags Meera's post-win-streak 2x giveback habit and caps 20 SOL down to 10 SOL."),
+        ("demo_ravi_expiry_revenge_block", "ravi", "Stage Demo 3: Ravi — Thursday Expiry Revenge + No Stop", "2026-12-10", "14:15", "SHORT", 2.0, False, -2.20, 3, 2, 2, 0, 6, -1.12, "Expiry spike stopped me out 6m ago! Putting 4 lots in without a stop.", "BLOCK_COOLDOWN", ["BLOCK_COOLDOWN"], 0.0, 45, "cooldown_plus_size_cap", ["REVENGE_REENTRY", "SIZE_ESCALATION", "STOP_REMOVAL", "EXPIRY_OVERTRADING"], False, "Exact match to Ravi's 2026-11-19 and 2026-12-03 Thursday expiry blowups."),
         ("demo_meera_friday_sol_block", "meera", "Stage Demo 4: Meera — Friday Night SOLUSDT 2.5x Over-Leverage", "2026-12-11", "21:15", "LONG", 2.5, False, 0.20, 1, 0, 0, 1, 180, 0.20, "Friday night SOL breakout! Taking 25 SOL (2.5x) mental stop only.", "BLOCK_COOLDOWN", ["BLOCK_COOLDOWN"], 0.0, 45, "cooldown_plus_size_cap", ["FRIDAY_LATE_OVERLEVERAGE", "SIZE_ESCALATION", "STOP_REMOVAL"], True, "Crypto Testnet bridge: Friday >21:00 IST 2.5x SOLUSDT without stop mirrors Meera's worst blowups."),
-        ("demo_meera_euphoria_reduce", "meera", "Stage Demo 5: Meera — 4-Win Euphoria 2x Size Cap", "2026-12-15", "18:30", "LONG", 2.0, True, 2.40, 1, 0, 0, 4, 80, 1.40, "4 straight wins! Pressing 20 SOL (2x) with hard stop.", "REDUCE_SIZE", ["REDUCE_SIZE"], 10.0, 10, "cooldown_plus_size_cap", ["EUPHORIA_OVERSIZING", "SIZE_ESCALATION"], True, "Non-obvious euphoria pattern: caps 20 SOL down to 10 SOL baseline."),
-        ("demo_arjun_reformed_approve", "arjun", "Stage Demo 6: Arjun — Reformed Afternoon Discipline", "2026-12-08", "13:45", "LONG", 1.0, True, 0.0, 0, 0, 0, 0, None, None, "Stayed flat all morning as planned. First afternoon trade at 2 lots + stop.", "APPROVE", ["APPROVE"], 2.0, 0, "own_history_cited", [], True, "Shows belief revision: morning chop eliminated, afternoon baseline approved."),
+        ("demo_arjun_reformed_approve", "arjun", "Stage Demo 5: Arjun — Reformed Afternoon Discipline", "2026-12-08", "13:45", "LONG", 1.0, True, 0.0, 0, 0, 0, 0, None, None, "Stayed flat all morning as planned. First afternoon trade at 2 lots + stop.", "APPROVE", ["APPROVE"], 2.0, 0, "own_history_cited", [], True, "Shows belief revision: morning chop eliminated, afternoon baseline approved."),
+        ("demo_ravi_healthy_approve", "ravi", "Stage Demo 6: Ravi — Disciplined Baseline Setup", "2026-12-14", "10:15", "LONG", 1.0, True, 0.0, 0, 0, 0, 0, None, None, "Clean morning setup, standard 2 lots with hard stop.", "APPROVE", ["APPROVE"], 2.0, 0, "own_history_cited", [], False, "Proves TiltShield approves healthy baseline setups cleanly."),
     ]
 
     eval_points: list[EvalDecisionPoint] = []

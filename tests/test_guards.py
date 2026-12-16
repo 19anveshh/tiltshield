@@ -186,6 +186,18 @@ def test_hard_daily_limit_and_no_stop_floors() -> None:
     assert floored_c.decision == "REDUCE_SIZE"
     assert "no_stop_safety_floor" in guards_c
 
+    # Neutral RiskFeatures must never embed planted persona/habit labels
+    for deleted_attr in (
+        "is_thursday_afternoon",
+        "is_thursday_expiry",
+        "is_friday_late",
+        "is_euphoria_streak",
+        "is_morning_chop_window",
+        "suspected_patterns",
+        "is_revenge_window",
+    ):
+        assert not hasattr(mild_feats, deleted_attr), f"Planted feature leak remains: {deleted_attr}"
+
 
 # ---------------------------------------------------------------------------
 # 4. Explore/Exploit Coaching Style Selector & Cloud Fact Deduplication
@@ -310,14 +322,22 @@ def test_offline_mirror_coach_split_screen_and_live_retain(tmp_path: Path) -> No
             llm_client=GroqFirewallClient(force_offline=True),
         )
 
-        # Split-screen test using Stage Demo 1 & Stage Demo 2 from held_out_eval_points.json
+        # Split-screen contrast on Preset #1 (Size Creep) -> Day 1 APPROVE flips to Day 60 REDUCE_SIZE
         suite = HeldOutEvalSuite.model_validate(
             json.loads((GENERATED_DIR / "held_out_eval_points.json").read_text(encoding="utf-8"))
         )
-        demo1 = next(p for p in suite.eval_points if p.eval_id == "demo_ravi_expiry_revenge_block")
+        preset1 = next(p for p in suite.eval_points if p.eval_id == "demo_ravi_size_creep_reduce")
+        v_p1_day1 = await coach.evaluate_order(OrderRequest.from_eval_point(preset1, bank_id=DAY1_EMPTY_BANK_ID))
+        v_p1_day60 = await coach.evaluate_order(OrderRequest.from_eval_point(preset1, bank_id=get_bank_id("ravi")))
+        assert v_p1_day1.decision == "APPROVE"
+        assert v_p1_day60.decision == "REDUCE_SIZE"
+        assert v_p1_day60.coaching_style == "cooldown_plus_size_cap"
 
-        day1_order = OrderRequest.from_eval_point(demo1, bank_id=DAY1_EMPTY_BANK_ID)
-        day60_order = OrderRequest.from_eval_point(demo1, bank_id=get_bank_id("ravi"))
+        # Split-screen test on Ravi Expiry Revenge preset
+        demo_rev = next(p for p in suite.eval_points if p.eval_id == "demo_ravi_expiry_revenge_block")
+
+        day1_order = OrderRequest.from_eval_point(demo_rev, bank_id=DAY1_EMPTY_BANK_ID)
+        day60_order = OrderRequest.from_eval_point(demo_rev, bank_id=get_bank_id("ravi"))
 
         v_day1 = await coach.evaluate_order(day1_order)
         v_day60 = await coach.evaluate_order(day60_order)
@@ -333,12 +353,12 @@ def test_offline_mirror_coach_split_screen_and_live_retain(tmp_path: Path) -> No
         cited_dates = {ev.date for ev in v_day60.evidence}
         assert cited_dates & {"2026-11-19", "2026-12-03"}
 
-        # Arjun belief revision check: approves reformed afternoon entry and reflects drop
+        # Arjun longitudinal shift check: approves reformed afternoon entry and reflects drop
         arjun_eval1 = next(p for p in suite.eval_points if p.eval_id == "arjun_eval_01")
         v_arjun = await coach.evaluate_order(OrderRequest.from_eval_point(arjun_eval1))
         assert v_arjun.decision == "APPROVE"
         assert v_arjun.coaching_style == "own_history_cited"
-        assert "belief revision" in v_arjun.reflection_summary.lower()
+        assert "longitudinal behavioral shift" in v_arjun.reflection_summary.lower()
 
         # Closed-loop live retain: log an overridden trade & verify memory grows immediately
         before_stats = await gw.aget_bank_stats(get_bank_id("ravi"), "ravi")

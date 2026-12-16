@@ -40,6 +40,7 @@ async def seed_persona_history(
     *,
     days_limit: int = 60,
     bank_id: str | None = None,
+    reset_bank: bool = False,
     wait_consolidation: bool = False,
     include_interventions: bool = True,
     generated_dir: Path = GENERATED_DIR,
@@ -51,6 +52,9 @@ async def seed_persona_history(
     # Never write history into DAY1_EMPTY_BANK_ID when days_limit > 0
     if target_bank == DAY1_EMPTY_BANK_ID and days_limit > 0:
         raise ValueError("Refusing to seed historical trades into tiltshield_day1_empty.")
+
+    if reset_bank:
+        await gateway.adelete_bank(target_bank)
 
     bank_info = await gateway.aensure_bank(
         target_bank,
@@ -86,16 +90,27 @@ async def seed_persona_history(
         tags: list[str],
     ) -> str:
         async with sem:
-            res = await gateway.aretain(
-                target_bank,
-                content,
-                timestamp=timestamp,
-                document_id=document_id,
-                context=context,
-                tags=tags,
-                retain_async=False,
-            )
-            return str(res.get("memory_mode") or "offline_mirror")
+            use_async = bool(gateway.cloud_enabled)
+            for attempt in range(2):
+                try:
+                    res = await asyncio.wait_for(
+                        gateway.aretain(
+                            target_bank,
+                            content,
+                            timestamp=timestamp,
+                            document_id=document_id,
+                            context=context,
+                            tags=tags,
+                            retain_async=use_async,
+                        ),
+                        timeout=45.0,
+                    )
+                    return str(res.get("memory_mode") or "offline_mirror")
+                except asyncio.TimeoutError:
+                    if attempt == 0:
+                        await asyncio.sleep(1.5)
+                        continue
+                    return "offline_mirror"
 
     tasks: list[tuple[str, Any]] = []
     for day in selected_days:
@@ -105,10 +120,7 @@ async def seed_persona_history(
             f"persona:{pid}",
             f"instrument:{persona.instrument}",
             "type:session",
-            *[f"flaw:{flaw.lower()}" for flaw in day.flaws_observed],
         ]
-        if day.is_blowup_day:
-            tags.append("blowup_day")
 
         tasks.append(
             (
@@ -157,9 +169,12 @@ async def seed_persona_history(
         else:
             interventions_retained += 1
 
+    print(f"[seed] {pid} -> {target_bank}: retained {sessions_retained} sessions + {interventions_retained} interventions ({last_mode})", flush=True)
     consolidation_info: dict[str, Any] | None = None
     if wait_consolidation:
-        consolidation_info = await gateway.await_consolidation(target_bank)
+        consolidation_info = await gateway.await_consolidation(target_bank, timeout_seconds=240.0)
+        print(f"[consolidate] {target_bank}: {consolidation_info}", flush=True)
+    stats_after = await gateway.aget_bank_stats(target_bank, pid)
 
     return {
         "persona_id": pid,
@@ -169,6 +184,12 @@ async def seed_persona_history(
         "interventions_retained": interventions_retained,
         "memory_mode": last_mode,
         "consolidation": consolidation_info,
+        "stats_snapshot": {
+            "total_documents": stats_after.get("total_documents"),
+            "total_nodes": stats_after.get("total_memories"),
+            "total_observations": stats_after.get("total_observations"),
+            "pending_consolidation": stats_after.get("pending_consolidation"),
+        },
     }
 
 
@@ -176,16 +197,16 @@ async def run_smoke_test(gateway: MemoryGateway) -> dict[str, Any]:
     """Verify end-to-end `ensure_bank -> retain -> recall -> reflect` workflow."""
     bank_info = await gateway.aensure_bank(SMOKE_BANK_ID, "ravi")
     smoke_text = (
-        "[SESSION 2026-11-19 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW] [SEVERE BLOWUP DAY]\n"
-        "Ravi Verma took 5 trades for -14.57R (-₹29,140). "
-        "Revenge re-entered 10m after -1.12R loss at 2.0x size (4 lots) after cancelling hard stop-loss."
+        "[SESSION 2026-11-19 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW]\n"
+        "Ravi Verma took 5 trades (2 before 12:00 IST) for -14.57R (-₹29,140).\n"
+        "- 13:40 (10m after -1.12R trade) 4 lots (2x baseline), cancelled hard stop-loss: -4.54R."
     )
     ret = await gateway.aretain(
         SMOKE_BANK_ID,
         smoke_text,
         timestamp="2026-11-19T15:35:00+05:30",
         document_id="smoke-2026-11-19",
-        tags=["persona:ravi", "type:session", "flaw:revenge_reentry"],
+        tags=["persona:ravi", "type:session"],
     )
     rec = await gateway.arecall(
         SMOKE_BANK_ID,
@@ -219,6 +240,8 @@ async def _async_main(args: argparse.Namespace) -> dict[str, Any]:
 
         outputs: list[dict[str, Any]] = []
         if args.all:
+            if args.reset_banks:
+                await gateway.adelete_bank(DAY1_EMPTY_BANK_ID)
             outputs.append(await gateway.aensure_bank(DAY1_EMPTY_BANK_ID, None, create_mental_models=False))
             for pid in PERSONAS:
                 outputs.append(
@@ -226,6 +249,7 @@ async def _async_main(args: argparse.Namespace) -> dict[str, Any]:
                         gateway,
                         pid,
                         days_limit=args.days,
+                        reset_bank=bool(args.reset_banks),
                         wait_consolidation=args.wait_consolidation,
                     )
                 )
@@ -236,11 +260,35 @@ async def _async_main(args: argparse.Namespace) -> dict[str, Any]:
                     args.persona,
                     days_limit=args.days,
                     bank_id=args.bank_id,
+                    reset_bank=bool(args.reset_banks),
                     wait_consolidation=args.wait_consolidation,
                 )
             )
-        print("=== TiltShield History Seeding Complete ===")
-        print(json.dumps(outputs, indent=2))
+        print("=== TiltShield History Seeding Complete ===", flush=True)
+        print(json.dumps(outputs, indent=2), flush=True)
+        if args.save_proof:
+            proof_dir = Path(__file__).resolve().parent.parent / "docs" / "proof"
+            proof_dir.mkdir(parents=True, exist_ok=True)
+            all_bank_snapshots: dict[str, Any] = {}
+            for snap_pid in ("day1_empty", "ravi", "meera", "arjun"):
+                snap_bid = DAY1_EMPTY_BANK_ID if snap_pid == "day1_empty" else get_bank_id(snap_pid)
+                snap = await gateway.aget_bank_stats(
+                    snap_bid, persona_id=None if snap_pid == "day1_empty" else snap_pid
+                )
+                all_bank_snapshots[snap_bid] = {
+                    "persona_id": snap_pid,
+                    "memory_mode": snap.get("memory_mode"),
+                    "total_documents": snap.get("total_documents"),
+                    "total_memories": snap.get("total_memories"),
+                    "total_observations": snap.get("total_observations"),
+                    "pending_consolidation": snap.get("pending_consolidation"),
+                    "directives_count": len(snap.get("directives") or []),
+                    "mental_models_count": len(snap.get("mental_models") or []),
+                }
+            (proof_dir / "live_bank_stats.json").write_text(
+                json.dumps({"seeding_runs": outputs, "bank_snapshots": all_bank_snapshots}, indent=2),
+                encoding="utf-8",
+            )
         return {"runs": outputs}
     finally:
         await gateway.aclose()
@@ -252,7 +300,9 @@ def main() -> None:
     parser.add_argument("--days", type=int, default=60)
     parser.add_argument("--bank-id", default=None)
     parser.add_argument("--all", action="store_true", help="Configure empty bank + seed ravi, meera, arjun.")
+    parser.add_argument("--reset-banks", action="store_true", help="Delete existing banks before seeding cleanly.")
     parser.add_argument("--wait-consolidation", action="store_true", help="Poll cloud consolidation to 0 pending.")
+    parser.add_argument("--save-proof", action="store_true", help="Persist live bank stats JSON into docs/proof/.")
     parser.add_argument("--offline", action="store_true", help="Populate local mirror only without network calls.")
     parser.add_argument("--smoke-test", action="store_true", help="Verify retain -> recall -> reflect end-to-end.")
     args = parser.parse_args()

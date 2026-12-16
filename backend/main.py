@@ -124,6 +124,8 @@ def _create_app(offline_safe_mode: bool | None = None) -> FastAPI:
 
     if FRONTEND_DIR.is_dir():
         app.mount("/static", StaticFiles(directory=str(FRONTEND_DIR)), name="static")
+    if RESULTS_DIR.is_dir():
+        app.mount("/eval/results", StaticFiles(directory=str(RESULTS_DIR)), name="eval_results")
 
     @app.get("/")
     async def serve_terminal_ui() -> FileResponse:

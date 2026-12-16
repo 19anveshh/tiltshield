@@ -8,12 +8,14 @@ TiltShield is built from the ground up around **Hindsight Cloud** (`hindsight-cl
 
 TiltShield isolates each trader into a dedicated Hindsight bank alongside a cold-start empty control bank:
 
-| Bank ID | Persona / Purpose | Seeded Docs (60d) | Consolidated Cloud Observations |
+| Bank ID | Persona / Purpose | Seeded Docs (60d) | Consolidated Observations & Nodes |
 | :--- | :--- | :---: | :---: |
-| `tiltshield_day1_empty` | Day 1 Cold-Start Control (Split-Screen Left) | `0` | `0` |
-| `tiltshield_ravi` | Ravi Verma (`BANKNIFTY`, revenge + expiry tilt) | `99` (`60` sessions + `39` interventions) | `303` (`644` nodes) |
-| `tiltshield_meera` | Meera Kulkarni (`SOLUSDT`, Friday night + euphoria) | `80` (`60` sessions + `20` interventions) | `209` (`443` nodes) |
-| `tiltshield_arjun` | Arjun Nair (`BANKNIFTY`, 89.47% morning chop reform) | `86` (`60` sessions + `26` interventions) | `205` (`506` nodes) |
+| `tiltshield_day1_empty` | Day 1 Cold-Start Control (Split-Screen Left) | `0` | `0` (`0` nodes) |
+| `tiltshield_ravi` | Ravi Verma (`BANKNIFTY`, 148 trades) | `99` (`60` sessions + `39` interventions) | `331` (`683` nodes, `0` pending) |
+| `tiltshield_meera` | Meera Kulkarni (`SOLUSDT`, 75 trades) | `80` (`60` sessions + `20` interventions) | `202` (`434` nodes, `0` pending) |
+| `tiltshield_arjun` | Arjun Nair (`BANKNIFTY`, 142 trades, -89.47% morning drop) | `86` (`60` sessions + `26` interventions) | `254` (`569` nodes, `0` pending) |
+
+**Label-Free Ingestion:** Narratives written to Hindsight (`memory/narratives.py`) and tags (`persona:*`, `instrument:*`, `type:session|intervention`, `style:*`, `complied:*`) contain **zero** planted flaw labels (`REVENGE_REENTRY`, `flaw:*`, `[SEVERE BLOWUP DAY]`). All risk observations and mental models are synthesized autonomously by Hindsight Cloud's LLM consolidation pipeline (verified snapshots in [`docs/proof/live_bank_stats.json`](proof/live_bank_stats.json)).
 
 Each bank configures calibrated psychological coach dispositions (`disposition_skepticism=4`, `disposition_literalism=4`, `disposition_empathy=3`), temporal/graph/reranking retrieval, and auto-consolidation.
 
@@ -45,9 +47,9 @@ Each bank configures calibrated psychological coach dispositions (`disposition_s
 
 ---
 
-## 5. Why Naive TF-IDF RAG Fails (`eval/` Proof)
+## 5. Live 3-Way Evaluation (`Naive TF-IDF RAG` vs `Hindsight Cloud`)
 
-Across `0 -> 5 -> 20 -> 60` days of trader history over 3 seeds on 45 held-out evaluation points:
-- **Lexical Distractors at Scale:** Naive bigram TF-IDF (`NaiveRagRetriever`) improves briefly at Day 5 (`0.8677` F1) when the corpus is tiny, then **degrades at Day 20 (`0.8380`) and Day 60 (`0.7918`)** as routine calm trades mentioning `"BANKNIFTY"`, `"SOL"`, or `"stop active"` drown out rare severe blowups (`2026-11-19`, `2026-12-03`).
-- **Missing Multi-Factor & Belief Revision Synthesis:** TF-IDF chunks cannot detect streak euphoria (`consecutive_wins >= 3`), track longitudinal habit reform (Arjun), or select personalized coaching styles (`0.0%` coaching style accuracy vs `90.0%` with Hindsight).
-- **Zero Hallucination Enforcement:** Combining Hindsight retrieval with `agent/guards.py` yields **`0.9944` Intervention F1**, **`98.04%` non-obvious catch rate**, and **`100%` citation precision** at Day 60 (`+30.42R` simulated counterfactual protection vs `+26.80R` stateless).
+Evaluated live with **`openai/gpt-oss-120b`** (`llm_fallback_count = 0` across all `63` unique live LLM calls, log in [`docs/proof/live_eval_run.log`](proof/live_eval_run.log)) over `0 -> 5 -> 20 -> 60` days on a balanced `9`-point stratified subset (`3` held-out scenarios per persona covering `APPROVE`, `REDUCE_SIZE`, `BLOCK_COOLDOWN` from the `45`-point Days 61–75 pool; `Day 0` & `Day 60` query Hindsight Cloud live while `Day 5/20` checkpoints query `LocalMemoryMirror` prefixes under live Groq LLM):
+- **Stateless Cold Start (`no_memory`) Hits an `0.8000` F1 Ceiling:** Without historical memory, the model misses green-day euphoria and subtle sizing escalation traps (`0%` grounded evidence, `0%` coaching style match, `+10.97R` simulated R saved).
+- **Naive TF-IDF RAG (`naive_rag`) Cannot Adapt Style or Sustain Grounding:** Bigram TF-IDF peaks early (`1.00` F1 at Day 5/20) and drops at Day 60 to `0.9231` F1 as routine sessions dilute retrieval, dropping Grounded Evidence Rate to **`83.33%`** and remaining at **`0.0%`** coaching style adaptation (`+13.06R`).
+- **Hindsight Cloud Scales Grounding & Style Adaptation to `100%`:** Combining live Hindsight `arecall` / `areflect` / `alist_memories` with `agent/guards.py` yields **`0.9231` Intervention F1** (`1.00` at Day 20), **`100%` Grounded Evidence Rate** (vs `83.33%` RAG), **`100%` Citation Precision**, **`100%` Coaching Style Accuracy** (vs `0%` RAG/stateless), and the highest counterfactual protection (**`+13.31R`**).

@@ -68,10 +68,10 @@ MENTAL_MODEL_SPECS: list[dict[str, Any]] = [
         "id": "top_behavioral_leaks",
         "name": "Top Behavioral Leaks & Belief Revisions",
         "source_query": (
-            "What are this trader's top 3 recurring behavioral risk leaks, exact temporal or "
-            "session triggers, worst R-multiple blowup dates, and have any recent habits improved?"
+            "What are this trader's top recurring behavioral risk patterns, temporal or "
+            "session triggers, worst R-multiple loss dates, and any recent habit improvements?"
         ),
-        "tags": ["behavioral", "profile"],
+        "tags": None,
         "max_tokens": 900,
     },
     {
@@ -82,7 +82,7 @@ MENTAL_MODEL_SPECS: list[dict[str, Any]] = [
             "which coaching style has the highest trader compliance rate and which styles "
             "were ignored?"
         ),
-        "tags": ["coaching", "compliance"],
+        "tags": None,
         "max_tokens": 700,
     },
 ]
@@ -193,15 +193,17 @@ async def ensure_bank_configured(
         for mm in MENTAL_MODEL_SPECS:
             if mm["id"] not in existing_models and mm["name"] not in existing_models:
                 try:
-                    await hs.acreate_mental_model(
-                        bank_id=bank_id,
-                        id=mm["id"],
-                        name=mm["name"],
-                        source_query=mm["source_query"],
-                        tags=mm["tags"],
-                        max_tokens=mm["max_tokens"],
-                        trigger={"refresh_after_consolidation": True},
-                    )
+                    kwargs: dict[str, Any] = {
+                        "bank_id": bank_id,
+                        "id": mm["id"],
+                        "name": mm["name"],
+                        "source_query": mm["source_query"],
+                        "max_tokens": mm["max_tokens"],
+                        "trigger": {"refresh_after_consolidation": True},
+                    }
+                    if mm.get("tags"):
+                        kwargs["tags"] = mm["tags"]
+                    await hs.acreate_mental_model(**kwargs)
                     models_added.append(mm["id"])
                 except Exception as exc:
                     msg = str(exc).lower()

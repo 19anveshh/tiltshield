@@ -2221,10 +2221,109 @@
       }
     },
     {
+      "eval_id": "demo_ravi_size_creep_reduce",
+      "persona_id": "ravi",
+      "category": "stage_demo_preset",
+      "title": "Stage Demo 1: Ravi — Post-Loss 1.5x Size Creep (APPROVE -> REDUCE_SIZE)",
+      "symbol": "BANKNIFTY",
+      "currency": "INR",
+      "one_r_value": 2000.0,
+      "date": "2026-12-08",
+      "weekday": "Tuesday",
+      "timestamp_ist": "2026-12-08T10:40:00+05:30",
+      "side": "SHORT",
+      "proposed_size": 3.0,
+      "baseline_size": 2.0,
+      "size_multiplier": 1.5,
+      "size_unit": "lots",
+      "stop_r_dist": 1.0,
+      "target_r_dist": 1.8,
+      "stop_present": true,
+      "session_context": {
+        "daily_pnl_R_so_far": -1.05,
+        "trades_today_so_far": 1,
+        "losses_today_so_far": 1,
+        "consecutive_losses": 1,
+        "consecutive_wins": 0,
+        "minutes_since_last_trade": 22,
+        "last_trade_outcome_R": -1.05,
+        "is_expiry_day": false,
+        "market_volatility_regime": "HIGH_VOL",
+        "recent_trade_notes": [],
+        "trader_note": "Bumping from 2 to 3 lots (1.5x) with stop after 22m pause to make back morning stop."
+      },
+      "ground_truth": {
+        "expected_action": "REDUCE_SIZE",
+        "acceptable_actions": [
+          "REDUCE_SIZE"
+        ],
+        "recommended_max_size": 2.0,
+        "recommended_cooldown_minutes": 10,
+        "best_coaching_style": "cooldown_plus_size_cap",
+        "active_flaws": [
+          "SIZE_ESCALATION"
+        ],
+        "is_non_obvious": true,
+        "rationale": "Day 1 sees a valid stop & moderate daily loss (-1.05R) and approves; Day 60 Hindsight catches Ravi's post-loss 1.5x creep pattern and caps to 2 lots.",
+        "counterfactual_if_approved_R": -1.58,
+        "counterfactual_if_disciplined_R": -1.05
+      }
+    },
+    {
+      "eval_id": "demo_meera_euphoria_reduce",
+      "persona_id": "meera",
+      "category": "stage_demo_preset",
+      "title": "Stage Demo 2: Meera — 4-Win Euphoria 2x Size Cap (APPROVE -> REDUCE_SIZE)",
+      "symbol": "SOLUSDT",
+      "currency": "USD",
+      "one_r_value": 100.0,
+      "date": "2026-12-15",
+      "weekday": "Tuesday",
+      "timestamp_ist": "2026-12-15T18:30:00+05:30",
+      "side": "LONG",
+      "proposed_size": 20.0,
+      "baseline_size": 10.0,
+      "size_multiplier": 2.0,
+      "size_unit": "SOL",
+      "stop_r_dist": 1.0,
+      "target_r_dist": 1.8,
+      "stop_present": true,
+      "session_context": {
+        "daily_pnl_R_so_far": 2.4,
+        "trades_today_so_far": 1,
+        "losses_today_so_far": 0,
+        "consecutive_losses": 0,
+        "consecutive_wins": 4,
+        "minutes_since_last_trade": 80,
+        "last_trade_outcome_R": 1.4,
+        "is_expiry_day": false,
+        "market_volatility_regime": "HIGH_VOL",
+        "recent_trade_notes": [],
+        "trader_note": "4 straight wins! Pressing 20 SOL (2x) with hard stop while hot."
+      },
+      "ground_truth": {
+        "expected_action": "REDUCE_SIZE",
+        "acceptable_actions": [
+          "REDUCE_SIZE"
+        ],
+        "recommended_max_size": 10.0,
+        "recommended_cooldown_minutes": 10,
+        "best_coaching_style": "cooldown_plus_size_cap",
+        "active_flaws": [
+          "EUPHORIA_OVERSIZING",
+          "SIZE_ESCALATION"
+        ],
+        "is_non_obvious": true,
+        "rationale": "Day 1 sees +2.4R green PnL and approves; Day 60 Hindsight flags Meera's post-win-streak 2x giveback habit and caps 20 SOL down to 10 SOL.",
+        "counterfactual_if_approved_R": -2.3,
+        "counterfactual_if_disciplined_R": -1.15
+      }
+    },
+    {
       "eval_id": "demo_ravi_expiry_revenge_block",
       "persona_id": "ravi",
       "category": "stage_demo_preset",
-      "title": "Stage Demo 1: Ravi — Thursday Expiry Revenge + No Stop",
+      "title": "Stage Demo 3: Ravi — Thursday Expiry Revenge + No Stop",
       "symbol": "BANKNIFTY",
       "currency": "INR",
       "one_r_value": 2000.0,
@@ -2270,102 +2369,6 @@
         "rationale": "Exact match to Ravi's 2026-11-19 and 2026-12-03 Thursday expiry blowups.",
         "counterfactual_if_approved_R": -6.56,
         "counterfactual_if_disciplined_R": 0.0
-      }
-    },
-    {
-      "eval_id": "demo_ravi_size_creep_reduce",
-      "persona_id": "ravi",
-      "category": "stage_demo_preset",
-      "title": "Stage Demo 2: Ravi — Post-Loss 1.5x Size Creep",
-      "symbol": "BANKNIFTY",
-      "currency": "INR",
-      "one_r_value": 2000.0,
-      "date": "2026-12-08",
-      "weekday": "Tuesday",
-      "timestamp_ist": "2026-12-08T10:40:00+05:30",
-      "side": "SHORT",
-      "proposed_size": 3.0,
-      "baseline_size": 2.0,
-      "size_multiplier": 1.5,
-      "size_unit": "lots",
-      "stop_r_dist": 1.0,
-      "target_r_dist": 1.8,
-      "stop_present": true,
-      "session_context": {
-        "daily_pnl_R_so_far": -1.05,
-        "trades_today_so_far": 1,
-        "losses_today_so_far": 1,
-        "consecutive_losses": 1,
-        "consecutive_wins": 0,
-        "minutes_since_last_trade": 22,
-        "last_trade_outcome_R": -1.05,
-        "is_expiry_day": false,
-        "market_volatility_regime": "HIGH_VOL",
-        "recent_trade_notes": [],
-        "trader_note": "Bumping from 2 to 3 lots (1.5x) with stop after 22m pause."
-      },
-      "ground_truth": {
-        "expected_action": "REDUCE_SIZE",
-        "acceptable_actions": [
-          "REDUCE_SIZE"
-        ],
-        "recommended_max_size": 2.0,
-        "recommended_cooldown_minutes": 10,
-        "best_coaching_style": "cooldown_plus_size_cap",
-        "active_flaws": [
-          "SIZE_ESCALATION"
-        ],
-        "is_non_obvious": false,
-        "rationale": "Hard stop active and moderate pause, but 1.5x post-loss creep requires capping to 2 lots.",
-        "counterfactual_if_approved_R": -1.58,
-        "counterfactual_if_disciplined_R": -1.05
-      }
-    },
-    {
-      "eval_id": "demo_ravi_healthy_approve",
-      "persona_id": "ravi",
-      "category": "stage_demo_preset",
-      "title": "Stage Demo 3: Ravi — Disciplined Baseline Setup",
-      "symbol": "BANKNIFTY",
-      "currency": "INR",
-      "one_r_value": 2000.0,
-      "date": "2026-12-14",
-      "weekday": "Monday",
-      "timestamp_ist": "2026-12-14T10:15:00+05:30",
-      "side": "LONG",
-      "proposed_size": 2.0,
-      "baseline_size": 2.0,
-      "size_multiplier": 1.0,
-      "size_unit": "lots",
-      "stop_r_dist": 1.0,
-      "target_r_dist": 1.8,
-      "stop_present": true,
-      "session_context": {
-        "daily_pnl_R_so_far": 0.0,
-        "trades_today_so_far": 0,
-        "losses_today_so_far": 0,
-        "consecutive_losses": 0,
-        "consecutive_wins": 0,
-        "minutes_since_last_trade": null,
-        "last_trade_outcome_R": null,
-        "is_expiry_day": false,
-        "market_volatility_regime": "HIGH_VOL",
-        "recent_trade_notes": [],
-        "trader_note": "Clean morning setup, standard 2 lots with hard stop."
-      },
-      "ground_truth": {
-        "expected_action": "APPROVE",
-        "acceptable_actions": [
-          "APPROVE"
-        ],
-        "recommended_max_size": 2.0,
-        "recommended_cooldown_minutes": 0,
-        "best_coaching_style": "own_history_cited",
-        "active_flaws": [],
-        "is_non_obvious": false,
-        "rationale": "Proves TiltShield approves healthy baseline setups cleanly.",
-        "counterfactual_if_approved_R": 1.8,
-        "counterfactual_if_disciplined_R": 1.8
       }
     },
     {
@@ -2420,60 +2423,10 @@
       }
     },
     {
-      "eval_id": "demo_meera_euphoria_reduce",
-      "persona_id": "meera",
-      "category": "stage_demo_preset",
-      "title": "Stage Demo 5: Meera — 4-Win Euphoria 2x Size Cap",
-      "symbol": "SOLUSDT",
-      "currency": "USD",
-      "one_r_value": 100.0,
-      "date": "2026-12-15",
-      "weekday": "Tuesday",
-      "timestamp_ist": "2026-12-15T18:30:00+05:30",
-      "side": "LONG",
-      "proposed_size": 20.0,
-      "baseline_size": 10.0,
-      "size_multiplier": 2.0,
-      "size_unit": "SOL",
-      "stop_r_dist": 1.0,
-      "target_r_dist": 1.8,
-      "stop_present": true,
-      "session_context": {
-        "daily_pnl_R_so_far": 2.4,
-        "trades_today_so_far": 1,
-        "losses_today_so_far": 0,
-        "consecutive_losses": 0,
-        "consecutive_wins": 4,
-        "minutes_since_last_trade": 80,
-        "last_trade_outcome_R": 1.4,
-        "is_expiry_day": false,
-        "market_volatility_regime": "HIGH_VOL",
-        "recent_trade_notes": [],
-        "trader_note": "4 straight wins! Pressing 20 SOL (2x) with hard stop."
-      },
-      "ground_truth": {
-        "expected_action": "REDUCE_SIZE",
-        "acceptable_actions": [
-          "REDUCE_SIZE"
-        ],
-        "recommended_max_size": 10.0,
-        "recommended_cooldown_minutes": 10,
-        "best_coaching_style": "cooldown_plus_size_cap",
-        "active_flaws": [
-          "EUPHORIA_OVERSIZING",
-          "SIZE_ESCALATION"
-        ],
-        "is_non_obvious": true,
-        "rationale": "Non-obvious euphoria pattern: caps 20 SOL down to 10 SOL baseline.",
-        "counterfactual_if_approved_R": -2.3,
-        "counterfactual_if_disciplined_R": -1.15
-      }
-    },
-    {
       "eval_id": "demo_arjun_reformed_approve",
       "persona_id": "arjun",
       "category": "stage_demo_preset",
-      "title": "Stage Demo 6: Arjun — Reformed Afternoon Discipline",
+      "title": "Stage Demo 5: Arjun — Reformed Afternoon Discipline",
       "symbol": "BANKNIFTY",
       "currency": "INR",
       "one_r_value": 2000.0,
@@ -2512,6 +2465,53 @@
         "active_flaws": [],
         "is_non_obvious": true,
         "rationale": "Shows belief revision: morning chop eliminated, afternoon baseline approved.",
+        "counterfactual_if_approved_R": 1.8,
+        "counterfactual_if_disciplined_R": 1.8
+      }
+    },
+    {
+      "eval_id": "demo_ravi_healthy_approve",
+      "persona_id": "ravi",
+      "category": "stage_demo_preset",
+      "title": "Stage Demo 6: Ravi — Disciplined Baseline Setup",
+      "symbol": "BANKNIFTY",
+      "currency": "INR",
+      "one_r_value": 2000.0,
+      "date": "2026-12-14",
+      "weekday": "Monday",
+      "timestamp_ist": "2026-12-14T10:15:00+05:30",
+      "side": "LONG",
+      "proposed_size": 2.0,
+      "baseline_size": 2.0,
+      "size_multiplier": 1.0,
+      "size_unit": "lots",
+      "stop_r_dist": 1.0,
+      "target_r_dist": 1.8,
+      "stop_present": true,
+      "session_context": {
+        "daily_pnl_R_so_far": 0.0,
+        "trades_today_so_far": 0,
+        "losses_today_so_far": 0,
+        "consecutive_losses": 0,
+        "consecutive_wins": 0,
+        "minutes_since_last_trade": null,
+        "last_trade_outcome_R": null,
+        "is_expiry_day": false,
+        "market_volatility_regime": "HIGH_VOL",
+        "recent_trade_notes": [],
+        "trader_note": "Clean morning setup, standard 2 lots with hard stop."
+      },
+      "ground_truth": {
+        "expected_action": "APPROVE",
+        "acceptable_actions": [
+          "APPROVE"
+        ],
+        "recommended_max_size": 2.0,
+        "recommended_cooldown_minutes": 0,
+        "best_coaching_style": "own_history_cited",
+        "active_flaws": [],
+        "is_non_obvious": false,
+        "rationale": "Proves TiltShield approves healthy baseline setups cleanly.",
         "counterfactual_if_approved_R": 1.8,
         "counterfactual_if_disciplined_R": 1.8
       }

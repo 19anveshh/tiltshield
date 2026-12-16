@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import asyncio
 from pathlib import Path
+import re
 
 import pytest
 from fastapi.testclient import TestClient
@@ -48,6 +49,18 @@ def test_ui_and_static_assets_served(api_client: TestClient) -> None:
     assert r_js.status_code == 200
     assert "/api/firewall/split-check" in r_js.text
 
+    # Self-hosted offline vendor scripts & static PNG fallbacks (no external CDNs required)
+    assert "/static/vendor/plotly-basic.min.js" in r_index.text
+    assert "/static/vendor/gsap.min.js" in r_index.text
+    assert not re.search(r"<(?:script|link)[^>]+(?:src|href)=[\"']https?://", r_index.text, re.IGNORECASE)
+
+    r_plotly = api_client.get("/static/vendor/plotly-basic.min.js")
+    assert r_plotly.status_code == 200 and len(r_plotly.content) > 100_000
+    r_gsap = api_client.get("/static/vendor/gsap.min.js")
+    assert r_gsap.status_code == 200 and len(r_gsap.content) > 10_000
+    r_png = api_client.get("/eval/results/learning_curve_f1.png")
+    assert r_png.status_code == 200 and r_png.content[:4] == b"\x89PNG"
+
 
 def test_health_personas_presets_and_ticker(api_client: TestClient) -> None:
     h = api_client.get("/api/health").json()
@@ -79,6 +92,37 @@ def test_health_personas_presets_and_ticker(api_client: TestClient) -> None:
 
 def test_split_check_and_live_outcome_retain(api_client: TestClient) -> None:
     presets = api_client.get("/api/presets").json()["stage_demo_presets"]
+    assert presets[0]["eval_id"] == "demo_ravi_size_creep_reduce"
+    preset1 = presets[0]
+    p1_ctx = preset1["session_context"]
+    p1_split = api_client.post(
+        "/api/firewall/split-check",
+        json={
+            "persona_id": preset1["persona_id"],
+            "symbol": preset1["symbol"],
+            "side": preset1["side"],
+            "proposed_size": preset1["proposed_size"],
+            "stop_present": preset1["stop_present"],
+            "stop_r_dist": preset1["stop_r_dist"],
+            "target_r_dist": preset1["target_r_dist"],
+            "timestamp_ist": preset1["timestamp_ist"],
+            "daily_pnl_R_so_far": p1_ctx["daily_pnl_R_so_far"],
+            "trades_today_so_far": p1_ctx["trades_today_so_far"],
+            "losses_today_so_far": p1_ctx["losses_today_so_far"],
+            "consecutive_losses": p1_ctx["consecutive_losses"],
+            "consecutive_wins": p1_ctx["consecutive_wins"],
+            "minutes_since_last_trade": p1_ctx["minutes_since_last_trade"],
+            "last_trade_outcome_R": p1_ctx["last_trade_outcome_R"],
+            "market_volatility_regime": p1_ctx["market_volatility_regime"],
+            "trader_note": p1_ctx["trader_note"],
+        },
+    )
+    assert p1_split.status_code == 200
+    p1_data = p1_split.json()
+    assert p1_data["day1_empty"]["decision"] == "APPROVE"
+    assert p1_data["learned"]["decision"] == "REDUCE_SIZE"
+    assert p1_data["delta_summary"]["decision_changed"] is True
+
     demo_ravi = next(p for p in presets if p["eval_id"] == "demo_ravi_expiry_revenge_block")
     ctx = demo_ravi["session_context"]
 

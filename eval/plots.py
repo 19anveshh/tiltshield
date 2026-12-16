@@ -112,12 +112,13 @@ def generate_all_charts(
                 ha="center",
             )
 
+    mode_label = "Live Hindsight Cloud + Groq LLM" if eval_payload.get("mode") == "live_hindsight_groq" else "Offline Check"
     ax.set_xticks(x_pos, x_labels)
     ax.set_ylim(0.35, 1.09)
     ax.set_ylabel("Intervention F1 (Held-Out Days 61-75)", color=TEXT_PRIMARY, fontsize=10.5)
     ax.set_xlabel("Seeded Trader History Horizon", color=TEXT_PRIMARY, fontsize=10.5)
     ax.set_title(
-        "TiltShield 3-Way Learning Curve: Intervention F1 Across Memory Horizons",
+        f"TiltShield 3-Way Learning Curve ({mode_label})",
         color=TEXT_PRIMARY,
         fontsize=12,
         fontweight="bold",
@@ -178,7 +179,7 @@ def generate_all_charts(
     ax.set_ylabel("Grounded Historical Evidence Rate (%)", color=TEXT_PRIMARY, fontsize=10.5)
     ax.set_xlabel("Seeded Trader History Horizon", color=TEXT_PRIMARY, fontsize=10.5)
     ax.set_title(
-        "Evidence Grounding Across 0 -> 60 Days (Zero-Hallucination Guard Precision = 100%)",
+        f"Evidence Grounding ({mode_label} | Citation Guard = 100%)",
         color=TEXT_PRIMARY,
         fontsize=11.5,
         fontweight="bold",

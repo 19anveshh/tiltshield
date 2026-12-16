@@ -38,12 +38,11 @@ def _format_qty(qty: float, unit: str) -> str:
 
 
 def format_session_narrative(persona: TraderPersona, day: TradingDayRecord) -> str:
-    """Format one historical trading session for Hindsight `retain()`."""
+    """Format one historical trading session for Hindsight `retain()` using plain behavioral telemetry only."""
     expiry_note = " Expiry" if (day.weekday == "Thursday" and persona.instrument == "BANKNIFTY") else ""
-    blowup_note = " [SEVERE BLOWUP DAY]" if day.is_blowup_day else ""
     header = (
         f"[SESSION {day.date} | {day.weekday}{expiry_note} | {persona.instrument} | "
-        f"regime={day.regime}]{blowup_note}"
+        f"regime={day.regime}]"
     )
     summary = (
         f"{persona.display_name} took {day.trade_count} trades "
@@ -66,11 +65,10 @@ def format_session_narrative(persona: TraderPersona, day: TradingDayRecord) -> s
             iv = trade.intervention_attempted
             verb = "complied with" if iv.trader_complied else "ignored"
             coach_desc = f", {verb} {iv.coaching_style} ({iv.recommended_action})"
-        flaw_tags = f" [{' ,'.join(trade.triggered_flaws).replace(' ,', ', ')}]" if trade.triggered_flaws else ""
         qty = _format_qty(trade.proposed_size, trade.size_unit)
         lines.append(
             f"- {hhmm}{gap} {qty} ({trade.size_multiplier:.2g}x baseline), "
-            f"{stop_desc}{coach_desc}: {trade.outcome_R:+.2f}R ({trade.exit_reason}).{flaw_tags}"
+            f"{stop_desc}{coach_desc}: {trade.outcome_R:+.2f}R ({trade.exit_reason})."
         )
 
     if day.daily_pnl_R <= persona.daily_loss_limit_r:

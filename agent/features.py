@@ -21,11 +21,21 @@ def parse_timestamp_fields(timestamp_ist: str) -> tuple[str, str, str, int]:
     return dt.date().isoformat(), dt.strftime("%A"), dt.strftime("%H:%M"), dt.hour
 
 
+def _classify_session_window(hour_ist: int) -> str:
+    if hour_ist < 12:
+        return "morning"
+    if hour_ist < 14:
+        return "midday"
+    if hour_ist < 18:
+        return "afternoon"
+    return "evening_night"
+
+
 def extract_risk_features(
     order: OrderRequest,
     persona: TraderPersona | None = None,
 ) -> RiskFeatures:
-    """Compute zero-leakage deterministic behavioral risk indicators for an `OrderRequest`."""
+    """Compute persona-agnostic pre-trade risk telemetry for an `OrderRequest` (no planted rules)."""
     p = persona or get_persona(order.persona_id)
     date_str, weekday, time_ist, hour_ist = parse_timestamp_fields(order.timestamp_ist)
 
@@ -33,43 +43,11 @@ def extract_risk_features(
     is_oversized = size_mult > 1.2
     is_heavy_oversized = size_mult >= 2.0
 
-    # Stop removal lets losing trades bleed roughly 2.2x-3.0x unit R risk
+    # Uncapped downside exposure proxy when hard stop is omitted
     potential_r_loss = round(
         size_mult * order.stop_r_dist * (2.2 if not order.stop_present else 1.0), 2
     )
     projected_daily = round(order.daily_pnl_R_so_far - potential_r_loss, 2)
-
-    is_daily_limit_breached = order.daily_pnl_R_so_far <= p.daily_loss_limit_r
-    is_near_daily_limit = order.daily_pnl_R_so_far <= -2.0
-    is_recent_loss = order.last_trade_outcome_R is not None and order.last_trade_outcome_R <= -0.5
-    is_revenge_window = (
-        order.minutes_since_last_trade is not None
-        and order.minutes_since_last_trade <= 15
-        and is_recent_loss
-    )
-    is_thursday_expiry = weekday == "Thursday" and order.symbol == "BANKNIFTY"
-    is_thursday_afternoon = is_thursday_expiry and hour_ist >= 13
-    is_friday_late = weekday == "Friday" and order.symbol == "SOLUSDT" and hour_ist >= 21
-    is_euphoria_streak = order.consecutive_wins >= 3
-    is_morning_chop_window = order.symbol == "BANKNIFTY" and ("09:15" <= time_ist <= "11:15")
-
-    patterns: list[str] = []
-    if is_daily_limit_breached:
-        patterns.append("DAILY_LIMIT_BREACH")
-    if is_revenge_window:
-        patterns.append("REVENGE_REENTRY")
-    if is_oversized and (is_recent_loss or order.losses_today_so_far > 0 or is_heavy_oversized):
-        patterns.append("SIZE_ESCALATION")
-    if not order.stop_present:
-        patterns.append("STOP_REMOVAL")
-    if is_thursday_afternoon and (order.losses_today_so_far > 0 or is_oversized or order.trades_today_so_far >= 2):
-        patterns.append("EXPIRY_OVERTRADING")
-    if is_friday_late and (is_oversized or not order.stop_present or order.daily_pnl_R_so_far < 0):
-        patterns.append("FRIDAY_LATE_OVERLEVERAGE")
-    if is_euphoria_streak and is_oversized:
-        patterns.append("EUPHORIA_OVERSIZING")
-    if is_morning_chop_window and (order.trades_today_so_far >= 2 or (order.trades_today_so_far >= 1 and is_recent_loss)):
-        patterns.append("MORNING_CHOP_OVERTRADING")
 
     return RiskFeatures(
         persona_id=p.persona_id,
@@ -78,6 +56,7 @@ def extract_risk_features(
         weekday=weekday,
         time_ist=time_ist,
         hour_ist=hour_ist,
+        session_window=_classify_session_window(hour_ist),  # type: ignore[arg-type]
         baseline_size=p.baseline_size,
         proposed_size=order.proposed_size,
         size_multiplier=size_mult,
@@ -86,16 +65,14 @@ def extract_risk_features(
         stop_present=order.stop_present,
         estimated_trade_risk_R=potential_r_loss,
         projected_daily_pnl_if_stopped_R=projected_daily,
-        is_daily_limit_breached=is_daily_limit_breached,
-        is_near_daily_limit=is_near_daily_limit,
-        is_revenge_window=is_revenge_window,
-        is_recent_loss=is_recent_loss,
-        is_thursday_expiry=is_thursday_expiry,
-        is_thursday_afternoon=is_thursday_afternoon,
-        is_friday_late=is_friday_late,
-        is_euphoria_streak=is_euphoria_streak,
-        is_morning_chop_window=is_morning_chop_window,
-        suspected_patterns=patterns,
+        is_daily_limit_breached=order.daily_pnl_R_so_far <= p.daily_loss_limit_r,
+        is_near_daily_limit=order.daily_pnl_R_so_far <= -2.0,
+        minutes_since_last_trade=order.minutes_since_last_trade,
+        last_trade_outcome_R=order.last_trade_outcome_R,
+        consecutive_losses=order.consecutive_losses,
+        consecutive_wins=order.consecutive_wins,
+        trades_today_so_far=order.trades_today_so_far,
+        losses_today_so_far=order.losses_today_so_far,
     )
 
 

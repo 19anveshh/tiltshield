@@ -48,8 +48,9 @@ FORBIDDEN_ADVISORY_PATTERNS: tuple[re.Pattern[str], ...] = (
 DEFAULT_PRIMARY_MODEL = "openai/gpt-oss-120b"
 DEFAULT_FALLBACK_MODELS: tuple[str, ...] = (
     "openai/gpt-oss-20b",
-    "qwen/qwen3.8-27b",
+    "llama-3.3-70b-versatile",
 )
+_RETRY_AFTER_RE = re.compile(r"try again in\s+(\d+(?:\.\d+)?)s", re.IGNORECASE)
 
 
 def _extract_first_json_object(text: str) -> str:
@@ -231,7 +232,7 @@ def apply_hard_safety_floor(
         if features.is_daily_limit_breached:
             pattern = "DAILY_LIMIT_BREACH"
         elif pattern in ("NONE", ""):
-            pattern = features.suspected_patterns[0] if features.suspected_patterns else "STOP_REMOVAL"
+            pattern = "STOP_REMOVAL" if not order.stop_present else "DAILY_LIMIT_BREACH"
         guards.append("hard_daily_limit_floor")
         if "limit" not in message.lower() and "stop" not in message.lower():
             message = (
@@ -408,7 +409,12 @@ class GroqFirewallClient:
                             guards.append(f"model_unavailable:{model}")
                             break
                         if attempt < len(self.retry_delays):
-                            await asyncio.sleep(self.retry_delays[attempt])
+                            delay = self.retry_delays[attempt]
+                            if "429" in msg or "rate_limit" in msg:
+                                m_wait = _RETRY_AFTER_RE.search(str(exc))
+                                if m_wait:
+                                    delay = max(delay, float(m_wait.group(1)) + 0.75)
+                            await asyncio.sleep(delay)
                         else:
                             guards.append(f"model_failed:{model}")
                             logger.warning("Groq model %s exhausted retries: %s", model, exc)

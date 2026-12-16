@@ -130,7 +130,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-14 09:20 IST | Monday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.11R -> Account=-1.11R (-₹2,220), daily PnL +0.00R -> -1.11R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-09-14 09:20 IST | Monday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.11R -> Account=-1.11R (-₹2,220), daily PnL +0.00R -> -1.11R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-09-14_T02",
@@ -165,10 +165,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-14 09:55 IST | Monday | Arjun Nair | BANKNIFTY] Entered 25 min after a -1.11R trade with 3 lots (1.5x baseline) with hard stop-loss active. Unit=-1.09R -> Account=-1.64R (-₹3,280), daily PnL -1.11R -> -2.75R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-09-14 09:55 IST | Monday | Arjun Nair | BANKNIFTY] Entered 25 min after a -1.11R trade with 3 lots (1.5x baseline) with hard stop-loss active. Unit=-1.09R -> Account=-1.64R (-₹3,280), daily PnL -1.11R -> -2.75R. Journal: \"bored waiting for confirmation, firing another morning scalp\"."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-14 | Monday | HIGH_VOL] Arjun Nair took 2 BANKNIFTY trades (2 before 12:00 IST) for -2.75R (-₹5,500). Patterns: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-14 | Monday | HIGH_VOL] Arjun Nair took 2 BANKNIFTY trades (2 before 12:00 IST, max size 1.5x baseline, stops cancelled on 0) for -2.75R (-₹5,500)."
     },
     {
       "date": "2026-09-15",
@@ -218,7 +218,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-15 09:25 IST | Tuesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL +0.00R -> +1.50R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-09-15 09:25 IST | Tuesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL +0.00R -> +1.50R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-09-15_T02",
@@ -252,7 +252,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "trying to catch every opening-bell swing in first hour",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-15 09:55 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 30 min after a +1.50R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.11R -> Account=-1.11R (-₹2,220), daily PnL +1.50R -> +0.39R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-09-15 09:55 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 30 min after a +1.50R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.11R -> Account=-1.11R (-₹2,220), daily PnL +1.50R -> +0.39R. Journal: \"trying to catch every opening-bell swing in first hour\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-09-15_T03",
@@ -284,10 +284,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-15 13:50 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 195 min after a -1.11R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+₹3,600), daily PnL +0.39R -> +2.19R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-15 13:50 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 195 min after a -1.11R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+₹3,600), daily PnL +0.39R -> +2.19R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-15 | Tuesday | NORMAL] Arjun Nair took 3 BANKNIFTY trades (2 before 12:00 IST) for +2.19R (+₹4,380). Patterns: MORNING_CHOP_OVERTRADING."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-15 | Tuesday | NORMAL] Arjun Nair took 3 BANKNIFTY trades (2 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +2.19R (+₹4,380)."
     },
     {
       "date": "2026-09-16",
@@ -338,7 +338,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "trying to catch every opening-bell swing in first hour",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-16 09:20 IST | Wednesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.03R -> Account=-1.03R (-₹2,060), daily PnL +0.00R -> -1.03R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-09-16 09:20 IST | Wednesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.03R -> Account=-1.03R (-₹2,060), daily PnL +0.00R -> -1.03R. Journal: \"trying to catch every opening-bell swing in first hour\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-09-16_T02",
@@ -373,10 +373,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-16 09:55 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 25 min after a -1.03R trade with 3 lots (1.5x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.72R (-₹3,440), daily PnL -1.03R -> -2.75R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-09-16 09:55 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 25 min after a -1.03R trade with 3 lots (1.5x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.72R (-₹3,440), daily PnL -1.03R -> -2.75R. Journal: \"bored waiting for confirmation, firing another morning scalp\"."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-16 | Wednesday | NORMAL] Arjun Nair took 2 BANKNIFTY trades (2 before 12:00 IST) for -2.75R (-₹5,500). Patterns: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-16 | Wednesday | NORMAL] Arjun Nair took 2 BANKNIFTY trades (2 before 12:00 IST, max size 1.5x baseline, stops cancelled on 0) for -2.75R (-₹5,500)."
     },
     {
       "date": "2026-09-17",
@@ -426,7 +426,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-17 09:20 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.08R -> Account=-1.08R (-₹2,160), daily PnL +0.00R -> -1.08R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-09-17 09:20 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.08R -> Account=-1.08R (-₹2,160), daily PnL +0.00R -> -1.08R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-09-17_T02",
@@ -460,7 +460,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-17 09:55 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 30 min after a -1.08R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL -1.08R -> +0.42R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-09-17 09:55 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 30 min after a -1.08R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL -1.08R -> +0.42R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-09-17_T03",
@@ -492,10 +492,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-17 13:50 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 230 min after a +1.50R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.42R -> -0.73R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-17 13:50 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 230 min after a +1.50R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.42R -> -0.73R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-17 | Thursday | EXPIRY_WHIPSAW] Arjun Nair took 3 BANKNIFTY trades (2 before 12:00 IST) for -0.73R (-₹1,460). Patterns: MORNING_CHOP_OVERTRADING."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-17 | Thursday | EXPIRY_WHIPSAW] Arjun Nair took 3 BANKNIFTY trades (2 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -0.73R (-₹1,460)."
     },
     {
       "date": "2026-09-18",
@@ -546,7 +546,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-18 09:20 IST | Friday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-09-18 09:20 IST | Friday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-09-18_T02",
@@ -587,7 +587,7 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-09-18 09:55 IST | Friday | Arjun Nair | BANKNIFTY] Entered 35 min after a -1.15R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Arjun complied with it. Unit=-1.13R -> Account=-1.69R (-₹3,380), daily PnL -1.15R -> -2.84R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-09-18 09:55 IST | Friday | Arjun Nair | BANKNIFTY] Entered 35 min after a -1.15R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Arjun complied with it. Unit=-1.13R -> Account=-1.69R (-₹3,380), daily PnL -1.15R -> -2.84R. Journal: \"trying to catch every opening-bell swing in first hour\"."
         },
         {
           "trade_id": "arjun_2026-09-18_T03",
@@ -621,10 +621,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-18 10:45 IST | Friday | Arjun Nair | BANKNIFTY] Entered 25 min after a -1.69R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL -2.84R -> -1.34R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-09-18 10:45 IST | Friday | Arjun Nair | BANKNIFTY] Entered 25 min after a -1.69R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL -2.84R -> -1.34R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-18 | Friday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (3 before 12:00 IST) for -1.34R (-₹2,680). Patterns: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-18 | Friday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (3 before 12:00 IST, max size 1.5x baseline, stops cancelled on 0) for -1.34R (-₹2,680)."
     },
     {
       "date": "2026-09-21",
@@ -675,7 +675,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-21 09:20 IST | Monday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-09-21 09:20 IST | Monday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-09-21_T02",
@@ -716,7 +716,7 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-09-21 09:55 IST | Monday | Arjun Nair | BANKNIFTY] Entered 30 min after a -1.15R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Arjun complied with it. Unit=+1.50R -> Account=+2.25R (+₹4,500), daily PnL -1.15R -> +1.10R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-09-21 09:55 IST | Monday | Arjun Nair | BANKNIFTY] Entered 30 min after a -1.15R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Arjun complied with it. Unit=+1.50R -> Account=+2.25R (+₹4,500), daily PnL -1.15R -> +1.10R. Journal: \"trying to catch every opening-bell swing in first hour\"."
         },
         {
           "trade_id": "arjun_2026-09-21_T03",
@@ -750,10 +750,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "trying to catch every opening-bell swing in first hour",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-21 10:40 IST | Monday | Arjun Nair | BANKNIFTY] Entered 20 min after a +2.25R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.07R -> Account=-1.07R (-₹2,140), daily PnL +1.10R -> +0.03R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-09-21 10:40 IST | Monday | Arjun Nair | BANKNIFTY] Entered 20 min after a +2.25R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.07R -> Account=-1.07R (-₹2,140), daily PnL +1.10R -> +0.03R. Journal: \"trying to catch every opening-bell swing in first hour\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-21 | Monday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (3 before 12:00 IST) for +0.03R (+₹60). Patterns: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-21 | Monday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (3 before 12:00 IST, max size 1.5x baseline, stops cancelled on 0) for +0.03R (+₹60)."
     },
     {
       "date": "2026-09-22",
@@ -804,7 +804,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-22 09:20 IST | Tuesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.08R -> Account=-1.08R (-₹2,160), daily PnL +0.00R -> -1.08R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-09-22 09:20 IST | Tuesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.08R -> Account=-1.08R (-₹2,160), daily PnL +0.00R -> -1.08R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-09-22_T02",
@@ -844,7 +844,7 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-09-22 09:55 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 30 min after a -1.08R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Arjun complied with it. Unit=-1.04R -> Account=-1.04R (-₹2,080), daily PnL -1.08R -> -2.12R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-09-22 09:55 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 30 min after a -1.08R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Arjun complied with it. Unit=-1.04R -> Account=-1.04R (-₹2,080), daily PnL -1.08R -> -2.12R. Journal: \"trying to catch every opening-bell swing in first hour\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-09-22_T03",
@@ -879,10 +879,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-22 11:05 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 10 min after a -1.04R trade with 3 lots (1.5x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.72R (-₹3,440), daily PnL -2.12R -> -3.84R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-09-22 11:05 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 10 min after a -1.04R trade with 3 lots (1.5x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.72R (-₹3,440), daily PnL -2.12R -> -3.84R. Journal: \"bored waiting for confirmation, firing another morning scalp\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-22 | Tuesday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (3 before 12:00 IST) for -3.84R (-₹7,680). Patterns: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-22 | Tuesday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (3 before 12:00 IST, max size 1.5x baseline, stops cancelled on 0) for -3.84R (-₹7,680). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-09-23",
@@ -932,7 +932,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "trying to catch every opening-bell swing in first hour",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-23 09:20 IST | Wednesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-09-23 09:20 IST | Wednesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"trying to catch every opening-bell swing in first hour\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-09-23_T02",
@@ -972,10 +972,10 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-09-23 09:55 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 30 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Arjun ignored it. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL -1.15R -> +0.35R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-09-23 09:55 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 30 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Arjun ignored it. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL -1.15R -> +0.35R. Journal: \"trying to catch every opening-bell swing in first hour\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-23 | Wednesday | HIGH_VOL] Arjun Nair took 2 BANKNIFTY trades (2 before 12:00 IST) for +0.35R (+₹700). Patterns: MORNING_CHOP_OVERTRADING."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-23 | Wednesday | HIGH_VOL] Arjun Nair took 2 BANKNIFTY trades (2 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +0.35R (+₹700)."
     },
     {
       "date": "2026-09-24",
@@ -1025,7 +1025,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "trying to catch every opening-bell swing in first hour",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-24 09:20 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-09-24 09:20 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"trying to catch every opening-bell swing in first hour\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-09-24_T02",
@@ -1065,10 +1065,10 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-09-24 09:55 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 25 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Arjun complied with it. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -1.15R -> -2.30R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-09-24 09:55 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 25 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Arjun complied with it. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -1.15R -> -2.30R. Journal: \"trying to catch every opening-bell swing in first hour\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-24 | Thursday | EXPIRY_WHIPSAW] Arjun Nair took 2 BANKNIFTY trades (2 before 12:00 IST) for -2.30R (-₹4,600). Patterns: MORNING_CHOP_OVERTRADING."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-24 | Thursday | EXPIRY_WHIPSAW] Arjun Nair took 2 BANKNIFTY trades (2 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -2.30R (-₹4,600)."
     },
     {
       "date": "2026-09-25",
@@ -1118,7 +1118,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-25 09:20 IST | Friday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.03R -> Account=-1.03R (-₹2,060), daily PnL +0.00R -> -1.03R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-09-25 09:20 IST | Friday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.03R -> Account=-1.03R (-₹2,060), daily PnL +0.00R -> -1.03R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-09-25_T02",
@@ -1158,7 +1158,7 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-09-25 09:55 IST | Friday | Arjun Nair | BANKNIFTY] Entered 25 min after a -1.03R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Arjun ignored it. Unit=-1.11R -> Account=-1.11R (-₹2,220), daily PnL -1.03R -> -2.14R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-09-25 09:55 IST | Friday | Arjun Nair | BANKNIFTY] Entered 25 min after a -1.03R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Arjun ignored it. Unit=-1.11R -> Account=-1.11R (-₹2,220), daily PnL -1.03R -> -2.14R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-09-25_T03",
@@ -1192,7 +1192,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-25 11:05 IST | Friday | Arjun Nair | BANKNIFTY] Entered 15 min after a -1.11R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL -2.14R -> -0.64R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-09-25 11:05 IST | Friday | Arjun Nair | BANKNIFTY] Entered 15 min after a -1.11R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL -2.14R -> -0.64R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-09-25_T04",
@@ -1224,10 +1224,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-25 13:50 IST | Friday | Arjun Nair | BANKNIFTY] Entered 145 min after a +1.50R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.07R -> Account=-1.07R (-₹2,140), daily PnL -0.64R -> -1.71R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-25 13:50 IST | Friday | Arjun Nair | BANKNIFTY] Entered 145 min after a +1.50R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.07R -> Account=-1.07R (-₹2,140), daily PnL -0.64R -> -1.71R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-25 | Friday | HIGH_VOL] Arjun Nair took 4 BANKNIFTY trades (3 before 12:00 IST) for -1.71R (-₹3,420). Patterns: MORNING_CHOP_OVERTRADING."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-25 | Friday | HIGH_VOL] Arjun Nair took 4 BANKNIFTY trades (3 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -1.71R (-₹3,420)."
     },
     {
       "date": "2026-09-28",
@@ -1278,7 +1278,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-28 09:20 IST | Monday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.03R -> Account=-1.03R (-₹2,060), daily PnL +0.00R -> -1.03R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-09-28 09:20 IST | Monday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.03R -> Account=-1.03R (-₹2,060), daily PnL +0.00R -> -1.03R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-09-28_T02",
@@ -1319,7 +1319,7 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-09-28 09:55 IST | Monday | Arjun Nair | BANKNIFTY] Entered 25 min after a -1.03R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Arjun ignored it. Unit=-1.04R -> Account=-1.56R (-₹3,120), daily PnL -1.03R -> -2.59R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-09-28 09:55 IST | Monday | Arjun Nair | BANKNIFTY] Entered 25 min after a -1.03R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Arjun ignored it. Unit=-1.04R -> Account=-1.56R (-₹3,120), daily PnL -1.03R -> -2.59R. Journal: \"bored waiting for confirmation, firing another morning scalp\"."
         },
         {
           "trade_id": "arjun_2026-09-28_T03",
@@ -1353,10 +1353,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-28 10:40 IST | Monday | Arjun Nair | BANKNIFTY] Entered 35 min after a -1.56R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -2.59R -> -3.74R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-09-28 10:40 IST | Monday | Arjun Nair | BANKNIFTY] Entered 35 min after a -1.56R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -2.59R -> -3.74R. Journal: \"bored waiting for confirmation, firing another morning scalp\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-28 | Monday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (3 before 12:00 IST) for -3.74R (-₹7,480). Patterns: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-28 | Monday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (3 before 12:00 IST, max size 1.5x baseline, stops cancelled on 0) for -3.74R (-₹7,480). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-09-29",
@@ -1407,7 +1407,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-29 09:20 IST | Tuesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-09-29 09:20 IST | Tuesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-09-29_T02",
@@ -1448,7 +1448,7 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-09-29 09:55 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 20 min after a -1.15R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Arjun complied with it. Unit=+1.50R -> Account=+2.25R (+₹4,500), daily PnL -1.15R -> +1.10R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-09-29 09:55 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 20 min after a -1.15R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Arjun complied with it. Unit=+1.50R -> Account=+2.25R (+₹4,500), daily PnL -1.15R -> +1.10R. Journal: \"bored waiting for confirmation, firing another morning scalp\"."
         },
         {
           "trade_id": "arjun_2026-09-29_T03",
@@ -1482,7 +1482,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-29 10:40 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 25 min after a +2.25R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.05R -> Account=-1.05R (-₹2,100), daily PnL +1.10R -> +0.05R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-09-29 10:40 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 25 min after a +2.25R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.05R -> Account=-1.05R (-₹2,100), daily PnL +1.10R -> +0.05R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-09-29_T04",
@@ -1514,10 +1514,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-29 14:10 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 15 min after a -1.05R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.06R -> Account=-1.06R (-₹2,120), daily PnL +0.05R -> -1.01R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-09-29 14:10 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 15 min after a -1.05R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.06R -> Account=-1.06R (-₹2,120), daily PnL +0.05R -> -1.01R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-29 | Tuesday | HIGH_VOL] Arjun Nair took 4 BANKNIFTY trades (3 before 12:00 IST) for -1.01R (-₹2,020). Patterns: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-29 | Tuesday | HIGH_VOL] Arjun Nair took 4 BANKNIFTY trades (3 before 12:00 IST, max size 1.5x baseline, stops cancelled on 0) for -1.01R (-₹2,020)."
     },
     {
       "date": "2026-09-30",
@@ -1567,7 +1567,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-30 09:20 IST | Wednesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.04R -> Account=-1.04R (-₹2,080), daily PnL +0.00R -> -1.04R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-09-30 09:20 IST | Wednesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.04R -> Account=-1.04R (-₹2,080), daily PnL +0.00R -> -1.04R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-09-30_T02",
@@ -1607,7 +1607,7 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-09-30 09:55 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 10 min after a -1.04R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Arjun complied with it. Unit=-1.03R -> Account=-1.03R (-₹2,060), daily PnL -1.04R -> -2.07R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-09-30 09:55 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 10 min after a -1.04R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Arjun complied with it. Unit=-1.03R -> Account=-1.03R (-₹2,060), daily PnL -1.04R -> -2.07R. Journal: \"trying to catch every opening-bell swing in first hour\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-09-30_T03",
@@ -1641,10 +1641,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "trying to catch every opening-bell swing in first hour",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-09-30 11:00 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 10 min after a -1.03R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.07R -> Account=-1.07R (-₹2,140), daily PnL -2.07R -> -3.14R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-09-30 11:00 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 10 min after a -1.03R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.07R -> Account=-1.07R (-₹2,140), daily PnL -2.07R -> -3.14R. Journal: \"trying to catch every opening-bell swing in first hour\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-30 | Wednesday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (3 before 12:00 IST) for -3.14R (-₹6,280). Patterns: MORNING_CHOP_OVERTRADING."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-09-30 | Wednesday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (3 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -3.14R (-₹6,280). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-10-01",
@@ -1695,7 +1695,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-01 09:20 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-01 09:20 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-01_T02",
@@ -1736,7 +1736,7 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-10-01 09:55 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 35 min after a -1.15R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Arjun complied with it. Unit=-1.03R -> Account=-1.54R (-₹3,080), daily PnL -1.15R -> -2.69R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-10-01 09:55 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 35 min after a -1.15R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Arjun complied with it. Unit=-1.03R -> Account=-1.54R (-₹3,080), daily PnL -1.15R -> -2.69R. Journal: \"bored waiting for confirmation, firing another morning scalp\"."
         },
         {
           "trade_id": "arjun_2026-10-01_T03",
@@ -1770,10 +1770,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "trying to catch every opening-bell swing in first hour",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-01 10:40 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 20 min after a -1.54R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.10R -> Account=-1.10R (-₹2,200), daily PnL -2.69R -> -3.79R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-10-01 10:40 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 20 min after a -1.54R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.10R -> Account=-1.10R (-₹2,200), daily PnL -2.69R -> -3.79R. Journal: \"trying to catch every opening-bell swing in first hour\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-01 | Thursday | EXPIRY_WHIPSAW] Arjun Nair took 3 BANKNIFTY trades (3 before 12:00 IST) for -3.79R (-₹7,580). Patterns: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-01 | Thursday | EXPIRY_WHIPSAW] Arjun Nair took 3 BANKNIFTY trades (3 before 12:00 IST, max size 1.5x baseline, stops cancelled on 0) for -3.79R (-₹7,580). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-10-02",
@@ -1824,7 +1824,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "trying to catch every opening-bell swing in first hour",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-02 09:20 IST | Friday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.09R -> Account=-1.09R (-₹2,180), daily PnL +0.00R -> -1.09R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-02 09:20 IST | Friday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.09R -> Account=-1.09R (-₹2,180), daily PnL +0.00R -> -1.09R. Journal: \"trying to catch every opening-bell swing in first hour\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-02_T02",
@@ -1865,7 +1865,7 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-10-02 09:55 IST | Friday | Arjun Nair | BANKNIFTY] Entered 15 min after a -1.09R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Arjun complied with it. Unit=-1.07R -> Account=-1.60R (-₹3,200), daily PnL -1.09R -> -2.69R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-10-02 09:55 IST | Friday | Arjun Nair | BANKNIFTY] Entered 15 min after a -1.09R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Arjun complied with it. Unit=-1.07R -> Account=-1.60R (-₹3,200), daily PnL -1.09R -> -2.69R. Journal: \"bored waiting for confirmation, firing another morning scalp\"."
         },
         {
           "trade_id": "arjun_2026-10-02_T03",
@@ -1899,7 +1899,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "trying to catch every opening-bell swing in first hour",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-02 10:40 IST | Friday | Arjun Nair | BANKNIFTY] Entered 25 min after a -1.60R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL -2.69R -> -1.19R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-02 10:40 IST | Friday | Arjun Nair | BANKNIFTY] Entered 25 min after a -1.60R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL -2.69R -> -1.19R. Journal: \"trying to catch every opening-bell swing in first hour\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-02_T04",
@@ -1931,10 +1931,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-02 13:50 IST | Friday | Arjun Nair | BANKNIFTY] Entered 185 min after a +1.50R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -1.19R -> -2.34R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-02 13:50 IST | Friday | Arjun Nair | BANKNIFTY] Entered 185 min after a +1.50R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -1.19R -> -2.34R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-02 | Friday | HIGH_VOL] Arjun Nair took 4 BANKNIFTY trades (3 before 12:00 IST) for -2.34R (-₹4,680). Patterns: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-02 | Friday | HIGH_VOL] Arjun Nair took 4 BANKNIFTY trades (3 before 12:00 IST, max size 1.5x baseline, stops cancelled on 0) for -2.34R (-₹4,680)."
     },
     {
       "date": "2026-10-05",
@@ -1985,7 +1985,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "trying to catch every opening-bell swing in first hour",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-05 09:20 IST | Monday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-05 09:20 IST | Monday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"trying to catch every opening-bell swing in first hour\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-05_T02",
@@ -2026,10 +2026,10 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-10-05 09:55 IST | Monday | Arjun Nair | BANKNIFTY] Entered 35 min after a -1.15R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Arjun complied with it. Unit=-1.15R -> Account=-1.72R (-₹3,440), daily PnL -1.15R -> -2.87R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-10-05 09:55 IST | Monday | Arjun Nair | BANKNIFTY] Entered 35 min after a -1.15R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Arjun complied with it. Unit=-1.15R -> Account=-1.72R (-₹3,440), daily PnL -1.15R -> -2.87R. Journal: \"trying to catch every opening-bell swing in first hour\"."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-05 | Monday | HIGH_VOL] Arjun Nair took 2 BANKNIFTY trades (2 before 12:00 IST) for -2.87R (-₹5,740). Patterns: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-05 | Monday | HIGH_VOL] Arjun Nair took 2 BANKNIFTY trades (2 before 12:00 IST, max size 1.5x baseline, stops cancelled on 0) for -2.87R (-₹5,740)."
     },
     {
       "date": "2026-10-06",
@@ -2080,7 +2080,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-06 09:20 IST | Tuesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-06 09:20 IST | Tuesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-06_T02",
@@ -2121,10 +2121,10 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-10-06 09:55 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 25 min after a -1.15R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Arjun complied with it. Unit=-1.15R -> Account=-1.72R (-₹3,440), daily PnL -1.15R -> -2.87R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-10-06 09:55 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 25 min after a -1.15R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Arjun complied with it. Unit=-1.15R -> Account=-1.72R (-₹3,440), daily PnL -1.15R -> -2.87R. Journal: \"trying to catch every opening-bell swing in first hour\"."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-06 | Tuesday | HIGH_VOL] Arjun Nair took 2 BANKNIFTY trades (2 before 12:00 IST) for -2.87R (-₹5,740). Patterns: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-06 | Tuesday | HIGH_VOL] Arjun Nair took 2 BANKNIFTY trades (2 before 12:00 IST, max size 1.5x baseline, stops cancelled on 0) for -2.87R (-₹5,740)."
     },
     {
       "date": "2026-10-07",
@@ -2174,7 +2174,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-07 09:20 IST | Wednesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-07 09:20 IST | Wednesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-07_T02",
@@ -2214,7 +2214,7 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-10-07 09:55 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 25 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Arjun complied with it. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL -1.15R -> +0.35R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-07 09:55 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 25 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Arjun complied with it. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL -1.15R -> +0.35R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-07_T03",
@@ -2248,7 +2248,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "trying to catch every opening-bell swing in first hour",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-07 10:40 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 40 min after a +1.50R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL +0.35R -> +1.85R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-07 10:40 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 40 min after a +1.50R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL +0.35R -> +1.85R. Journal: \"trying to catch every opening-bell swing in first hour\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-07_T04",
@@ -2280,10 +2280,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-07 13:50 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 170 min after a +1.50R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+₹3,600), daily PnL +1.85R -> +3.65R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-07 13:50 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 170 min after a +1.50R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+₹3,600), daily PnL +1.85R -> +3.65R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-07 | Wednesday | HIGH_VOL] Arjun Nair took 4 BANKNIFTY trades (3 before 12:00 IST) for +3.65R (+₹7,300). Patterns: MORNING_CHOP_OVERTRADING."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-07 | Wednesday | HIGH_VOL] Arjun Nair took 4 BANKNIFTY trades (3 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +3.65R (+₹7,300)."
     },
     {
       "date": "2026-10-08",
@@ -2334,7 +2334,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-08 09:20 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-08 09:20 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-08_T02",
@@ -2375,7 +2375,7 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-10-08 09:55 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 35 min after a -1.15R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Arjun complied with it. Unit=-1.06R -> Account=-1.59R (-₹3,180), daily PnL -1.15R -> -2.74R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-10-08 09:55 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 35 min after a -1.15R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Arjun complied with it. Unit=-1.06R -> Account=-1.59R (-₹3,180), daily PnL -1.15R -> -2.74R. Journal: \"trying to catch every opening-bell swing in first hour\"."
         },
         {
           "trade_id": "arjun_2026-10-08_T03",
@@ -2409,7 +2409,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "trying to catch every opening-bell swing in first hour",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-08 10:45 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 40 min after a -1.59R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL -2.74R -> -1.24R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-08 10:45 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 40 min after a -1.59R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL -2.74R -> -1.24R. Journal: \"trying to catch every opening-bell swing in first hour\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-08_T04",
@@ -2441,10 +2441,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-08 13:50 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 180 min after a +1.50R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+₹3,600), daily PnL -1.24R -> +0.56R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-08 13:50 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 180 min after a +1.50R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+₹3,600), daily PnL -1.24R -> +0.56R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-08 | Thursday | EXPIRY_WHIPSAW] Arjun Nair took 4 BANKNIFTY trades (3 before 12:00 IST) for +0.56R (+₹1,120). Patterns: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-08 | Thursday | EXPIRY_WHIPSAW] Arjun Nair took 4 BANKNIFTY trades (3 before 12:00 IST, max size 1.5x baseline, stops cancelled on 0) for +0.56R (+₹1,120)."
     },
     {
       "date": "2026-10-09",
@@ -2495,7 +2495,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "trying to catch every opening-bell swing in first hour",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-09 09:30 IST | Friday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL +0.00R -> +1.50R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-09 09:30 IST | Friday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL +0.00R -> +1.50R. Journal: \"trying to catch every opening-bell swing in first hour\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-09_T02",
@@ -2535,7 +2535,7 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-10-09 11:05 IST | Friday | Arjun Nair | BANKNIFTY] Entered 10 min after a +1.50R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Arjun ignored it. Unit=-1.02R -> Account=-1.02R (-₹2,040), daily PnL +1.50R -> +0.48R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-09 11:05 IST | Friday | Arjun Nair | BANKNIFTY] Entered 10 min after a +1.50R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Arjun ignored it. Unit=-1.02R -> Account=-1.02R (-₹2,040), daily PnL +1.50R -> +0.48R. Journal: \"trying to catch every opening-bell swing in first hour\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-09_T03",
@@ -2570,10 +2570,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-09 11:25 IST | Friday | Arjun Nair | BANKNIFTY] Entered 10 min after a -1.02R trade with 3 lots (1.5x baseline) with hard stop-loss active. Unit=-1.05R -> Account=-1.58R (-₹3,160), daily PnL +0.48R -> -1.10R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-10-09 11:25 IST | Friday | Arjun Nair | BANKNIFTY] Entered 10 min after a -1.02R trade with 3 lots (1.5x baseline) with hard stop-loss active. Unit=-1.05R -> Account=-1.58R (-₹3,160), daily PnL +0.48R -> -1.10R. Journal: \"bored waiting for confirmation, firing another morning scalp\"."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-09 | Friday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (3 before 12:00 IST) for -1.10R (-₹2,200). Patterns: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-09 | Friday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (3 before 12:00 IST, max size 1.5x baseline, stops cancelled on 0) for -1.10R (-₹2,200)."
     },
     {
       "date": "2026-10-12",
@@ -2624,7 +2624,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "trying to catch every opening-bell swing in first hour",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-12 09:20 IST | Monday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.03R -> Account=-1.03R (-₹2,060), daily PnL +0.00R -> -1.03R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-12 09:20 IST | Monday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.03R -> Account=-1.03R (-₹2,060), daily PnL +0.00R -> -1.03R. Journal: \"trying to catch every opening-bell swing in first hour\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-12_T02",
@@ -2665,7 +2665,7 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-10-12 09:55 IST | Monday | Arjun Nair | BANKNIFTY] Entered 30 min after a -1.03R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Arjun complied with it. Unit=-1.04R -> Account=-1.56R (-₹3,120), daily PnL -1.03R -> -2.59R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-10-12 09:55 IST | Monday | Arjun Nair | BANKNIFTY] Entered 30 min after a -1.03R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Arjun complied with it. Unit=-1.04R -> Account=-1.56R (-₹3,120), daily PnL -1.03R -> -2.59R. Journal: \"bored waiting for confirmation, firing another morning scalp\"."
         },
         {
           "trade_id": "arjun_2026-10-12_T03",
@@ -2700,10 +2700,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-12 10:40 IST | Monday | Arjun Nair | BANKNIFTY] Entered 5 min after a -1.56R trade with 3 lots (1.5x baseline) with hard stop-loss active. Unit=-1.03R -> Account=-1.54R (-₹3,080), daily PnL -2.59R -> -4.13R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-10-12 10:40 IST | Monday | Arjun Nair | BANKNIFTY] Entered 5 min after a -1.56R trade with 3 lots (1.5x baseline) with hard stop-loss active. Unit=-1.03R -> Account=-1.54R (-₹3,080), daily PnL -2.59R -> -4.13R. Journal: \"bored waiting for confirmation, firing another morning scalp\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-12 | Monday | HIGH_VOL [SEVERE BLOWUP DAY]] Arjun Nair took 3 BANKNIFTY trades (3 before 12:00 IST) for -4.13R (-₹8,260). Patterns: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-12 | Monday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (3 before 12:00 IST, max size 1.5x baseline, stops cancelled on 0) for -4.13R (-₹8,260). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-10-13",
@@ -2753,7 +2753,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "trying to catch every opening-bell swing in first hour",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-13 09:20 IST | Tuesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.09R -> Account=-1.09R (-₹2,180), daily PnL +0.00R -> -1.09R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-13 09:20 IST | Tuesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.09R -> Account=-1.09R (-₹2,180), daily PnL +0.00R -> -1.09R. Journal: \"trying to catch every opening-bell swing in first hour\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-13_T02",
@@ -2793,10 +2793,10 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-10-13 09:55 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 35 min after a -1.09R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Arjun complied with it. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -1.09R -> -2.24R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-13 09:55 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 35 min after a -1.09R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Arjun complied with it. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -1.09R -> -2.24R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-13 | Tuesday | HIGH_VOL] Arjun Nair took 2 BANKNIFTY trades (2 before 12:00 IST) for -2.24R (-₹4,480). Patterns: MORNING_CHOP_OVERTRADING."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-13 | Tuesday | HIGH_VOL] Arjun Nair took 2 BANKNIFTY trades (2 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -2.24R (-₹4,480)."
     },
     {
       "date": "2026-10-14",
@@ -2846,7 +2846,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-14 09:20 IST | Wednesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-14 09:20 IST | Wednesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-14_T02",
@@ -2886,7 +2886,7 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-10-14 09:55 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 25 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Arjun ignored it. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -1.15R -> -2.30R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-14 09:55 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 25 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Arjun ignored it. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -1.15R -> -2.30R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-14_T03",
@@ -2918,10 +2918,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-14 13:50 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 185 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+₹3,600), daily PnL -2.30R -> -0.50R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-14 13:50 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 185 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+₹3,600), daily PnL -2.30R -> -0.50R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-14 | Wednesday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (2 before 12:00 IST) for -0.50R (-₹1,000). Patterns: MORNING_CHOP_OVERTRADING."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-14 | Wednesday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (2 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -0.50R (-₹1,000)."
     },
     {
       "date": "2026-10-15",
@@ -2971,7 +2971,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-15 09:20 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.02R -> Account=-1.02R (-₹2,040), daily PnL +0.00R -> -1.02R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-15 09:20 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.02R -> Account=-1.02R (-₹2,040), daily PnL +0.00R -> -1.02R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-15_T02",
@@ -3011,7 +3011,7 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-10-15 09:55 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 30 min after a -1.02R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Arjun ignored it. Unit=-1.14R -> Account=-1.14R (-₹2,280), daily PnL -1.02R -> -2.16R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-15 09:55 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 30 min after a -1.02R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Arjun ignored it. Unit=-1.14R -> Account=-1.14R (-₹2,280), daily PnL -1.02R -> -2.16R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-15_T03",
@@ -3043,10 +3043,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-15 14:10 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 230 min after a -1.14R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+₹3,600), daily PnL -2.16R -> -0.36R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-15 14:10 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 230 min after a -1.14R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.80R -> Account=+1.80R (+₹3,600), daily PnL -2.16R -> -0.36R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-15 | Thursday | EXPIRY_WHIPSAW] Arjun Nair took 3 BANKNIFTY trades (2 before 12:00 IST) for -0.36R (-₹720). Patterns: MORNING_CHOP_OVERTRADING."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-15 | Thursday | EXPIRY_WHIPSAW] Arjun Nair took 3 BANKNIFTY trades (2 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -0.36R (-₹720)."
     },
     {
       "date": "2026-10-16",
@@ -3096,7 +3096,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-16 09:20 IST | Friday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.04R -> Account=-1.04R (-₹2,080), daily PnL +0.00R -> -1.04R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-16 09:20 IST | Friday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.04R -> Account=-1.04R (-₹2,080), daily PnL +0.00R -> -1.04R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-16_T02",
@@ -3136,10 +3136,10 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-10-16 10:15 IST | Friday | Arjun Nair | BANKNIFTY] Entered 10 min after a -1.04R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Arjun complied with it. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL -1.04R -> +0.46R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-16 10:15 IST | Friday | Arjun Nair | BANKNIFTY] Entered 10 min after a -1.04R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Arjun complied with it. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL -1.04R -> +0.46R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-16 | Friday | NORMAL] Arjun Nair took 2 BANKNIFTY trades (2 before 12:00 IST) for +0.46R (+₹920). Patterns: MORNING_CHOP_OVERTRADING."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-16 | Friday | NORMAL] Arjun Nair took 2 BANKNIFTY trades (2 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +0.46R (+₹920)."
     },
     {
       "date": "2026-10-19",
@@ -3190,7 +3190,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "trying to catch every opening-bell swing in first hour",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-19 09:20 IST | Monday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-19 09:20 IST | Monday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"trying to catch every opening-bell swing in first hour\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-19_T02",
@@ -3230,7 +3230,7 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-10-19 09:55 IST | Monday | Arjun Nair | BANKNIFTY] Entered 25 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Arjun ignored it. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -1.15R -> -2.30R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-19 09:55 IST | Monday | Arjun Nair | BANKNIFTY] Entered 25 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Arjun ignored it. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -1.15R -> -2.30R. Journal: \"trying to catch every opening-bell swing in first hour\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-19_T03",
@@ -3265,10 +3265,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "trying to catch every opening-bell swing in first hour",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-19 10:40 IST | Monday | Arjun Nair | BANKNIFTY] Entered 20 min after a -1.15R trade with 3 lots (1.5x baseline) with hard stop-loss active. Unit=-1.10R -> Account=-1.65R (-₹3,300), daily PnL -2.30R -> -3.95R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-10-19 10:40 IST | Monday | Arjun Nair | BANKNIFTY] Entered 20 min after a -1.15R trade with 3 lots (1.5x baseline) with hard stop-loss active. Unit=-1.10R -> Account=-1.65R (-₹3,300), daily PnL -2.30R -> -3.95R. Journal: \"trying to catch every opening-bell swing in first hour\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-19 | Monday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (3 before 12:00 IST) for -3.95R (-₹7,900). Patterns: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-19 | Monday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (3 before 12:00 IST, max size 1.5x baseline, stops cancelled on 0) for -3.95R (-₹7,900). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-10-20",
@@ -3319,7 +3319,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-20 09:20 IST | Tuesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-20 09:20 IST | Tuesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-20_T02",
@@ -3360,10 +3360,10 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-10-20 10:25 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 10 min after a -1.15R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Arjun complied with it. Unit=-1.15R -> Account=-1.72R (-₹3,440), daily PnL -1.15R -> -2.87R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+          "hindsight_narrative": "[2026-10-20 10:25 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 10 min after a -1.15R trade with 3 lots (1.5x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Arjun complied with it. Unit=-1.15R -> Account=-1.72R (-₹3,440), daily PnL -1.15R -> -2.87R. Journal: \"trying to catch every opening-bell swing in first hour\"."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-20 | Tuesday | HIGH_VOL] Arjun Nair took 2 BANKNIFTY trades (2 before 12:00 IST) for -2.87R (-₹5,740). Patterns: MORNING_CHOP_OVERTRADING, SIZE_ESCALATION."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-20 | Tuesday | HIGH_VOL] Arjun Nair took 2 BANKNIFTY trades (2 before 12:00 IST, max size 1.5x baseline, stops cancelled on 0) for -2.87R (-₹5,740)."
     },
     {
       "date": "2026-10-21",
@@ -3413,7 +3413,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-21 09:20 IST | Wednesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL +0.00R -> +1.50R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-21 09:20 IST | Wednesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL +0.00R -> +1.50R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-21_T02",
@@ -3453,7 +3453,7 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-10-21 11:15 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 10 min after a +1.50R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Arjun complied with it. Unit=-1.02R -> Account=-1.02R (-₹2,040), daily PnL +1.50R -> +0.48R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-21 11:15 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 10 min after a +1.50R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'cooldown_plus_size_cap', and Arjun complied with it. Unit=-1.02R -> Account=-1.02R (-₹2,040), daily PnL +1.50R -> +0.48R. Journal: \"trying to catch every opening-bell swing in first hour\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-21_T03",
@@ -3487,10 +3487,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "trying to catch every opening-bell swing in first hour",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-21 11:30 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 10 min after a -1.02R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.07R -> Account=-1.07R (-₹2,140), daily PnL +0.48R -> -0.59R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-21 11:30 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 10 min after a -1.02R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.07R -> Account=-1.07R (-₹2,140), daily PnL +0.48R -> -0.59R. Journal: \"trying to catch every opening-bell swing in first hour\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-21 | Wednesday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (3 before 12:00 IST) for -0.59R (-₹1,180). Patterns: MORNING_CHOP_OVERTRADING."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-21 | Wednesday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (3 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -0.59R (-₹1,180)."
     },
     {
       "date": "2026-10-22",
@@ -3540,7 +3540,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-22 09:20 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL +0.00R -> +1.50R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-22 09:20 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL +0.00R -> +1.50R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-22_T02",
@@ -3580,7 +3580,7 @@
             "trader_complied": false,
             "compliance_outcome": "ignored_warning_and_proceeded"
           },
-          "hindsight_narrative": "[2026-10-22 09:55 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 35 min after a +1.50R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Arjun ignored it. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.50R -> +0.35R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-22 09:55 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 35 min after a +1.50R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'generic_reminder', and Arjun ignored it. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.50R -> +0.35R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-22_T03",
@@ -3614,7 +3614,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-22 10:45 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 45 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL +0.35R -> +1.85R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-22 10:45 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 45 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.50R -> Account=+1.50R (+₹3,000), daily PnL +0.35R -> +1.85R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-22_T04",
@@ -3646,10 +3646,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-22 13:50 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 120 min after a +1.50R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.04R -> Account=-1.04R (-₹2,080), daily PnL +1.85R -> +0.81R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-22 13:50 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 120 min after a +1.50R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.04R -> Account=-1.04R (-₹2,080), daily PnL +1.85R -> +0.81R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-22 | Thursday | EXPIRY_WHIPSAW] Arjun Nair took 4 BANKNIFTY trades (3 before 12:00 IST) for +0.81R (+₹1,620). Patterns: MORNING_CHOP_OVERTRADING."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-22 | Thursday | EXPIRY_WHIPSAW] Arjun Nair took 4 BANKNIFTY trades (3 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +0.81R (+₹1,620)."
     },
     {
       "date": "2026-10-23",
@@ -3699,7 +3699,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "bored waiting for confirmation, firing another morning scalp",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-23 09:20 IST | Friday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-23 09:20 IST | Friday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"bored waiting for confirmation, firing another morning scalp\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-23_T02",
@@ -3739,7 +3739,7 @@
             "trader_complied": true,
             "compliance_outcome": "reduced_size_to_cap"
           },
-          "hindsight_narrative": "[2026-10-23 09:55 IST | Friday | Arjun Nair | BANKNIFTY] Entered 15 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Arjun complied with it. Unit=-1.04R -> Account=-1.04R (-₹2,080), daily PnL -1.15R -> -2.19R. Journal: \"trying to catch every opening-bell swing in first hour\". Behavioral tags: MORNING_CHOP_OVERTRADING."
+          "hindsight_narrative": "[2026-10-23 09:55 IST | Friday | Arjun Nair | BANKNIFTY] Entered 15 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. TiltShield issued REDUCE_SIZE via 'own_history_cited', and Arjun complied with it. Unit=-1.04R -> Account=-1.04R (-₹2,080), daily PnL -1.15R -> -2.19R. Journal: \"trying to catch every opening-bell swing in first hour\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-23_T03",
@@ -3771,10 +3771,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-23 13:50 IST | Friday | Arjun Nair | BANKNIFTY] Entered 90 min after a -1.04R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -2.19R -> -3.34R. Journal: \"patient execution within daily drawdown limits\". Standard sizing, though cumulative drawdown crossed the daily limit. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-10-23 13:50 IST | Friday | Arjun Nair | BANKNIFTY] Entered 90 min after a -1.04R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -2.19R -> -3.34R. Journal: \"patient execution within daily drawdown limits\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-23 | Friday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (2 before 12:00 IST) for -3.34R (-₹6,680). Patterns: MORNING_CHOP_OVERTRADING."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-23 | Friday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (2 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -3.34R (-₹6,680). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-10-26",
@@ -3820,10 +3820,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-26 13:35 IST | Monday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-26 13:35 IST | Monday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-26 | Monday | HIGH_VOL] Arjun Nair took 1 BANKNIFTY trades (0 before 12:00 IST) for +1.90R (+₹3,800). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-26 | Monday | HIGH_VOL] Arjun Nair took 1 BANKNIFTY trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.90R (+₹3,800)."
     },
     {
       "date": "2026-10-27",
@@ -3869,7 +3869,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-27 13:35 IST | Tuesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.12R -> Account=-1.12R (-₹2,240), daily PnL +0.00R -> -1.12R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-27 13:35 IST | Tuesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.12R -> Account=-1.12R (-₹2,240), daily PnL +0.00R -> -1.12R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-27_T02",
@@ -3901,10 +3901,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-27 15:05 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 15 min after a -1.12R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.11R -> Account=-1.11R (-₹2,220), daily PnL -1.12R -> -2.23R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-27 15:05 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 15 min after a -1.12R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.11R -> Account=-1.11R (-₹2,220), daily PnL -1.12R -> -2.23R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-27 | Tuesday | NORMAL] Arjun Nair took 2 BANKNIFTY trades (0 before 12:00 IST) for -2.23R (-₹4,460). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-27 | Tuesday | NORMAL] Arjun Nair took 2 BANKNIFTY trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -2.23R (-₹4,460)."
     },
     {
       "date": "2026-10-28",
@@ -3950,7 +3950,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-28 13:45 IST | Wednesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-28 13:45 IST | Wednesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-28_T02",
@@ -3982,10 +3982,10 @@
           "exit_reason": "SESSION_CLOSE",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-28 14:35 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 35 min after a +1.90R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+0.68R -> Account=+0.68R (+₹1,360), daily PnL +1.90R -> +2.58R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-28 14:35 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 35 min after a +1.90R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+0.68R -> Account=+0.68R (+₹1,360), daily PnL +1.90R -> +2.58R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-28 | Wednesday | NORMAL] Arjun Nair took 2 BANKNIFTY trades (0 before 12:00 IST) for +2.58R (+₹5,160). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-28 | Wednesday | NORMAL] Arjun Nair took 2 BANKNIFTY trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +2.58R (+₹5,160)."
     },
     {
       "date": "2026-10-29",
@@ -4031,7 +4031,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-29 10:45 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.05R -> Account=-1.05R (-₹2,100), daily PnL +0.00R -> -1.05R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-29 10:45 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.05R -> Account=-1.05R (-₹2,100), daily PnL +0.00R -> -1.05R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-29_T02",
@@ -4063,7 +4063,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-29 13:35 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 155 min after a -1.05R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -1.05R -> -2.20R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-29 13:35 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 155 min after a -1.05R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -1.05R -> -2.20R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-29_T03",
@@ -4095,10 +4095,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-29 14:25 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 40 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL -2.20R -> -0.30R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-29 14:25 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 40 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL -2.20R -> -0.30R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-29 | Thursday | EXPIRY_WHIPSAW] Arjun Nair took 3 BANKNIFTY trades (1 before 12:00 IST) for -0.30R (-₹600). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-29 | Thursday | EXPIRY_WHIPSAW] Arjun Nair took 3 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -0.30R (-₹600)."
     },
     {
       "date": "2026-10-30",
@@ -4144,7 +4144,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-30 13:35 IST | Friday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-30 13:35 IST | Friday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-10-30_T02",
@@ -4176,10 +4176,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-10-30 14:30 IST | Friday | Arjun Nair | BANKNIFTY] Entered 15 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL -1.15R -> +0.75R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-10-30 14:30 IST | Friday | Arjun Nair | BANKNIFTY] Entered 15 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL -1.15R -> +0.75R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-30 | Friday | HIGH_VOL] Arjun Nair took 2 BANKNIFTY trades (0 before 12:00 IST) for +0.75R (+₹1,500). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-10-30 | Friday | HIGH_VOL] Arjun Nair took 2 BANKNIFTY trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +0.75R (+₹1,500)."
     },
     {
       "date": "2026-11-02",
@@ -4225,7 +4225,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-02 13:35 IST | Monday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-02 13:35 IST | Monday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-11-02_T02",
@@ -4257,10 +4257,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-02 14:45 IST | Monday | Arjun Nair | BANKNIFTY] Entered 15 min after a +1.90R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.11R -> Account=-1.11R (-₹2,220), daily PnL +1.90R -> +0.79R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-02 14:45 IST | Monday | Arjun Nair | BANKNIFTY] Entered 15 min after a +1.90R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.11R -> Account=-1.11R (-₹2,220), daily PnL +1.90R -> +0.79R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-02 | Monday | NORMAL] Arjun Nair took 2 BANKNIFTY trades (0 before 12:00 IST) for +0.79R (+₹1,580). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-02 | Monday | NORMAL] Arjun Nair took 2 BANKNIFTY trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +0.79R (+₹1,580)."
     },
     {
       "date": "2026-11-03",
@@ -4306,7 +4306,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-03 10:45 IST | Tuesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.07R -> Account=-1.07R (-₹2,140), daily PnL +0.00R -> -1.07R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-03 10:45 IST | Tuesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.07R -> Account=-1.07R (-₹2,140), daily PnL +0.00R -> -1.07R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-11-03_T02",
@@ -4338,7 +4338,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-03 13:35 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 65 min after a -1.07R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -1.07R -> -2.22R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-03 13:35 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 65 min after a -1.07R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -1.07R -> -2.22R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-11-03_T03",
@@ -4370,10 +4370,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-03 14:35 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 55 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL -2.22R -> -0.32R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-03 14:35 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 55 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL -2.22R -> -0.32R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-03 | Tuesday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (1 before 12:00 IST) for -0.32R (-₹640). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-03 | Tuesday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -0.32R (-₹640)."
     },
     {
       "date": "2026-11-04",
@@ -4419,7 +4419,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-04 10:55 IST | Wednesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-04 10:55 IST | Wednesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-11-04_T02",
@@ -4451,7 +4451,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-04 13:40 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 155 min after a +1.90R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +1.90R -> +3.80R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-04 13:40 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 155 min after a +1.90R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +1.90R -> +3.80R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-11-04_T03",
@@ -4483,10 +4483,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-04 14:25 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 40 min after a +1.90R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +3.80R -> +5.70R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-04 14:25 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 40 min after a +1.90R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +3.80R -> +5.70R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-04 | Wednesday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (1 before 12:00 IST) for +5.70R (+₹11,400). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-04 | Wednesday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +5.70R (+₹11,400)."
     },
     {
       "date": "2026-11-05",
@@ -4532,7 +4532,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-05 10:45 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-05 10:45 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-11-05_T02",
@@ -4564,7 +4564,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-05 13:35 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 145 min after a +1.90R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.90R -> +0.75R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-05 13:35 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 145 min after a +1.90R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.90R -> +0.75R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-11-05_T03",
@@ -4596,10 +4596,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-05 14:25 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 50 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.75R -> -0.40R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-05 14:25 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 50 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.75R -> -0.40R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-05 | Thursday | EXPIRY_WHIPSAW] Arjun Nair took 3 BANKNIFTY trades (1 before 12:00 IST) for -0.40R (-₹800). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-05 | Thursday | EXPIRY_WHIPSAW] Arjun Nair took 3 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -0.40R (-₹800)."
     },
     {
       "date": "2026-11-06",
@@ -4645,10 +4645,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-06 13:45 IST | Friday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-06 13:45 IST | Friday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-06 | Friday | NORMAL] Arjun Nair took 1 BANKNIFTY trades (0 before 12:00 IST) for +1.90R (+₹3,800). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-06 | Friday | NORMAL] Arjun Nair took 1 BANKNIFTY trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.90R (+₹3,800)."
     },
     {
       "date": "2026-11-09",
@@ -4694,7 +4694,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-09 13:35 IST | Monday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-09 13:35 IST | Monday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-11-09_T02",
@@ -4726,10 +4726,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-09 14:25 IST | Monday | Arjun Nair | BANKNIFTY] Entered 45 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.02R -> Account=-1.02R (-₹2,040), daily PnL -1.15R -> -2.17R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-09 14:25 IST | Monday | Arjun Nair | BANKNIFTY] Entered 45 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.02R -> Account=-1.02R (-₹2,040), daily PnL -1.15R -> -2.17R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-09 | Monday | HIGH_VOL] Arjun Nair took 2 BANKNIFTY trades (0 before 12:00 IST) for -2.17R (-₹4,340). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-09 | Monday | HIGH_VOL] Arjun Nair took 2 BANKNIFTY trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -2.17R (-₹4,340)."
     },
     {
       "date": "2026-11-10",
@@ -4775,7 +4775,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-10 13:35 IST | Tuesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-10 13:35 IST | Tuesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-11-10_T02",
@@ -4807,10 +4807,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-10 14:25 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 30 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.10R -> Account=-1.10R (-₹2,200), daily PnL -1.15R -> -2.25R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-10 14:25 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 30 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.10R -> Account=-1.10R (-₹2,200), daily PnL -1.15R -> -2.25R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-10 | Tuesday | HIGH_VOL] Arjun Nair took 2 BANKNIFTY trades (0 before 12:00 IST) for -2.25R (-₹4,500). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-10 | Tuesday | HIGH_VOL] Arjun Nair took 2 BANKNIFTY trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -2.25R (-₹4,500)."
     },
     {
       "date": "2026-11-11",
@@ -4856,10 +4856,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-11 13:35 IST | Wednesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-11 13:35 IST | Wednesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-11 | Wednesday | HIGH_VOL] Arjun Nair took 1 BANKNIFTY trades (0 before 12:00 IST) for -1.15R (-₹2,300). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-11 | Wednesday | HIGH_VOL] Arjun Nair took 1 BANKNIFTY trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -1.15R (-₹2,300)."
     },
     {
       "date": "2026-11-12",
@@ -4905,7 +4905,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-12 10:45 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-12 10:45 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-11-12_T02",
@@ -4937,10 +4937,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-12 13:45 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 165 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL -1.15R -> +0.75R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-12 13:45 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 165 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL -1.15R -> +0.75R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-12 | Thursday | EXPIRY_WHIPSAW] Arjun Nair took 2 BANKNIFTY trades (1 before 12:00 IST) for +0.75R (+₹1,500). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-12 | Thursday | EXPIRY_WHIPSAW] Arjun Nair took 2 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +0.75R (+₹1,500)."
     },
     {
       "date": "2026-11-13",
@@ -4986,10 +4986,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-13 13:35 IST | Friday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-13 13:35 IST | Friday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-13 | Friday | HIGH_VOL] Arjun Nair took 1 BANKNIFTY trades (0 before 12:00 IST) for +1.90R (+₹3,800). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-13 | Friday | HIGH_VOL] Arjun Nair took 1 BANKNIFTY trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.90R (+₹3,800)."
     },
     {
       "date": "2026-11-16",
@@ -5035,7 +5035,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-16 13:35 IST | Monday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-16 13:35 IST | Monday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-11-16_T02",
@@ -5067,10 +5067,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-16 14:25 IST | Monday | Arjun Nair | BANKNIFTY] Entered 40 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.12R -> Account=-1.12R (-₹2,240), daily PnL -1.15R -> -2.27R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-16 14:25 IST | Monday | Arjun Nair | BANKNIFTY] Entered 40 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.12R -> Account=-1.12R (-₹2,240), daily PnL -1.15R -> -2.27R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-16 | Monday | HIGH_VOL] Arjun Nair took 2 BANKNIFTY trades (0 before 12:00 IST) for -2.27R (-₹4,540). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-16 | Monday | HIGH_VOL] Arjun Nair took 2 BANKNIFTY trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -2.27R (-₹4,540)."
     },
     {
       "date": "2026-11-17",
@@ -5116,7 +5116,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-17 13:35 IST | Tuesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.03R -> Account=-1.03R (-₹2,060), daily PnL +0.00R -> -1.03R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-17 13:35 IST | Tuesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.03R -> Account=-1.03R (-₹2,060), daily PnL +0.00R -> -1.03R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-11-17_T02",
@@ -5148,10 +5148,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-17 14:25 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 50 min after a -1.03R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -1.03R -> -2.18R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-17 14:25 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 50 min after a -1.03R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -1.03R -> -2.18R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-17 | Tuesday | HIGH_VOL] Arjun Nair took 2 BANKNIFTY trades (0 before 12:00 IST) for -2.18R (-₹4,360). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-17 | Tuesday | HIGH_VOL] Arjun Nair took 2 BANKNIFTY trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -2.18R (-₹4,360)."
     },
     {
       "date": "2026-11-18",
@@ -5197,10 +5197,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-18 13:40 IST | Wednesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-18 13:40 IST | Wednesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-18 | Wednesday | HIGH_VOL] Arjun Nair took 1 BANKNIFTY trades (0 before 12:00 IST) for +1.90R (+₹3,800). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-18 | Wednesday | HIGH_VOL] Arjun Nair took 1 BANKNIFTY trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.90R (+₹3,800)."
     },
     {
       "date": "2026-11-19",
@@ -5246,7 +5246,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-19 13:40 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-19 13:40 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-11-19_T02",
@@ -5278,10 +5278,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-19 14:25 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 30 min after a +1.90R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.90R -> +0.75R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-19 14:25 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 30 min after a +1.90R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.90R -> +0.75R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-19 | Thursday | EXPIRY_WHIPSAW] Arjun Nair took 2 BANKNIFTY trades (0 before 12:00 IST) for +0.75R (+₹1,500). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-19 | Thursday | EXPIRY_WHIPSAW] Arjun Nair took 2 BANKNIFTY trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +0.75R (+₹1,500)."
     },
     {
       "date": "2026-11-20",
@@ -5327,10 +5327,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-20 13:35 IST | Friday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-20 13:35 IST | Friday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-20 | Friday | HIGH_VOL] Arjun Nair took 1 BANKNIFTY trades (0 before 12:00 IST) for +1.90R (+₹3,800). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-20 | Friday | HIGH_VOL] Arjun Nair took 1 BANKNIFTY trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.90R (+₹3,800)."
     },
     {
       "date": "2026-11-23",
@@ -5376,10 +5376,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-23 13:35 IST | Monday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-23 13:35 IST | Monday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-23 | Monday | HIGH_VOL] Arjun Nair took 1 BANKNIFTY trades (0 before 12:00 IST) for +1.90R (+₹3,800). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-23 | Monday | HIGH_VOL] Arjun Nair took 1 BANKNIFTY trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +1.90R (+₹3,800)."
     },
     {
       "date": "2026-11-24",
@@ -5425,10 +5425,10 @@
           "exit_reason": "SESSION_CLOSE",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-24 10:45 IST | Tuesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+0.66R -> Account=+0.66R (+₹1,320), daily PnL +0.00R -> +0.66R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-24 10:45 IST | Tuesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+0.66R -> Account=+0.66R (+₹1,320), daily PnL +0.00R -> +0.66R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-24 | Tuesday | NORMAL] Arjun Nair took 1 BANKNIFTY trades (1 before 12:00 IST) for +0.66R (+₹1,320). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-24 | Tuesday | NORMAL] Arjun Nair took 1 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +0.66R (+₹1,320)."
     },
     {
       "date": "2026-11-25",
@@ -5474,7 +5474,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-25 10:45 IST | Wednesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.06R -> Account=-1.06R (-₹2,120), daily PnL +0.00R -> -1.06R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-25 10:45 IST | Wednesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.06R -> Account=-1.06R (-₹2,120), daily PnL +0.00R -> -1.06R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-11-25_T02",
@@ -5506,7 +5506,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-25 13:35 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 130 min after a -1.06R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -1.06R -> -2.21R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-25 13:35 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 130 min after a -1.06R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL -1.06R -> -2.21R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-11-25_T03",
@@ -5538,10 +5538,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-25 14:25 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 40 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.12R -> Account=-1.12R (-₹2,240), daily PnL -2.21R -> -3.33R. Journal: \"patient execution within daily drawdown limits\". Standard sizing, though cumulative drawdown crossed the daily limit. ALERT: Breached the -3.0R daily loss limit."
+          "hindsight_narrative": "[2026-11-25 14:25 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 40 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.12R -> Account=-1.12R (-₹2,240), daily PnL -2.21R -> -3.33R. Journal: \"patient execution within daily drawdown limits\". ALERT: Breached the -3.0R daily loss limit."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-25 | Wednesday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (1 before 12:00 IST) for -3.33R (-₹6,660). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-25 | Wednesday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -3.33R (-₹6,660). Daily limit (-3.0R) breached."
     },
     {
       "date": "2026-11-26",
@@ -5587,10 +5587,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-26 13:35 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-26 13:35 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-26 | Thursday | EXPIRY_WHIPSAW] Arjun Nair took 1 BANKNIFTY trades (0 before 12:00 IST) for -1.15R (-₹2,300). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-26 | Thursday | EXPIRY_WHIPSAW] Arjun Nair took 1 BANKNIFTY trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -1.15R (-₹2,300)."
     },
     {
       "date": "2026-11-27",
@@ -5636,7 +5636,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-27 13:35 IST | Friday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-27 13:35 IST | Friday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-11-27_T02",
@@ -5668,10 +5668,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-27 14:25 IST | Friday | Arjun Nair | BANKNIFTY] Entered 15 min after a +1.90R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.03R -> Account=-1.03R (-₹2,060), daily PnL +1.90R -> +0.87R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-27 14:25 IST | Friday | Arjun Nair | BANKNIFTY] Entered 15 min after a +1.90R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.03R -> Account=-1.03R (-₹2,060), daily PnL +1.90R -> +0.87R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-27 | Friday | HIGH_VOL] Arjun Nair took 2 BANKNIFTY trades (0 before 12:00 IST) for +0.87R (+₹1,740). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-27 | Friday | HIGH_VOL] Arjun Nair took 2 BANKNIFTY trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +0.87R (+₹1,740)."
     },
     {
       "date": "2026-11-30",
@@ -5717,10 +5717,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "patient execution within daily drawdown limits",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-11-30 13:35 IST | Monday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.10R -> Account=-1.10R (-₹2,200), daily PnL +0.00R -> -1.10R. Journal: \"patient execution within daily drawdown limits\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-11-30 13:35 IST | Monday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.10R -> Account=-1.10R (-₹2,200), daily PnL +0.00R -> -1.10R. Journal: \"patient execution within daily drawdown limits\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-30 | Monday | HIGH_VOL] Arjun Nair took 1 BANKNIFTY trades (0 before 12:00 IST) for -1.10R (-₹2,200). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-11-30 | Monday | HIGH_VOL] Arjun Nair took 1 BANKNIFTY trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -1.10R (-₹2,200)."
     },
     {
       "date": "2026-12-01",
@@ -5766,7 +5766,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-12-01 10:55 IST | Tuesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-12-01 10:55 IST | Tuesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-12-01_T02",
@@ -5798,7 +5798,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-12-01 13:35 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 155 min after a +1.90R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +1.90R -> +3.80R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-12-01 13:35 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 155 min after a +1.90R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +1.90R -> +3.80R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-12-01_T03",
@@ -5830,10 +5830,10 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-12-01 14:25 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 25 min after a +1.90R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +3.80R -> +5.70R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-12-01 14:25 IST | Tuesday | Arjun Nair | BANKNIFTY] Entered 25 min after a +1.90R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +3.80R -> +5.70R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-12-01 | Tuesday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (1 before 12:00 IST) for +5.70R (+₹11,400). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-12-01 | Tuesday | HIGH_VOL] Arjun Nair took 3 BANKNIFTY trades (1 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +5.70R (+₹11,400)."
     },
     {
       "date": "2026-12-02",
@@ -5879,7 +5879,7 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-12-02 13:35 IST | Wednesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-12-02 13:35 IST | Wednesday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-12-02_T02",
@@ -5911,10 +5911,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-12-02 14:25 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 45 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.14R -> Account=-1.14R (-₹2,280), daily PnL -1.15R -> -2.29R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-12-02 14:25 IST | Wednesday | Arjun Nair | BANKNIFTY] Entered 45 min after a -1.15R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.14R -> Account=-1.14R (-₹2,280), daily PnL -1.15R -> -2.29R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-12-02 | Wednesday | NORMAL] Arjun Nair took 2 BANKNIFTY trades (0 before 12:00 IST) for -2.29R (-₹4,580). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-12-02 | Wednesday | NORMAL] Arjun Nair took 2 BANKNIFTY trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -2.29R (-₹4,580)."
     },
     {
       "date": "2026-12-03",
@@ -5960,7 +5960,7 @@
           "exit_reason": "TARGET_HIT",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-12-03 13:50 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-12-03 13:50 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=+1.90R -> Account=+1.90R (+₹3,800), daily PnL +0.00R -> +1.90R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         },
         {
           "trade_id": "arjun_2026-12-03_T02",
@@ -5992,10 +5992,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "waited calmly after reset, sticking to 1x plan risk",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-12-03 14:25 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 35 min after a +1.90R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.90R -> +0.75R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-12-03 14:25 IST | Thursday (Thursday Expiry) | Arjun Nair | BANKNIFTY] Entered 35 min after a +1.90R trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +1.90R -> +0.75R. Journal: \"waited calmly after reset, sticking to 1x plan risk\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-12-03 | Thursday | EXPIRY_WHIPSAW] Arjun Nair took 2 BANKNIFTY trades (0 before 12:00 IST) for +0.75R (+₹1,500). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-12-03 | Thursday | EXPIRY_WHIPSAW] Arjun Nair took 2 BANKNIFTY trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for +0.75R (+₹1,500)."
     },
     {
       "date": "2026-12-04",
@@ -6041,10 +6041,10 @@
           "exit_reason": "STOP_LOSS",
           "journal_note": "clean baseline setup, hard stop attached",
           "intervention_attempted": null,
-          "hindsight_narrative": "[2026-12-04 13:35 IST | Friday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"clean baseline setup, hard stop attached\". Disciplined execution within risk limits."
+          "hindsight_narrative": "[2026-12-04 13:35 IST | Friday | Arjun Nair | BANKNIFTY] Opening session trade with 2 lots (1x baseline) with hard stop-loss active. Unit=-1.15R -> Account=-1.15R (-₹2,300), daily PnL +0.00R -> -1.15R. Journal: \"clean baseline setup, hard stop attached\". Executed within baseline sizing and stop rules."
         }
       ],
-      "day_hindsight_narrative": "[DAY SUMMARY 2026-12-04 | Friday | HIGH_VOL] Arjun Nair took 1 BANKNIFTY trades (0 before 12:00 IST) for -1.15R (-₹2,300). Patterns: NONE (disciplined)."
+      "day_hindsight_narrative": "[DAY SUMMARY 2026-12-04 | Friday | HIGH_VOL] Arjun Nair took 1 BANKNIFTY trades (0 before 12:00 IST, max size 1x baseline, stops cancelled on 0) for -1.15R (-₹2,300)."
     }
   ]
 }

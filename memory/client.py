@@ -40,20 +40,11 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 MIRROR_DIR = PROJECT_ROOT / "data" / "memory_mirror"
 DEFAULT_HINDSIGHT_URL = "https://api.hindsight.vectorize.io"
 
-_FLAW_KEYWORDS: tuple[str, ...] = (
-    "REVENGE_REENTRY",
-    "SIZE_ESCALATION",
-    "STOP_REMOVAL",
-    "EXPIRY_OVERTRADING",
-    "DAILY_LIMIT_BREACH",
-    "FRIDAY_LATE_OVERLEVERAGE",
-    "EUPHORIA_OVERSIZING",
-    "MORNING_CHOP_OVERTRADING",
-)
-
 _TOKEN_RE = re.compile(r"[a-z0-9_:-]+")
 _MORNING_COUNT_RE = re.compile(r"\((\d+)\s+before\s+12:00\s+IST\)")
 _PNL_R_RE = re.compile(r"for\s+([+-]?\d+(?:\.\d+)?)R\b")
+_GAP_TRADE_RE = re.compile(r"\((\d+)m after ([+-]?\d+(?:\.\d+)?)R trade\).*?:\s*([+-]?\d+(?:\.\d+)?)R")
+_MULT_OUTCOME_RE = re.compile(r"\((\d+(?:\.\d+)?)x baseline\),.*?:\s*([+-]?\d+(?:\.\d+)?)R")
 _STOP_WORDS = frozenset(
     {
         "the",
@@ -163,7 +154,7 @@ class LocalMemoryMirror:
                     "name": m["name"],
                     "source_query": m["source_query"],
                     "content": "",
-                    "tags": list(m["tags"]),
+                    "tags": list(m.get("tags") or []),
                 }
                 for m in MENTAL_MODEL_SPECS
             ],
@@ -275,48 +266,39 @@ class LocalMemoryMirror:
         q_lower = query.lower()
         for day_name in ("monday", "tuesday", "wednesday", "thursday", "friday"):
             if day_name in q_lower and day_name in text_lower:
-                score += 2.5
+                score += 2.2
 
-        if ("expiry" in q_lower or "thursday" in q_lower) and (
-            "expiry" in text_lower or "flaw:expiry_overtrading" in mem_tags
-        ):
-            score += 2.8
-
-        if ("21:" in q_lower or "22:" in q_lower or "23:" in q_lower or "friday" in q_lower) and (
-            "friday_late_overleverage" in text_lower or "flaw:friday_late_overleverage" in mem_tags
-        ):
-            score += 3.0
-
-        if ("consecutive wins" in q_lower or "euphoria" in q_lower) and (
-            "euphoria_oversizing" in text_lower or "flaw:euphoria_oversizing" in mem_tags
-        ):
-            score += 3.0
-
-        if ("09:" in q_lower or "10:" in q_lower or "11:" in q_lower) and (
-            "morning_chop_overtrading" in text_lower or "flaw:morning_chop_overtrading" in mem_tags
+        # Pure temporal & observable execution parity (no label tags)
+        if ("21:" in q_lower or "22:" in q_lower or "23:" in q_lower) and any(
+            hr in text_lower for hr in ("- 21:", "- 22:", "- 23:", " 21:", " 22:")
         ):
             score += 2.2
 
-        if "stop_present=false" in q_lower and ("stop" in text_lower and ("cancelled" in text_lower or "without" in text_lower or "stop_removal" in text_lower)):
-            score += 3.2
-
-        if ("minutes since" in q_lower or "m ago" in q_lower or "revenge" in q_lower) and "revenge_reentry" in text_lower:
-            score += 2.4
-
-        if "type:intervention" in mem_tags:
-            score += 0.8
-
-        if "[severe blowup day]" in text_lower or "breached" in text_lower:
+        if ("09:" in q_lower or "10:" in q_lower or "11:" in q_lower) and any(
+            hr in text_lower for hr in ("- 09:", "- 10:", "- 11:")
+        ):
             score += 1.6
 
-        if "negative" in q_lower or "-" in q_lower:
-            if "flawed" in text_lower or any(flaw.lower() in text_lower for flaw in _FLAW_KEYWORDS):
-                score += 0.6
+        if "stop_present=false" in q_lower and ("cancelled hard stop-loss" in text_lower or "without hard stop" in text_lower):
+            score += 2.8
 
-        # Mild recency tie-breaker so reformed later weeks surface strongly
+        if ("minutes since" in q_lower) and "m after -" in text_lower:
+            score += 2.0
+
+        if any(m in q_lower for m in ("1.5x", "2x", "2.5x")) and any(
+            m in text_lower for m in ("1.5x baseline", "2x baseline", "2.5x baseline")
+        ):
+            score += 1.8
+
+        if "type:intervention" in mem_tags:
+            score += 0.7
+
+        if "breached" in text_lower:
+            score += 1.5
+
         date_str = str(mem.get("date") or "")
         if date_str >= "2026-11-15":
-            score += 0.45
+            score += 0.35
 
         return round(score, 4)
 
@@ -383,7 +365,7 @@ class LocalMemoryMirror:
         }
 
     def synthesize_observations(self, bank_id: str) -> list[dict[str, Any]]:
-        """Derive consolidated observations directly from retained session/intervention memories."""
+        """Derive label-free behavioral observations directly from retained raw session/intervention telemetry."""
         data = self._load_bank(bank_id)
         memories: list[dict[str, Any]] = data.get("memories", [])
         if not memories:
@@ -392,44 +374,67 @@ class LocalMemoryMirror:
         sessions = [m for m in memories if "type:session" in (m.get("tags") or []) or "[SESSION " in str(m.get("text") or "") or "[LIVE TRADE " in str(m.get("text") or "")]
         interventions = [m for m in memories if "type:intervention" in (m.get("tags") or []) or "[INTERVENTION " in str(m.get("text") or "")]
 
-        flaw_counts: Counter[str] = Counter()
-        blowup_dates: list[str] = []
+        quick_post_loss_count = 0
+        quick_post_loss_sum = 0.0
+        oversized_count = 0
+        oversized_sum = 0.0
+        cancelled_stop_count = 0
+        friday_late_count = 0
+        breach_dates: list[str] = []
         morning_counts: list[int] = []
 
         for s in sessions:
             text = str(s.get("text") or "")
             date_str = str(s.get("date") or "")
-            for flaw in _FLAW_KEYWORDS:
-                if flaw in text:
-                    flaw_counts[flaw] += text.count(flaw)
-            if "[SEVERE BLOWUP DAY]" in text or "BREACHED" in text:
+            for gap_s, prev_r_s, out_r_s in _GAP_TRADE_RE.findall(text):
+                if int(gap_s) <= 15 and float(prev_r_s) <= -0.5:
+                    quick_post_loss_count += 1
+                    quick_post_loss_sum += float(out_r_s)
+            for mult_s, out_r_s in _MULT_OUTCOME_RE.findall(text):
+                if float(mult_s) >= 1.5:
+                    oversized_count += 1
+                    oversized_sum += float(out_r_s)
+            cancelled_stop_count += text.count("cancelled hard stop-loss")
+            if "friday" in text.lower() and ("- 21:" in text or "- 22:" in text or "- 23:" in text):
+                friday_late_count += 1
+
+            m_pnl = _PNL_R_RE.search(text)
+            if "BREACHED" in text or (m_pnl and float(m_pnl.group(1)) <= -3.0):
                 if date_str:
-                    blowup_dates.append(date_str)
-            else:
-                m_pnl = _PNL_R_RE.search(text)
-                if m_pnl and float(m_pnl.group(1)) <= -3.0 and date_str:
-                    blowup_dates.append(date_str)
+                    breach_dates.append(date_str)
             m_morn = _MORNING_COUNT_RE.search(text)
             if m_morn:
                 morning_counts.append(int(m_morn.group(1)))
 
         observations: list[dict[str, Any]] = []
-        if flaw_counts:
-            top_flaws = ", ".join(f"{k} ({v}x)" for k, v in flaw_counts.most_common(4))
+        stats_parts: list[str] = []
+        if quick_post_loss_count:
+            stats_parts.append(
+                f"re-entries <=15m post-loss occurred {quick_post_loss_count}x (net {quick_post_loss_sum:+.2f}R)"
+            )
+        if oversized_count:
+            stats_parts.append(
+                f"oversized >=1.5x entries occurred {oversized_count}x (net {oversized_sum:+.2f}R)"
+            )
+        if cancelled_stop_count:
+            stats_parts.append(f"hard stop cancellations={cancelled_stop_count}x")
+        if friday_late_count:
+            stats_parts.append(f"Friday >=21:00 IST sessions={friday_late_count}")
+        if stats_parts:
             observations.append(
                 {
-                    "id": "obs_top_leaks",
+                    "id": "obs_behavioral_telemetry",
                     "type": "observation",
-                    "text": f"Consolidated top behavioral risk leaks across {len(sessions)} sessions: {top_flaws}.",
+                    "text": f"Observed risk patterns across {len(sessions)} sessions: " + "; ".join(stats_parts) + ".",
                 }
             )
-        if blowup_dates:
-            dates_str = ", ".join(sorted(dict.fromkeys(blowup_dates))[:6])
+        if breach_dates:
+            dates_str = ", ".join(sorted(dict.fromkeys(breach_dates))[:6])
             observations.append(
                 {
-                    "id": "obs_blowup_dates",
+                    "id": "obs_breach_dates",
                     "type": "observation",
-                    "text": f"Severe daily-limit breach / blowup dates observed: {dates_str}.",
+                    "text": f"Sessions crossing -3.0R daily loss threshold: {dates_str}.",
                 }
             )
         if len(morning_counts) >= 12:
@@ -443,7 +448,7 @@ class LocalMemoryMirror:
                         "id": "obs_belief_revision",
                         "type": "observation",
                         "text": (
-                            f"Belief revision detected: morning trades fell from {early_avg:.2f}/day "
+                            f"Longitudinal behavioral shift: morning trades fell from {early_avg:.2f}/day "
                             f"in earlier sessions to {late_avg:.2f}/day in recent sessions (-{drop_pct:.1f}%)."
                         ),
                     }
@@ -574,6 +579,25 @@ class MemoryGateway:
                 await client.aclose()
         except RuntimeError:
             pass
+
+    async def adelete_bank(self, bank_id: str) -> dict[str, Any]:
+        """Delete a bank from Hindsight Cloud (if enabled) and wipe its local mirror."""
+        path = self.mirror._bank_path(bank_id)
+        if path.is_file():
+            path.unlink()
+        self.mirror._cache.pop(bank_id, None)
+        if not self.cloud_enabled:
+            return {"bank_id": bank_id, "deleted": True, "memory_mode": "offline_mirror"}
+        try:
+            hs = self._get_client()
+            await hs.adelete_bank(bank_id=bank_id)
+            return {"bank_id": bank_id, "deleted": True, "memory_mode": "hindsight_cloud"}
+        except Exception as exc:
+            msg = str(exc).lower()
+            if "404" in msg or "not found" in msg:
+                return {"bank_id": bank_id, "deleted": False, "reason": "not_found", "memory_mode": "hindsight_cloud"}
+            logger.warning("Hindsight adelete_bank warning (%s): %s", bank_id, exc)
+            return {"bank_id": bank_id, "deleted": False, "error": str(exc), "memory_mode": "hindsight_cloud"}
 
     async def aensure_bank(
         self,

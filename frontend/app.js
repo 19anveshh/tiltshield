@@ -447,10 +447,21 @@ async function loadEvalResults() {
   }
 }
 
+function renderChartPngFallback(slotId, pngUrl, altText) {
+  const slot = el(slotId);
+  if (!slot) return;
+  slot.innerHTML = `<img src="${esc(pngUrl)}" alt="${esc(altText)}" style="width:100%;height:auto;border-radius:8px;border:1px solid var(--border-hairline);display:block;" />`;
+}
+
 function renderEvalPlotlyCharts(data) {
-  if (typeof window.Plotly === "undefined") return;
+  if (typeof window.Plotly === "undefined") {
+    renderChartPngFallback("plotlyF1Chart", "/eval/results/learning_curve_f1.png", "3-Way Intervention F1 Learning Curve");
+    renderChartPngFallback("plotlyEvidenceChart", "/eval/results/evidence_accuracy_curve.png", "Grounded Evidence Rate Curve");
+    renderChartPngFallback("plotlyComplianceChart", "/eval/results/compliance_learning_curve.png", "Closed-Loop Compliance Learning Curve");
+    return;
+  }
   const agg = data.aggregate_by_condition_ndays || [];
-  const horizons = [0, 5, 20, 60];
+  const horizons = [...new Set(agg.map((r) => Number(r.n_days)))].sort((a, b) => a - b);
   const labels = horizons.map((d) => `Day ${d}`);
   const condCfg = {
     no_memory: { name: "No Memory", color: "#94A3B8", dash: "dash" },

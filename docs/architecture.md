@@ -4,12 +4,12 @@
 
 ```mermaid
 flowchart TB
-    UI["Dark OLED Terminal UI (frontend/)"] -->|"REST JSON"| API["FastAPI Backend (backend/main.py)"]
+    UI["Dark OLED Terminal UI (frontend/ + self-hosted vendor JS)"] -->|"REST JSON"| API["FastAPI Backend (backend/main.py)"]
     API -->|"SOLUSDT Live / 5m Fallback"| EX["Binance Client (backend/exchange_client.py)"]
-    API -->|"OrderRequest"| FEAT["Deterministic Feature Extractor (agent/features.py)"]
-    FEAT -->|"RiskFeatures"| COACH["TiltShieldCoach (agent/coach.py)"]
+    API -->|"OrderRequest"| FEAT["Neutral Risk Telemetry Extractor (agent/features.py)"]
+    FEAT -->|"RiskFeatures (Zero Planted Labels)"| COACH["TiltShieldCoach (agent/coach.py)"]
     COACH -->|"arecall / areflect / alist_memories"| GW["MemoryGateway (memory/client.py)"]
-    GW -->|"Cloud Enabled"| HS["Hindsight Cloud API (v1.3.0)"]
+    GW -->|"Cloud Enabled"| HS["Hindsight Cloud API (hindsight-client==1.3.2)"]
     GW -->|"Offline Safe Mode / Fallback"| MIR["LocalMemoryMirror (data/memory_mirror/)"]
     COACH -->|"System + User Prompt"| GROQ["GroqFirewallClient (openai/gpt-oss-120b)"]
     GROQ -->|"Raw Output"| GUARD["Safety Guard Stack (agent/guards.py)"]
@@ -28,13 +28,14 @@ flowchart TB
 2. **Groq Multi-Stage Sanitizer & Fallback Chain (`agent/guards.py`):**
    - Passes `reasoning_effort="low"`, `reasoning_format="hidden"`, `temperature=0.2`, `max_completion_tokens=700`.
    - Strips `<think>...</think>` blocks and markdown code fences before balanced-brace JSON extraction and Pydantic `LLMVerdictDraft` validation.
-   - Fast-skips `403` / `404` unavailable models without sleep penalties, retries transient `429`/network errors with exponential backoff, and degrades gracefully to `build_memory_grounded_fallback`.
+   - Fast-skips `403` / `404` unavailable models without sleep penalties, honors `429 Retry-After` backoff on active models (`openai/gpt-oss-120b` -> `openai/gpt-oss-20b` -> `llama-3.3-70b-versatile`), and degrades cleanly to `build_static_safety_fallback` (static prop-firm risk floors + recalled evidence dates, zero hardcoded persona heuristics).
 3. **Deterministic Safety & Evidence Guards:**
    - **Evidence Citation Validator & Message Scrubber:** Drops any `YYYY-MM-DD` date not found in retrieved `RecallResult` / `ReflectBasedOn` records.
    - **Non-Advisory Sanitizer:** Redacts directional market forecasts (`"price target"`, `"buy signal"`, `"will go up"`).
    - **Hard Daily-Limit & No-Stop Floor:** Unconditionally blocks (`BLOCK_COOLDOWN`, `max_size=0.0`, `cooldown >= 45m`) whenever `daily_pnl_R_so_far <= -3.0R` or stop removal projects beyond `-3.0R`.
-4. **Venue Resilience (`OFFLINE_SAFE_MODE`):**
-   - Header toggle (`POST /api/config/offline`) switches Hindsight Cloud, Groq LLM, and Binance Futures live ticker seamlessly to local mirror JSONs, deterministic firewall rules, and local 5-minute CSV candles.
+4. **True Offline Resilience (`OFFLINE_SAFE_MODE` + Local Vendor Assets):**
+   - Header toggle (`POST /api/config/offline`) switches Hindsight Cloud, Groq LLM, and Binance Futures live ticker seamlessly to `data/memory_mirror/`, `build_static_safety_fallback`, and local 5-minute CSV candles.
+   - All frontend JS (`frontend/vendor/plotly-basic.min.js`, `gsap.min.js`) and chart PNG mounts (`/eval/results/*.png`) are self-hosted locally with zero external CDN dependencies.
 
 ---
 

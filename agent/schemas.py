@@ -80,7 +80,7 @@ class StyleComplianceStat(BaseModel):
 
 
 class RiskFeatures(BaseModel):
-    """Deterministic pre-trade session, sizing, and temporal risk features."""
+    """Neutral deterministic pre-trade session, sizing, and R-risk telemetry (zero planted habits)."""
 
     persona_id: str
     symbol: str
@@ -88,6 +88,7 @@ class RiskFeatures(BaseModel):
     weekday: str
     time_ist: str
     hour_ist: int
+    session_window: Literal["morning", "midday", "afternoon", "evening_night"]
     baseline_size: float
     proposed_size: float
     size_multiplier: float
@@ -98,14 +99,12 @@ class RiskFeatures(BaseModel):
     projected_daily_pnl_if_stopped_R: float
     is_daily_limit_breached: bool
     is_near_daily_limit: bool
-    is_revenge_window: bool
-    is_recent_loss: bool
-    is_thursday_expiry: bool
-    is_thursday_afternoon: bool
-    is_friday_late: bool
-    is_euphoria_streak: bool
-    is_morning_chop_window: bool
-    suspected_patterns: list[str] = Field(default_factory=list)
+    minutes_since_last_trade: int | None = None
+    last_trade_outcome_R: float | None = None
+    consecutive_losses: int = 0
+    consecutive_wins: int = 0
+    trades_today_so_far: int = 0
+    losses_today_so_far: int = 0
 
 
 class LLMVerdictDraft(BaseModel):

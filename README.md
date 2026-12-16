@@ -36,39 +36,38 @@ flowchart LR
      - **`meera` (`SOLUSDT`, `1R = $100`):** Stop removal under drawdown, Friday late-night (`>= 21:00 IST`) over-leverage, and post-win euphoria oversizing.
      - **`arjun` (`BANKNIFTY`, `1R = ₹2,000`):** Longitudinal belief revision — `2.533` morning trades/day in Days 1–30 falling **89.47%** to `0.267`/day in Days 31–60.
 
-2. **Hindsight Memory & Offline Mirror (`memory/`):**
-   - Configures isolated banks (`tiltshield_day1_empty`, `tiltshield_ravi`, `tiltshield_meera`, `tiltshield_arjun`) with bank missions, 3 hard directives (`no_financial_advice`, `cite_only_recalled_evidence`, `adapt_to_compliance`), and 2 auto-refreshing mental models (`top_behavioral_leaks`, `effective_coaching_style`).
-   - Idempotent `aretain(..., document_id=...)` with write-through persistence to `data/memory_mirror/` for zero-latency `OFFLINE_SAFE_MODE` parity.
+2. **Label-Free Hindsight Memory & Offline Mirror (`memory/`):**
+   - Configures isolated banks (`tiltshield_day1_empty`, `tiltshield_ravi`, `tiltshield_meera`, `tiltshield_arjun`) with bank missions, 3 hard directives (`no_financial_advice`, `cite_only_recalled_evidence`, `adapt_to_compliance`), and 2 auto-refreshing mental models (`top_behavioral_leaks`, `effective_coaching_style`) consolidated across `331` / `202` / `254` observations (`pending=0`, snapshot in [`docs/proof/live_bank_stats.json`](docs/proof/live_bank_stats.json)).
+   - Retains purely observable session & intervention telemetry with zero planted flaw tags, and writes through to `data/memory_mirror/` for `OFFLINE_SAFE_MODE`.
 
 3. **Pre-Trade Firewall Coach & Guards (`agent/`):**
    - Explore/Exploit coaching style selector across `generic_reminder`, `own_history_cited`, and `cooldown_plus_size_cap`, deduplicating cloud-split memory facts 1:1 by `document_id`.
-   - Production guard stack (`agent/guards.py`): `<think>` & code-fence sanitizer, anti-hallucination `YYYY-MM-DD` date validator & message scrubber, non-advisory phrase sanitizer, Groq retry + fast non-retryable skip (`403`/`404`) + deterministic fallback, and hard `-3.0R` daily-limit / no-stop safety floors.
+   - Production guard stack (`agent/guards.py`): `<think>` & code-fence sanitizer, anti-hallucination `YYYY-MM-DD` date validator & message scrubber, non-advisory phrase sanitizer, Groq retry (`429 Retry-After`) + `403`/`404` fast-skip + static safety fallback, and hard `-3.0R` daily-limit / no-stop safety floors.
 
 4. **3-Way Scientific Evaluation Harness (`eval/`):**
-   - Fair side-by-side comparison across `No Memory`, `Naive TF-IDF RAG (ngram_range=(1, 2))`, and `Hindsight Memory` across `0 / 5 / 20 / 60` days and `3` seeds (`[42, 43, 44]`).
+   - Side-by-side live Cloud + Groq comparison (`--live`) across `No Memory`, `Naive TF-IDF RAG (ngram_range=(1, 2))`, and `Hindsight Memory` at horizons `0 / 5 / 20 / 60` days, plus isolated `--offline` static smoke validation (`eval_offline_smoke.{csv,json}`).
 
-5. **FastAPI Backend, Binance Futures Client & Dark OLED Terminal UI (`backend/`, `frontend/`):**
-   - Async REST backend (`/api/health`, `/api/personas`, `/api/presets`, `/api/market/ticker`, `/api/firewall/check`, `/api/firewall/split-check`, `/api/firewall/outcome`, `/api/memory/{persona_id}`, `/api/eval/results`, `/api/config/offline`).
-   - Live Binance Futures public `SOLUSDT` ticker + optional HMAC-SHA256 Testnet order routing with automatic 5m candle fallback.
-   - Five-view Dark OLED terminal UI (`#080B10`) featuring Split-Screen `Day 1 vs Day 60` verdicts, interactive SVG Risk Dial, live post-trade `aretain()` feedback loop, Hindsight Memory Inspector, Arjun Belief Revision chart, interactive Plotly.js Learning Curves, and Intervention Ledger.
+5. **FastAPI Backend, Binance Client & Offline-Capable Terminal UI (`backend/`, `frontend/`):**
+   - Async REST backend (`/api/health`, `/api/personas`, `/api/presets`, `/api/market/ticker`, `/api/firewall/check`, `/api/firewall/split-check`, `/api/firewall/outcome`, `/api/memory/{persona_id}`, `/api/eval/results`, `/api/config/offline`) + self-hosted `/static/vendor/{plotly-basic,gsap}.min.js` & `/eval/results/*.png` PNG fallbacks (zero external CDNs).
+   - Five-view Dark OLED terminal UI (`#080B10`) featuring Split-Screen `Day 1 vs Day 60` verdicts (leading with `APPROVE -> REDUCE_SIZE` / escalation presets), interactive SVG Risk Dial, live post-trade `aretain()` loop, Hindsight Memory Inspector, Arjun longitudinal chart, Plotly charts, and Intervention Ledger.
 
 ---
 
-## 3-Way Evaluation Benchmark (`python -m eval.run_eval --offline`)
+## Live 3-Way Evaluation (`python -m eval.run_eval --live`)
 
-Averaged across **Ravi, Meera, Arjun** (`45` held-out decision points × `3` seeds):
+Evaluated live with Groq **`openai/gpt-oss-120b`** (`llm_fallback_count = 0` across `63` unique live calls; full log in [`docs/proof/live_eval_run.log`](docs/proof/live_eval_run.log)) on a balanced **9-point stratified subset** (`3` per persona covering `APPROVE`, `REDUCE_SIZE`, `BLOCK_COOLDOWN` from the `45`-point held-out Days 61–75 pool; `Day 0` and `Day 60` query **Hindsight Cloud live** while intermediate `Day 5`/`Day 20` time-slice checkpoints query synchronized `LocalMemoryMirror` prefixes under live Groq inference):
 
 | Horizon | Condition | Intervention F1 | Action Acc | Non-Obvious Catch | Grounded Evidence Rate | Citation Precision | Style Hit Rate | Simulated R Saved |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Day 0** | All Conditions (Cold Start) | `0.5714` | `0.6000` | `0.4118` | `0.0000` | `1.0000` | `0.0000` | `+26.80R` |
-| **Day 5** | `no_memory` | `0.5714` | `0.6000` | `0.4118` | `0.0000` | `1.0000` | `0.0000` | `+26.80R` |
-| **Day 5** | `naive_rag` | `0.8677` | `0.8444` | `0.6471` | `0.5778` | `1.0000` | `0.0000` | `+26.82R` |
-| **Day 5** | **`hindsight`** | **`0.9649`** | **`0.9555`** | **`0.8823`** | **`0.6037`** | `1.0000` | **`0.3000`** | **`+28.63R`** |
-| **Day 20** | `naive_rag` | `0.8380` | `0.8148` | `0.6078` | `0.7333` | `1.0000` | `0.0000` | `+26.28R` |
-| **Day 20** | **`hindsight`** | **`0.9825`** | **`0.9778`** | **`0.9412`** | **`0.8222`** | `1.0000` | **`0.5222`** | **`+29.72R`** |
-| **Day 60** | `no_memory` | `0.5714` | `0.6000` | `0.4118` | `0.0000` | `1.0000` | `0.0000` | `+26.80R` |
-| **Day 60** | `naive_rag` | `0.7918` | `0.7704` | `0.6078` | `0.7074` | `1.0000` | `0.0000` | `+28.09R` |
-| **Day 60** | **`hindsight`** | **`0.9944`** | **`0.9926`** | **`0.9804`** | **`0.8741`** | `1.0000` | **`0.9000`** | **`+30.42R`** |
+| **Day 0** | All Conditions (Cold Start) | `0.8000` | `0.6667` | `0.7143` | `0.0000` | `1.0000` | `0.0000` | `+10.97R` |
+| **Day 5** | `no_memory` | `0.8000` | `0.6667` | `0.7143` | `0.0000` | `1.0000` | `0.0000` | `+10.97R` |
+| **Day 5** | `naive_rag` | `1.0000` | `0.8889` | `1.0000` | `0.8333` | `1.0000` | `0.0000` | `+12.52R` |
+| **Day 5** | **`hindsight`** | `0.9231` | `0.6667` | `0.8571` | `0.8333` | `1.0000` | **`0.3333`** | **`+13.42R`** |
+| **Day 20** | `naive_rag` | `1.0000` | `0.7778` | `1.0000` | `1.0000` | `1.0000` | `0.0000` | `+13.04R` |
+| **Day 20** | **`hindsight`** | **`1.0000`** | `0.7778` | **`1.0000`** | `0.8333` | `1.0000` | **`1.0000`** | `+13.04R` |
+| **Day 60** | `no_memory` | `0.8000` | `0.6667` | `0.7143` | `0.0000` | `1.0000` | `0.0000` | `+10.97R` |
+| **Day 60** | `naive_rag` | `0.9231` | `0.7778` | `0.8571` | `0.8333` | `1.0000` | `0.0000` | `+13.06R` |
+| **Day 60** | **`hindsight`** | **`0.9231`** | `0.6667` | **`0.8571`** | **`1.0000`** | `1.0000` | **`1.0000`** | **`+13.31R`** |
 
 ![3-Way F1 Learning Curve](eval/results/learning_curve_f1.png)
 
@@ -81,15 +80,16 @@ Averaged across **Ravi, Meera, Arjun** (`45` held-out decision points × `3` see
 ## Quickstart
 
 ```bash
-# 1. Install dependencies & configure environment
+# 1. Install pinned dependencies & configure environment
 pip install -r requirements.txt
 cp .env.example .env
 
 # 2. Generate deterministic 5m candles + 3 persona histories + 45 held-out eval points
 python -m sim.generate_data
 
-# 3. Run 3-way offline benchmark & regenerate high-DPI PNG charts
-python -m eval.run_eval --offline
+# 3. Run 3-way LIVE Cloud + Groq evaluation (checkpointed) or offline smoke check
+python -m eval.run_eval --live --horizons 0,5,20,60 --max-per-persona 3 --tpm-delay 10.0
+python -m eval.run_eval --offline   # isolated eval_offline_smoke.{csv,json}
 
 # 4. Run full automated verification suite (sim, guards, eval, FastAPI API)
 pytest -v
@@ -97,8 +97,8 @@ pytest -v
 # 5. Launch Dark OLED Terminal UI
 uvicorn backend.main:app --host 127.0.0.1 --port 8000
 
-# Optional: Seed Hindsight Cloud banks with consolidation
-python -m memory.load_history --all --wait-consolidation
+# Optional: Cleanly reset, re-seed & save Cloud consolidation proof
+python -m memory.load_history --all --reset-banks --wait-consolidation --save-proof
 ```
 
 ---
@@ -118,7 +118,7 @@ tiltshield/
 ├── tests/                # test_sim.py, test_guards.py, test_eval.py, test_api.py
 ├── backend/              # Binance exchange/testnet client & FastAPI backend
 ├── frontend/             # Dark OLED Terminal UI + interactive Plotly.js charts
-├── docs/                 # how_hindsight_is_used.md, architecture.md, demo_script.md
+├── docs/                 # how_hindsight_is_used.md, architecture.md, demo_script.md, band/, proof/
 ├── PLAN.md               # Master hackathon engineering specification
 ├── requirements.txt
 └── .env.example
@@ -130,3 +130,5 @@ tiltshield/
 - [How Hindsight Powers TiltShield](docs/how_hindsight_is_used.md)
 - [System Architecture & Resilience Guards](docs/architecture.md)
 - [60-Second Stage Demo Script & Judge Q&A](docs/demo_script.md)
+- [Hindsight Cloud Consolidation & Live Eval Proof](docs/proof/live_bank_stats.json)
+- [Band AI Desktop Capture Checklist](docs/band/README.md)

@@ -5,3 +5,4 @@ __pycache__/
 .pytest_cache/
 *.pyc
 eval/results/*.cache.json
+eval/results/eval_offline_smoke.*

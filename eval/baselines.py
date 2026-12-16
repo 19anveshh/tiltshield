@@ -92,7 +92,6 @@ class NaiveRagRetriever:
                         "date": day.date,
                         "type": "world",
                         "tags": [],
-                        "flaws_observed": list(day.flaws_observed),
                         "text": raw_chunk,
                     }
                 )
@@ -182,10 +181,7 @@ def seed_mirror_from_dataset(
             f"persona:{pid}",
             f"instrument:{persona.instrument}",
             "type:session",
-            *[f"flaw:{f.lower()}" for f in day.flaws_observed],
         ]
-        if day.is_blowup_day:
-            tags.append("blowup_day")
 
         gateway.mirror.retain(
             bank_id,
