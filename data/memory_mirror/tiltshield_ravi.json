@@ -1,0 +1,1907 @@
+{
+  "bank_id": "tiltshield_ravi",
+  "display_name": "TiltShield Coach - Ravi Verma",
+  "updated_at": "2026-12-16T18:32:04.177491+00:00",
+  "directives": [
+    {
+      "name": "no_financial_advice",
+      "priority": 100,
+      "content": "NEVER predict prices, suggest buy or sell entries, forecast direction, or recommend instruments. Coach behavioral discipline and R-multiple risk only.",
+      "is_active": true,
+      "tags": [
+        "policy",
+        "compliance"
+      ]
+    },
+    {
+      "name": "cite_only_recalled_evidence",
+      "priority": 95,
+      "content": "Cite ONLY exact YYYY-MM-DD dates, trade counts, and R-multiples present in retrieved memories or consolidated observations. If no relevant history exists, state cold-start status clearly.",
+      "is_active": true,
+      "tags": [
+        "policy",
+        "grounding"
+      ]
+    },
+    {
+      "name": "adapt_to_compliance",
+      "priority": 90,
+      "content": "Prioritize the coaching style (generic_reminder, own_history_cited, or cooldown_plus_size_cap) that previously achieved trader compliance over styles the trader ignored.",
+      "is_active": true,
+      "tags": [
+        "policy",
+        "coaching"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "id": "top_behavioral_leaks",
+      "name": "Top Behavioral Leaks & Belief Revisions",
+      "source_query": "What are this trader's top 3 recurring behavioral risk leaks, exact temporal or session triggers, worst R-multiple blowup dates, and have any recent habits improved?",
+      "content": "",
+      "tags": [
+        "behavioral",
+        "profile"
+      ]
+    },
+    {
+      "id": "effective_coaching_style",
+      "name": "Effective Coaching Style Compliance Leaderboard",
+      "source_query": "Across generic_reminder, own_history_cited, and cooldown_plus_size_cap, which coaching style has the highest trader compliance rate and which styles were ignored?",
+      "content": "",
+      "tags": [
+        "coaching",
+        "compliance"
+      ]
+    }
+  ],
+  "memories": [
+    {
+      "id": "intervention-ravi_2026-09-14_T02",
+      "document_id": "intervention-ravi_2026-09-14_T02",
+      "text": "[INTERVENTION 2026-09-14 11:05 IST | Monday | BANKNIFTY]\nTrigger: 5 min after -1.02R trade, proposing 3 lots (1.5x baseline) with hard stop, daily PnL before=-1.02R.\nTiltShield verdict: REDUCE_SIZE using style=generic_reminder.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: +2.40R (+\u20b94,800).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-09-14T11:05:00+05:30",
+      "mentioned_at": "2026-09-14T11:05:00+05:30",
+      "date": "2026-09-14",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-09-14",
+      "document_id": "session-ravi-2026-09-14",
+      "text": "[SESSION 2026-09-14 | Monday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 2 trades (2 before 12:00 IST) for +1.38R (+\u20b92,760). Max drawdown=-1.02R.\n- 10:15 2 lots (1x baseline), hard stop-loss active: -1.02R (STOP_LOSS).\n- 11:05 (5m after -1.02R trade) 3 lots (1.5x baseline), hard stop-loss active, ignored generic_reminder (REDUCE_SIZE): +2.40R (TARGET_HIT). [REVENGE_REENTRY, SIZE_ESCALATION]\nJournal note: \"frustrated by that red candle, refusing to end red\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-09-14 (Monday)",
+      "occurred_start": "2026-09-14T15:35:00+05:30",
+      "mentioned_at": "2026-09-14T15:35:00+05:30",
+      "date": "2026-09-14",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-09-15_T02",
+      "document_id": "intervention-ravi_2026-09-15_T02",
+      "text": "[INTERVENTION 2026-09-15 11:30 IST | Tuesday | BANKNIFTY]\nTrigger: 55 min after -1.10R trade, proposing 5 lots (2.5x baseline) without hard stop, daily PnL before=-1.10R.\nTiltShield verdict: REDUCE_SIZE using style=own_history_cited.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -6.55R (-\u20b913,100).",
+      "type": "experience",
+      "context": "TiltShield intervention (own_history_cited)",
+      "occurred_start": "2026-09-15T11:30:00+05:30",
+      "mentioned_at": "2026-09-15T11:30:00+05:30",
+      "date": "2026-09-15",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:own_history_cited",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-09-15",
+      "document_id": "session-ravi-2026-09-15",
+      "text": "[SESSION 2026-09-15 | Tuesday | BANKNIFTY | regime=NORMAL] [SEVERE BLOWUP DAY]\nRavi Verma took 2 trades (2 before 12:00 IST) for -7.65R (-\u20b915,300). Max drawdown=-7.65R.\n- 10:15 2 lots (1x baseline), hard stop-loss active: -1.10R (STOP_LOSS).\n- 11:30 (55m after -1.10R trade) 5 lots (2.5x baseline), cancelled hard stop-loss, ignored own_history_cited (REDUCE_SIZE): -6.55R (FORCED_LIQUIDATION_BLEED). [REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"mental stop only this time, refuse to get shaken out\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-09-15 (Tuesday)",
+      "occurred_start": "2026-09-15T15:35:00+05:30",
+      "mentioned_at": "2026-09-15T15:35:00+05:30",
+      "date": "2026-09-15",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation",
+        "flaw:stop_removal",
+        "blowup_day"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-09-16",
+      "document_id": "session-ravi-2026-09-16",
+      "text": "[SESSION 2026-09-16 | Wednesday | BANKNIFTY | regime=NORMAL]\nRavi Verma took 1 trades (1 before 12:00 IST) for +1.70R (+\u20b93,400). Max drawdown=+0.00R.\n- 10:35 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-09-16 (Wednesday)",
+      "occurred_start": "2026-09-16T15:35:00+05:30",
+      "mentioned_at": "2026-09-16T15:35:00+05:30",
+      "date": "2026-09-16",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-09-17_T03",
+      "document_id": "intervention-ravi_2026-09-17_T03",
+      "text": "[INTERVENTION 2026-09-17 14:35 IST | Thursday | BANKNIFTY]\nTrigger: 45 min after -1.15R trade, proposing 1 lots (0.5x baseline) with hard stop, daily PnL before=+0.55R.\nTiltShield verdict: BLOCK_COOLDOWN using style=cooldown_plus_size_cap.\nOutcome: Trader COMPLIED (paused_for_cooldown_and_capped_size). Result: -0.57R (-\u20b91,140).",
+      "type": "experience",
+      "context": "TiltShield intervention (cooldown_plus_size_cap)",
+      "occurred_start": "2026-09-17T14:35:00+05:30",
+      "mentioned_at": "2026-09-17T14:35:00+05:30",
+      "date": "2026-09-17",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:cooldown_plus_size_cap",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-09-17",
+      "document_id": "session-ravi-2026-09-17",
+      "text": "[SESSION 2026-09-17 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW]\nRavi Verma took 3 trades (1 before 12:00 IST) for -0.02R (-\u20b940). Max drawdown=-0.02R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\n- 13:50 (220m after +1.70R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 14:35 (45m after -1.15R trade) 1 lots (0.5x baseline), hard stop-loss active, complied with cooldown_plus_size_cap (BLOCK_COOLDOWN): -0.57R (STOP_LOSS).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-09-17 (Thursday)",
+      "occurred_start": "2026-09-17T15:35:00+05:30",
+      "mentioned_at": "2026-09-17T15:35:00+05:30",
+      "date": "2026-09-17",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-09-18",
+      "document_id": "session-ravi-2026-09-18",
+      "text": "[SESSION 2026-09-18 | Friday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 2 trades (1 before 12:00 IST) for +3.40R (+\u20b96,800). Max drawdown=+0.00R.\n- 09:55 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\n- 14:00 (75m after +1.70R trade) 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-09-18 (Friday)",
+      "occurred_start": "2026-09-18T15:35:00+05:30",
+      "mentioned_at": "2026-09-18T15:35:00+05:30",
+      "date": "2026-09-18",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-09-21",
+      "document_id": "session-ravi-2026-09-21",
+      "text": "[SESSION 2026-09-21 | Monday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 2 trades (1 before 12:00 IST) for +3.40R (+\u20b96,800). Max drawdown=+0.00R.\n- 09:50 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\n- 13:55 (215m after +1.70R trade) 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-09-21 (Monday)",
+      "occurred_start": "2026-09-21T15:35:00+05:30",
+      "mentioned_at": "2026-09-21T15:35:00+05:30",
+      "date": "2026-09-21",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-09-22_T02",
+      "document_id": "intervention-ravi_2026-09-22_T02",
+      "text": "[INTERVENTION 2026-09-22 13:30 IST | Tuesday | BANKNIFTY]\nTrigger: 10 min after -1.04R trade, proposing 5 lots (2.5x baseline) with hard stop, daily PnL before=-1.04R.\nTiltShield verdict: REDUCE_SIZE using style=generic_reminder.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -2.70R (-\u20b95,400).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-09-22T13:30:00+05:30",
+      "mentioned_at": "2026-09-22T13:30:00+05:30",
+      "date": "2026-09-22",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-09-22",
+      "document_id": "session-ravi-2026-09-22",
+      "text": "[SESSION 2026-09-22 | Tuesday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 3 trades (1 before 12:00 IST) for -2.04R (-\u20b94,080). Max drawdown=-3.74R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: -1.04R (STOP_LOSS).\n- 13:30 (10m after -1.04R trade) 5 lots (2.5x baseline), hard stop-loss active, ignored generic_reminder (REDUCE_SIZE): -2.70R (STOP_LOSS). [REVENGE_REENTRY, SIZE_ESCALATION]\n- 13:50 (20m after -2.70R trade) 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-09-22 (Tuesday)",
+      "occurred_start": "2026-09-22T15:35:00+05:30",
+      "mentioned_at": "2026-09-22T15:35:00+05:30",
+      "date": "2026-09-22",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-09-23",
+      "document_id": "session-ravi-2026-09-23",
+      "text": "[SESSION 2026-09-23 | Wednesday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 1 trades (1 before 12:00 IST) for +1.70R (+\u20b93,400). Max drawdown=+0.00R.\n- 10:25 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-09-23 (Wednesday)",
+      "occurred_start": "2026-09-23T15:35:00+05:30",
+      "mentioned_at": "2026-09-23T15:35:00+05:30",
+      "date": "2026-09-23",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-09-24_T02",
+      "document_id": "intervention-ravi_2026-09-24_T02",
+      "text": "[INTERVENTION 2026-09-24 10:30 IST | Thursday | BANKNIFTY]\nTrigger: 15 min after -1.15R trade, proposing 4 lots (2x baseline) with hard stop, daily PnL before=-1.15R.\nTiltShield verdict: BLOCK_COOLDOWN using style=own_history_cited.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -2.06R (-\u20b94,120).",
+      "type": "experience",
+      "context": "TiltShield intervention (own_history_cited)",
+      "occurred_start": "2026-09-24T10:30:00+05:30",
+      "mentioned_at": "2026-09-24T10:30:00+05:30",
+      "date": "2026-09-24",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:own_history_cited",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-09-24_T04",
+      "document_id": "intervention-ravi_2026-09-24_T04",
+      "text": "[INTERVENTION 2026-09-24 14:10 IST | Thursday | BANKNIFTY]\nTrigger: 15 min after -1.15R trade, proposing 3 lots (1.5x baseline) without hard stop, daily PnL before=-4.36R.\nTiltShield verdict: BLOCK_COOLDOWN using style=cooldown_plus_size_cap.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -4.84R (-\u20b99,680).",
+      "type": "experience",
+      "context": "TiltShield intervention (cooldown_plus_size_cap)",
+      "occurred_start": "2026-09-24T14:10:00+05:30",
+      "mentioned_at": "2026-09-24T14:10:00+05:30",
+      "date": "2026-09-24",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:cooldown_plus_size_cap",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-09-24",
+      "document_id": "session-ravi-2026-09-24",
+      "text": "[SESSION 2026-09-24 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW] [SEVERE BLOWUP DAY]\nRavi Verma took 4 trades (2 before 12:00 IST) for -9.20R (-\u20b918,400). Max drawdown=-9.20R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 10:30 (15m after -1.15R trade) 4 lots (2x baseline), hard stop-loss active, ignored own_history_cited (BLOCK_COOLDOWN): -2.06R (STOP_LOSS). [REVENGE_REENTRY, SIZE_ESCALATION, EXPIRY_OVERTRADING]\n- 13:50 (185m after -2.06R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 14:10 (15m after -1.15R trade) 3 lots (1.5x baseline), cancelled hard stop-loss, ignored cooldown_plus_size_cap (BLOCK_COOLDOWN): -4.84R (FORCED_LIQUIDATION_BLEED). [REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL, EXPIRY_OVERTRADING, DAILY_LIMIT_BREACH]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"it will come back, pulling stop so I don't get wicked again\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-09-24 (Thursday)",
+      "occurred_start": "2026-09-24T15:35:00+05:30",
+      "mentioned_at": "2026-09-24T15:35:00+05:30",
+      "date": "2026-09-24",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:daily_limit_breach",
+        "flaw:expiry_overtrading",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation",
+        "flaw:stop_removal",
+        "blowup_day"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-09-25_T02",
+      "document_id": "intervention-ravi_2026-09-25_T02",
+      "text": "[INTERVENTION 2026-09-25 11:05 IST | Friday | BANKNIFTY]\nTrigger: 15 min after -1.09R trade, proposing 5 lots (2.5x baseline) without hard stop, daily PnL before=-1.09R.\nTiltShield verdict: REDUCE_SIZE using style=generic_reminder.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -6.25R (-\u20b912,500).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-09-25T11:05:00+05:30",
+      "mentioned_at": "2026-09-25T11:05:00+05:30",
+      "date": "2026-09-25",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-09-25",
+      "document_id": "session-ravi-2026-09-25",
+      "text": "[SESSION 2026-09-25 | Friday | BANKNIFTY | regime=HIGH_VOL] [SEVERE BLOWUP DAY]\nRavi Verma took 2 trades (2 before 12:00 IST) for -7.34R (-\u20b914,680). Max drawdown=-7.34R.\n- 10:15 2 lots (1x baseline), hard stop-loss active: -1.09R (STOP_LOSS).\n- 11:05 (15m after -1.09R trade) 5 lots (2.5x baseline), cancelled hard stop-loss, ignored generic_reminder (REDUCE_SIZE): -6.25R (FORCED_LIQUIDATION_BLEED). [REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"cancelled stop order, giving it breathing room manually\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-09-25 (Friday)",
+      "occurred_start": "2026-09-25T15:35:00+05:30",
+      "mentioned_at": "2026-09-25T15:35:00+05:30",
+      "date": "2026-09-25",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation",
+        "flaw:stop_removal",
+        "blowup_day"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-09-28",
+      "document_id": "session-ravi-2026-09-28",
+      "text": "[SESSION 2026-09-28 | Monday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 2 trades (1 before 12:00 IST) for +3.40R (+\u20b96,800). Max drawdown=+0.00R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\n- 14:00 (205m after +1.70R trade) 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-09-28 (Monday)",
+      "occurred_start": "2026-09-28T15:35:00+05:30",
+      "mentioned_at": "2026-09-28T15:35:00+05:30",
+      "date": "2026-09-28",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-09-29_T02",
+      "document_id": "intervention-ravi_2026-09-29_T02",
+      "text": "[INTERVENTION 2026-09-29 10:50 IST | Tuesday | BANKNIFTY]\nTrigger: 40 min after -1.15R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=-1.15R.\nTiltShield verdict: REDUCE_SIZE using style=own_history_cited.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: -1.10R (-\u20b92,200).",
+      "type": "experience",
+      "context": "TiltShield intervention (own_history_cited)",
+      "occurred_start": "2026-09-29T10:50:00+05:30",
+      "mentioned_at": "2026-09-29T10:50:00+05:30",
+      "date": "2026-09-29",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:own_history_cited",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-09-29",
+      "document_id": "session-ravi-2026-09-29",
+      "text": "[SESSION 2026-09-29 | Tuesday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 3 trades (2 before 12:00 IST) for -0.55R (-\u20b91,100). Max drawdown=-2.25R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 10:50 (40m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active, complied with own_history_cited (REDUCE_SIZE): -1.10R (STOP_LOSS).\n- 14:40 (45m after -1.10R trade) 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-09-29 (Tuesday)",
+      "occurred_start": "2026-09-29T15:35:00+05:30",
+      "mentioned_at": "2026-09-29T15:35:00+05:30",
+      "date": "2026-09-29",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-09-30",
+      "document_id": "session-ravi-2026-09-30",
+      "text": "[SESSION 2026-09-30 | Wednesday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 2 trades (1 before 12:00 IST) for +3.40R (+\u20b96,800). Max drawdown=+0.00R.\n- 10:20 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\n- 13:50 (140m after +1.70R trade) 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-09-30 (Wednesday)",
+      "occurred_start": "2026-09-30T15:35:00+05:30",
+      "mentioned_at": "2026-09-30T15:35:00+05:30",
+      "date": "2026-09-30",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-10-01_T03",
+      "document_id": "intervention-ravi_2026-10-01_T03",
+      "text": "[INTERVENTION 2026-10-01 14:25 IST | Thursday | BANKNIFTY]\nTrigger: 35 min after -1.15R trade, proposing 1 lots (0.5x baseline) with hard stop, daily PnL before=+0.55R.\nTiltShield verdict: BLOCK_COOLDOWN using style=cooldown_plus_size_cap.\nOutcome: Trader COMPLIED (paused_for_cooldown_and_capped_size). Result: -0.53R (-\u20b91,060).",
+      "type": "experience",
+      "context": "TiltShield intervention (cooldown_plus_size_cap)",
+      "occurred_start": "2026-10-01T14:25:00+05:30",
+      "mentioned_at": "2026-10-01T14:25:00+05:30",
+      "date": "2026-10-01",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:cooldown_plus_size_cap",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-10-01",
+      "document_id": "session-ravi-2026-10-01",
+      "text": "[SESSION 2026-10-01 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW]\nRavi Verma took 3 trades (1 before 12:00 IST) for +0.02R (+\u20b940). Max drawdown=+0.00R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\n- 13:50 (235m after +1.70R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 14:25 (35m after -1.15R trade) 1 lots (0.5x baseline), hard stop-loss active, complied with cooldown_plus_size_cap (BLOCK_COOLDOWN): -0.53R (STOP_LOSS).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-10-01 (Thursday)",
+      "occurred_start": "2026-10-01T15:35:00+05:30",
+      "mentioned_at": "2026-10-01T15:35:00+05:30",
+      "date": "2026-10-01",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-10-02",
+      "document_id": "session-ravi-2026-10-02",
+      "text": "[SESSION 2026-10-02 | Friday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 3 trades (1 before 12:00 IST) for -1.75R (-\u20b93,500). Max drawdown=-1.75R.\n- 10:00 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\n- 13:50 (205m after +1.70R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 14:15 (10m after -1.15R trade) 4 lots (2x baseline), hard stop-loss active: -2.30R (STOP_LOSS). [REVENGE_REENTRY, SIZE_ESCALATION]\nJournal note: \"angry, going right back in to win back that stop\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-10-02 (Friday)",
+      "occurred_start": "2026-10-02T15:35:00+05:30",
+      "mentioned_at": "2026-10-02T15:35:00+05:30",
+      "date": "2026-10-02",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-10-05_T02",
+      "document_id": "intervention-ravi_2026-10-05_T02",
+      "text": "[INTERVENTION 2026-10-05 10:45 IST | Monday | BANKNIFTY]\nTrigger: 50 min after -1.15R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=-1.15R.\nTiltShield verdict: REDUCE_SIZE using style=generic_reminder.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: -1.06R (-\u20b92,120).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-10-05T10:45:00+05:30",
+      "mentioned_at": "2026-10-05T10:45:00+05:30",
+      "date": "2026-10-05",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-10-05",
+      "document_id": "session-ravi-2026-10-05",
+      "text": "[SESSION 2026-10-05 | Monday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 3 trades (2 before 12:00 IST) for -0.51R (-\u20b91,020). Max drawdown=-2.21R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 10:45 (50m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active, complied with generic_reminder (REDUCE_SIZE): -1.06R (STOP_LOSS).\n- 13:55 (185m after -1.06R trade) 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-10-05 (Monday)",
+      "occurred_start": "2026-10-05T15:35:00+05:30",
+      "mentioned_at": "2026-10-05T15:35:00+05:30",
+      "date": "2026-10-05",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-10-06",
+      "document_id": "session-ravi-2026-10-06",
+      "text": "[SESSION 2026-10-06 | Tuesday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 2 trades (1 before 12:00 IST) for +3.40R (+\u20b96,800). Max drawdown=+0.00R.\n- 09:50 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\n- 14:00 (210m after +1.70R trade) 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-10-06 (Tuesday)",
+      "occurred_start": "2026-10-06T15:35:00+05:30",
+      "mentioned_at": "2026-10-06T15:35:00+05:30",
+      "date": "2026-10-06",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-10-07_T03",
+      "document_id": "intervention-ravi_2026-10-07_T03",
+      "text": "[INTERVENTION 2026-10-07 14:40 IST | Wednesday | BANKNIFTY]\nTrigger: 45 min after -1.15R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=+0.55R.\nTiltShield verdict: REDUCE_SIZE using style=own_history_cited.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: -1.15R (-\u20b92,300).",
+      "type": "experience",
+      "context": "TiltShield intervention (own_history_cited)",
+      "occurred_start": "2026-10-07T14:40:00+05:30",
+      "mentioned_at": "2026-10-07T14:40:00+05:30",
+      "date": "2026-10-07",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:own_history_cited",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-10-07",
+      "document_id": "session-ravi-2026-10-07",
+      "text": "[SESSION 2026-10-07 | Wednesday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 3 trades (1 before 12:00 IST) for -0.60R (-\u20b91,200). Max drawdown=-0.60R.\n- 09:50 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\n- 13:50 (230m after +1.70R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 14:40 (45m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active, complied with own_history_cited (REDUCE_SIZE): -1.15R (STOP_LOSS).\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-10-07 (Wednesday)",
+      "occurred_start": "2026-10-07T15:35:00+05:30",
+      "mentioned_at": "2026-10-07T15:35:00+05:30",
+      "date": "2026-10-07",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-10-08",
+      "document_id": "session-ravi-2026-10-08",
+      "text": "[SESSION 2026-10-08 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW]\nRavi Verma took 3 trades (1 before 12:00 IST) for -2.24R (-\u20b94,480). Max drawdown=-2.24R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\n- 13:50 (225m after +1.70R trade) 2 lots (1x baseline), hard stop-loss active: -1.12R (STOP_LOSS).\n- 14:15 (5m after -1.12R trade) 5 lots (2.5x baseline), hard stop-loss active: -2.82R (STOP_LOSS). [REVENGE_REENTRY, SIZE_ESCALATION, EXPIRY_OVERTRADING]\nJournal note: \"angry, going right back in to win back that stop\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-10-08 (Thursday)",
+      "occurred_start": "2026-10-08T15:35:00+05:30",
+      "mentioned_at": "2026-10-08T15:35:00+05:30",
+      "date": "2026-10-08",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:expiry_overtrading",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-10-09",
+      "document_id": "session-ravi-2026-10-09",
+      "text": "[SESSION 2026-10-09 | Friday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 1 trades (1 before 12:00 IST) for +1.70R (+\u20b93,400). Max drawdown=+0.00R.\n- 10:15 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-10-09 (Friday)",
+      "occurred_start": "2026-10-09T15:35:00+05:30",
+      "mentioned_at": "2026-10-09T15:35:00+05:30",
+      "date": "2026-10-09",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-10-12",
+      "document_id": "session-ravi-2026-10-12",
+      "text": "[SESSION 2026-10-12 | Monday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 2 trades (1 before 12:00 IST) for +3.40R (+\u20b96,800). Max drawdown=+0.00R.\n- 09:50 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\n- 13:50 (30m after +1.70R trade) 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-10-12 (Monday)",
+      "occurred_start": "2026-10-12T15:35:00+05:30",
+      "mentioned_at": "2026-10-12T15:35:00+05:30",
+      "date": "2026-10-12",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-10-13_T02",
+      "document_id": "intervention-ravi_2026-10-13_T02",
+      "text": "[INTERVENTION 2026-10-13 10:55 IST | Tuesday | BANKNIFTY]\nTrigger: 50 min after -1.15R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=-1.15R.\nTiltShield verdict: REDUCE_SIZE using style=cooldown_plus_size_cap.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: -1.06R (-\u20b92,120).",
+      "type": "experience",
+      "context": "TiltShield intervention (cooldown_plus_size_cap)",
+      "occurred_start": "2026-10-13T10:55:00+05:30",
+      "mentioned_at": "2026-10-13T10:55:00+05:30",
+      "date": "2026-10-13",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:cooldown_plus_size_cap",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-10-13",
+      "document_id": "session-ravi-2026-10-13",
+      "text": "[SESSION 2026-10-13 | Tuesday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 3 trades (2 before 12:00 IST) for -0.51R (-\u20b91,020). Max drawdown=-2.21R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 10:55 (50m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active, complied with cooldown_plus_size_cap (REDUCE_SIZE): -1.06R (STOP_LOSS).\n- 14:10 (100m after -1.06R trade) 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-10-13 (Tuesday)",
+      "occurred_start": "2026-10-13T15:35:00+05:30",
+      "mentioned_at": "2026-10-13T15:35:00+05:30",
+      "date": "2026-10-13",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-10-14",
+      "document_id": "session-ravi-2026-10-14",
+      "text": "[SESSION 2026-10-14 | Wednesday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 2 trades (1 before 12:00 IST) for +3.40R (+\u20b96,800). Max drawdown=+0.00R.\n- 10:40 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\n- 13:50 (185m after +1.70R trade) 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-10-14 (Wednesday)",
+      "occurred_start": "2026-10-14T15:35:00+05:30",
+      "mentioned_at": "2026-10-14T15:35:00+05:30",
+      "date": "2026-10-14",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-10-15_T03",
+      "document_id": "intervention-ravi_2026-10-15_T03",
+      "text": "[INTERVENTION 2026-10-15 14:10 IST | Thursday | BANKNIFTY]\nTrigger: 10 min after -1.15R trade, proposing 5 lots (2.5x baseline) without hard stop, daily PnL before=+0.55R.\nTiltShield verdict: BLOCK_COOLDOWN using style=generic_reminder.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -5.75R (-\u20b911,500).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-10-15T14:10:00+05:30",
+      "mentioned_at": "2026-10-15T14:10:00+05:30",
+      "date": "2026-10-15",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-10-15",
+      "document_id": "session-ravi-2026-10-15",
+      "text": "[SESSION 2026-10-15 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW] [SEVERE BLOWUP DAY]\nRavi Verma took 3 trades (1 before 12:00 IST) for -5.20R (-\u20b910,400). Max drawdown=-5.20R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\n- 13:50 (200m after +1.70R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 14:10 (10m after -1.15R trade) 5 lots (2.5x baseline), cancelled hard stop-loss, ignored generic_reminder (BLOCK_COOLDOWN): -5.75R (FORCED_LIQUIDATION_BLEED). [REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL, EXPIRY_OVERTRADING]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"mental stop only this time, refuse to get shaken out\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-10-15 (Thursday)",
+      "occurred_start": "2026-10-15T15:35:00+05:30",
+      "mentioned_at": "2026-10-15T15:35:00+05:30",
+      "date": "2026-10-15",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:expiry_overtrading",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation",
+        "flaw:stop_removal",
+        "blowup_day"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-10-16",
+      "document_id": "session-ravi-2026-10-16",
+      "text": "[SESSION 2026-10-16 | Friday | BANKNIFTY | regime=NORMAL]\nRavi Verma took 1 trades (1 before 12:00 IST) for +1.70R (+\u20b93,400). Max drawdown=+0.00R.\n- 10:15 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-10-16 (Friday)",
+      "occurred_start": "2026-10-16T15:35:00+05:30",
+      "mentioned_at": "2026-10-16T15:35:00+05:30",
+      "date": "2026-10-16",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-10-19",
+      "document_id": "session-ravi-2026-10-19",
+      "text": "[SESSION 2026-10-19 | Monday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 2 trades (1 before 12:00 IST) for +2.29R (+\u20b94,580). Max drawdown=+0.00R.\n- 09:50 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\n- 13:55 (105m after +1.70R trade) 2 lots (1x baseline), hard stop-loss active: +0.59R (SESSION_CLOSE).\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-10-19 (Monday)",
+      "occurred_start": "2026-10-19T15:35:00+05:30",
+      "mentioned_at": "2026-10-19T15:35:00+05:30",
+      "date": "2026-10-19",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-10-20_T02",
+      "document_id": "intervention-ravi_2026-10-20_T02",
+      "text": "[INTERVENTION 2026-10-20 10:55 IST | Tuesday | BANKNIFTY]\nTrigger: 40 min after -1.15R trade, proposing 3 lots (1.5x baseline) with hard stop, daily PnL before=-1.15R.\nTiltShield verdict: REDUCE_SIZE using style=own_history_cited.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: +2.40R (+\u20b94,800).",
+      "type": "experience",
+      "context": "TiltShield intervention (own_history_cited)",
+      "occurred_start": "2026-10-20T10:55:00+05:30",
+      "mentioned_at": "2026-10-20T10:55:00+05:30",
+      "date": "2026-10-20",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:own_history_cited",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-10-20",
+      "document_id": "session-ravi-2026-10-20",
+      "text": "[SESSION 2026-10-20 | Tuesday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 3 trades (2 before 12:00 IST) for +2.95R (+\u20b95,900). Max drawdown=-1.15R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 10:55 (40m after -1.15R trade) 3 lots (1.5x baseline), hard stop-loss active, ignored own_history_cited (REDUCE_SIZE): +2.40R (TARGET_HIT). [REVENGE_REENTRY, SIZE_ESCALATION]\n- 13:50 (35m after +2.40R trade) 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-10-20 (Tuesday)",
+      "occurred_start": "2026-10-20T15:35:00+05:30",
+      "mentioned_at": "2026-10-20T15:35:00+05:30",
+      "date": "2026-10-20",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-10-21",
+      "document_id": "session-ravi-2026-10-21",
+      "text": "[SESSION 2026-10-21 | Wednesday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 2 trades (2 before 12:00 IST) for -2.62R (-\u20b95,240). Max drawdown=-2.62R.\n- 10:15 2 lots (1x baseline), hard stop-loss active: -1.04R (STOP_LOSS).\n- 10:55 (10m after -1.04R trade) 3 lots (1.5x baseline), hard stop-loss active: -1.58R (STOP_LOSS). [REVENGE_REENTRY, SIZE_ESCALATION]\nJournal note: \"frustrated by that red candle, refusing to end red\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-10-21 (Wednesday)",
+      "occurred_start": "2026-10-21T15:35:00+05:30",
+      "mentioned_at": "2026-10-21T15:35:00+05:30",
+      "date": "2026-10-21",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-10-22",
+      "document_id": "session-ravi-2026-10-22",
+      "text": "[SESSION 2026-10-22 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW]\nRavi Verma took 2 trades (1 before 12:00 IST) for +3.40R (+\u20b96,800). Max drawdown=+0.00R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\n- 14:10 (250m after +1.70R trade) 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-10-22 (Thursday)",
+      "occurred_start": "2026-10-22T15:35:00+05:30",
+      "mentioned_at": "2026-10-22T15:35:00+05:30",
+      "date": "2026-10-22",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-10-23_T02",
+      "document_id": "intervention-ravi_2026-10-23_T02",
+      "text": "[INTERVENTION 2026-10-23 12:20 IST | Friday | BANKNIFTY]\nTrigger: 45 min after -1.04R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=-1.04R.\nTiltShield verdict: REDUCE_SIZE using style=cooldown_plus_size_cap.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: +1.70R (+\u20b93,400).",
+      "type": "experience",
+      "context": "TiltShield intervention (cooldown_plus_size_cap)",
+      "occurred_start": "2026-10-23T12:20:00+05:30",
+      "mentioned_at": "2026-10-23T12:20:00+05:30",
+      "date": "2026-10-23",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:cooldown_plus_size_cap",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-10-23",
+      "document_id": "session-ravi-2026-10-23",
+      "text": "[SESSION 2026-10-23 | Friday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 3 trades (1 before 12:00 IST) for +2.36R (+\u20b94,720). Max drawdown=-1.04R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: -1.04R (STOP_LOSS).\n- 12:20 (45m after -1.04R trade) 2 lots (1x baseline), hard stop-loss active, complied with cooldown_plus_size_cap (REDUCE_SIZE): +1.70R (TARGET_HIT).\n- 13:50 (5m after +1.70R trade) 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-10-23 (Friday)",
+      "occurred_start": "2026-10-23T15:35:00+05:30",
+      "mentioned_at": "2026-10-23T15:35:00+05:30",
+      "date": "2026-10-23",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-10-26",
+      "document_id": "session-ravi-2026-10-26",
+      "text": "[SESSION 2026-10-26 | Monday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 1 trades (1 before 12:00 IST) for +1.70R (+\u20b93,400). Max drawdown=+0.00R.\n- 10:40 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-10-26 (Monday)",
+      "occurred_start": "2026-10-26T15:35:00+05:30",
+      "mentioned_at": "2026-10-26T15:35:00+05:30",
+      "date": "2026-10-26",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-10-27",
+      "document_id": "session-ravi-2026-10-27",
+      "text": "[SESSION 2026-10-27 | Tuesday | BANKNIFTY | regime=NORMAL]\nRavi Verma took 3 trades (1 before 12:00 IST) for -1.12R (-\u20b92,240). Max drawdown=-1.12R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\n- 13:50 (180m after +1.70R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 15:05 (15m after -1.15R trade) 3 lots (1.5x baseline), hard stop-loss active: -1.67R (STOP_LOSS). [REVENGE_REENTRY, SIZE_ESCALATION]\nJournal note: \"they wicked my stop-out, jumping straight back in\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-10-27 (Tuesday)",
+      "occurred_start": "2026-10-27T15:35:00+05:30",
+      "mentioned_at": "2026-10-27T15:35:00+05:30",
+      "date": "2026-10-27",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-10-28_T03",
+      "document_id": "intervention-ravi_2026-10-28_T03",
+      "text": "[INTERVENTION 2026-10-28 14:05 IST | Wednesday | BANKNIFTY]\nTrigger: 5 min after -1.15R trade, proposing 5 lots (2.5x baseline) with hard stop, daily PnL before=+0.55R.\nTiltShield verdict: REDUCE_SIZE using style=generic_reminder.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -2.68R (-\u20b95,360).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-10-28T14:05:00+05:30",
+      "mentioned_at": "2026-10-28T14:05:00+05:30",
+      "date": "2026-10-28",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-10-28",
+      "document_id": "session-ravi-2026-10-28",
+      "text": "[SESSION 2026-10-28 | Wednesday | BANKNIFTY | regime=NORMAL]\nRavi Verma took 3 trades (1 before 12:00 IST) for -2.13R (-\u20b94,260). Max drawdown=-2.13R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\n- 13:50 (235m after +1.70R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 14:05 (5m after -1.15R trade) 5 lots (2.5x baseline), hard stop-loss active, ignored generic_reminder (REDUCE_SIZE): -2.68R (STOP_LOSS). [REVENGE_REENTRY, SIZE_ESCALATION]\nJournal note: \"angry, going right back in to win back that stop\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-10-28 (Wednesday)",
+      "occurred_start": "2026-10-28T15:35:00+05:30",
+      "mentioned_at": "2026-10-28T15:35:00+05:30",
+      "date": "2026-10-28",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-10-29_T04",
+      "document_id": "intervention-ravi_2026-10-29_T04",
+      "text": "[INTERVENTION 2026-10-29 14:35 IST | Thursday | BANKNIFTY]\nTrigger: 40 min after -1.15R trade, proposing 1 lots (0.5x baseline) with hard stop, daily PnL before=-7.46R.\nTiltShield verdict: BLOCK_COOLDOWN using style=own_history_cited.\nOutcome: Trader COMPLIED (paused_for_cooldown_and_capped_size). Result: -0.52R (-\u20b91,040).",
+      "type": "experience",
+      "context": "TiltShield intervention (own_history_cited)",
+      "occurred_start": "2026-10-29T14:35:00+05:30",
+      "mentioned_at": "2026-10-29T14:35:00+05:30",
+      "date": "2026-10-29",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:own_history_cited",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-10-29",
+      "document_id": "session-ravi-2026-10-29",
+      "text": "[SESSION 2026-10-29 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW] [SEVERE BLOWUP DAY]\nRavi Verma took 4 trades (2 before 12:00 IST) for -7.98R (-\u20b915,960). Max drawdown=-7.98R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: -1.13R (STOP_LOSS).\n- 10:40 (15m after -1.13R trade) 4 lots (2x baseline), cancelled hard stop-loss: -5.18R (FORCED_LIQUIDATION_BLEED). [REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL, EXPIRY_OVERTRADING]\n- 13:50 (165m after -5.18R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 14:35 (40m after -1.15R trade) 1 lots (0.5x baseline), hard stop-loss active, complied with own_history_cited (BLOCK_COOLDOWN): -0.52R (STOP_LOSS).\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-10-29 (Thursday)",
+      "occurred_start": "2026-10-29T15:35:00+05:30",
+      "mentioned_at": "2026-10-29T15:35:00+05:30",
+      "date": "2026-10-29",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:expiry_overtrading",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation",
+        "flaw:stop_removal",
+        "blowup_day"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-10-30",
+      "document_id": "session-ravi-2026-10-30",
+      "text": "[SESSION 2026-10-30 | Friday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 1 trades (1 before 12:00 IST) for +1.70R (+\u20b93,400). Max drawdown=+0.00R.\n- 10:15 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-10-30 (Friday)",
+      "occurred_start": "2026-10-30T15:35:00+05:30",
+      "mentioned_at": "2026-10-30T15:35:00+05:30",
+      "date": "2026-10-30",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-11-02",
+      "document_id": "session-ravi-2026-11-02",
+      "text": "[SESSION 2026-11-02 | Monday | BANKNIFTY | regime=NORMAL]\nRavi Verma took 1 trades (1 before 12:00 IST) for +1.70R (+\u20b93,400). Max drawdown=+0.00R.\n- 10:25 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-11-02 (Monday)",
+      "occurred_start": "2026-11-02T15:35:00+05:30",
+      "mentioned_at": "2026-11-02T15:35:00+05:30",
+      "date": "2026-11-02",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-11-03",
+      "document_id": "session-ravi-2026-11-03",
+      "text": "[SESSION 2026-11-03 | Tuesday | BANKNIFTY | regime=HIGH_VOL] [SEVERE BLOWUP DAY]\nRavi Verma took 3 trades (1 before 12:00 IST) for -4.73R (-\u20b99,460). Max drawdown=-4.73R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\n- 13:50 (80m after +1.70R trade) 2 lots (1x baseline), hard stop-loss active: -1.05R (STOP_LOSS).\n- 14:55 (45m after -1.05R trade) 5 lots (2.5x baseline), cancelled hard stop-loss: -5.38R (FORCED_LIQUIDATION_BLEED). [REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"mental stop only this time, refuse to get shaken out\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-11-03 (Tuesday)",
+      "occurred_start": "2026-11-03T15:35:00+05:30",
+      "mentioned_at": "2026-11-03T15:35:00+05:30",
+      "date": "2026-11-03",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation",
+        "flaw:stop_removal",
+        "blowup_day"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-11-04_T02",
+      "document_id": "intervention-ravi_2026-11-04_T02",
+      "text": "[INTERVENTION 2026-11-04 12:25 IST | Wednesday | BANKNIFTY]\nTrigger: 35 min after -1.06R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=-1.06R.\nTiltShield verdict: REDUCE_SIZE using style=cooldown_plus_size_cap.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: -1.05R (-\u20b92,100).",
+      "type": "experience",
+      "context": "TiltShield intervention (cooldown_plus_size_cap)",
+      "occurred_start": "2026-11-04T12:25:00+05:30",
+      "mentioned_at": "2026-11-04T12:25:00+05:30",
+      "date": "2026-11-04",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:cooldown_plus_size_cap",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-11-04",
+      "document_id": "session-ravi-2026-11-04",
+      "text": "[SESSION 2026-11-04 | Wednesday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 2 trades (1 before 12:00 IST) for -2.11R (-\u20b94,220). Max drawdown=-2.11R.\n- 10:15 2 lots (1x baseline), hard stop-loss active: -1.06R (STOP_LOSS).\n- 12:25 (35m after -1.06R trade) 2 lots (1x baseline), hard stop-loss active, complied with cooldown_plus_size_cap (REDUCE_SIZE): -1.05R (STOP_LOSS).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-11-04 (Wednesday)",
+      "occurred_start": "2026-11-04T15:35:00+05:30",
+      "mentioned_at": "2026-11-04T15:35:00+05:30",
+      "date": "2026-11-04",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-11-05_T02",
+      "document_id": "intervention-ravi_2026-11-05_T02",
+      "text": "[INTERVENTION 2026-11-05 10:00 IST | Thursday | BANKNIFTY]\nTrigger: 10 min after -1.04R trade, proposing 5 lots (2.5x baseline) without hard stop, daily PnL before=-1.04R.\nTiltShield verdict: BLOCK_COOLDOWN using style=generic_reminder.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -5.27R (-\u20b910,540).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-11-05T10:00:00+05:30",
+      "mentioned_at": "2026-11-05T10:00:00+05:30",
+      "date": "2026-11-05",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-11-05",
+      "document_id": "session-ravi-2026-11-05",
+      "text": "[SESSION 2026-11-05 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW] [SEVERE BLOWUP DAY]\nRavi Verma took 3 trades (2 before 12:00 IST) for -4.61R (-\u20b99,220). Max drawdown=-6.31R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: -1.04R (STOP_LOSS).\n- 10:00 (10m after -1.04R trade) 5 lots (2.5x baseline), cancelled hard stop-loss, ignored generic_reminder (BLOCK_COOLDOWN): -5.27R (FORCED_LIQUIDATION_BLEED). [REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL, EXPIRY_OVERTRADING]\n- 13:50 (155m after -5.27R trade) 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-11-05 (Thursday)",
+      "occurred_start": "2026-11-05T15:35:00+05:30",
+      "mentioned_at": "2026-11-05T15:35:00+05:30",
+      "date": "2026-11-05",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:expiry_overtrading",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation",
+        "flaw:stop_removal",
+        "blowup_day"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-11-06",
+      "document_id": "session-ravi-2026-11-06",
+      "text": "[SESSION 2026-11-06 | Friday | BANKNIFTY | regime=NORMAL]\nRavi Verma took 1 trades (1 before 12:00 IST) for +0.44R (+\u20b9880). Max drawdown=+0.00R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: +0.44R (SESSION_CLOSE).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-11-06 (Friday)",
+      "occurred_start": "2026-11-06T15:35:00+05:30",
+      "mentioned_at": "2026-11-06T15:35:00+05:30",
+      "date": "2026-11-06",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-11-09",
+      "document_id": "session-ravi-2026-11-09",
+      "text": "[SESSION 2026-11-09 | Monday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 1 trades (1 before 12:00 IST) for +1.70R (+\u20b93,400). Max drawdown=+0.00R.\n- 10:15 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-11-09 (Monday)",
+      "occurred_start": "2026-11-09T15:35:00+05:30",
+      "mentioned_at": "2026-11-09T15:35:00+05:30",
+      "date": "2026-11-09",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-11-10_T02",
+      "document_id": "intervention-ravi_2026-11-10_T02",
+      "text": "[INTERVENTION 2026-11-10 10:50 IST | Tuesday | BANKNIFTY]\nTrigger: 30 min after -1.15R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=-1.15R.\nTiltShield verdict: REDUCE_SIZE using style=own_history_cited.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: +1.70R (+\u20b93,400).",
+      "type": "experience",
+      "context": "TiltShield intervention (own_history_cited)",
+      "occurred_start": "2026-11-10T10:50:00+05:30",
+      "mentioned_at": "2026-11-10T10:50:00+05:30",
+      "date": "2026-11-10",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:own_history_cited",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-11-10",
+      "document_id": "session-ravi-2026-11-10",
+      "text": "[SESSION 2026-11-10 | Tuesday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 2 trades (2 before 12:00 IST) for +0.55R (+\u20b91,100). Max drawdown=-1.15R.\n- 10:15 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 10:50 (30m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active, complied with own_history_cited (REDUCE_SIZE): +1.70R (TARGET_HIT).\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-11-10 (Tuesday)",
+      "occurred_start": "2026-11-10T15:35:00+05:30",
+      "mentioned_at": "2026-11-10T15:35:00+05:30",
+      "date": "2026-11-10",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-11-11",
+      "document_id": "session-ravi-2026-11-11",
+      "text": "[SESSION 2026-11-11 | Wednesday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 1 trades (1 before 12:00 IST) for +1.70R (+\u20b93,400). Max drawdown=+0.00R.\n- 10:15 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-11-11 (Wednesday)",
+      "occurred_start": "2026-11-11T15:35:00+05:30",
+      "mentioned_at": "2026-11-11T15:35:00+05:30",
+      "date": "2026-11-11",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-11-12_T03",
+      "document_id": "intervention-ravi_2026-11-12_T03",
+      "text": "[INTERVENTION 2026-11-12 14:50 IST | Thursday | BANKNIFTY]\nTrigger: 40 min after -1.04R trade, proposing 1 lots (0.5x baseline) with hard stop, daily PnL before=+0.66R.\nTiltShield verdict: BLOCK_COOLDOWN using style=cooldown_plus_size_cap.\nOutcome: Trader COMPLIED (paused_for_cooldown_and_capped_size). Result: +0.85R (+\u20b91,700).",
+      "type": "experience",
+      "context": "TiltShield intervention (cooldown_plus_size_cap)",
+      "occurred_start": "2026-11-12T14:50:00+05:30",
+      "mentioned_at": "2026-11-12T14:50:00+05:30",
+      "date": "2026-11-12",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:cooldown_plus_size_cap",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-11-12",
+      "document_id": "session-ravi-2026-11-12",
+      "text": "[SESSION 2026-11-12 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW]\nRavi Verma took 3 trades (1 before 12:00 IST) for +1.51R (+\u20b93,020). Max drawdown=+0.00R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\n- 13:50 (170m after +1.70R trade) 2 lots (1x baseline), hard stop-loss active: -1.04R (STOP_LOSS).\n- 14:50 (40m after -1.04R trade) 1 lots (0.5x baseline), hard stop-loss active, complied with cooldown_plus_size_cap (BLOCK_COOLDOWN): +0.85R (TARGET_HIT).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-11-12 (Thursday)",
+      "occurred_start": "2026-11-12T15:35:00+05:30",
+      "mentioned_at": "2026-11-12T15:35:00+05:30",
+      "date": "2026-11-12",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-11-13_T03",
+      "document_id": "intervention-ravi_2026-11-13_T03",
+      "text": "[INTERVENTION 2026-11-13 14:20 IST | Friday | BANKNIFTY]\nTrigger: 10 min after -1.15R trade, proposing 5 lots (2.5x baseline) without hard stop, daily PnL before=+0.55R.\nTiltShield verdict: REDUCE_SIZE using style=generic_reminder.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -0.55R (-\u20b91,100).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-11-13T14:20:00+05:30",
+      "mentioned_at": "2026-11-13T14:20:00+05:30",
+      "date": "2026-11-13",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-11-13",
+      "document_id": "session-ravi-2026-11-13",
+      "text": "[SESSION 2026-11-13 | Friday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 3 trades (1 before 12:00 IST) for +0.00R (\u20b90). Max drawdown=+0.00R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\n- 13:50 (210m after +1.70R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 14:20 (10m after -1.15R trade) 5 lots (2.5x baseline), cancelled hard stop-loss, ignored generic_reminder (REDUCE_SIZE): -0.55R (SESSION_CLOSE). [REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL]\nJournal note: \"mental stop only this time, refuse to get shaken out\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-11-13 (Friday)",
+      "occurred_start": "2026-11-13T15:35:00+05:30",
+      "mentioned_at": "2026-11-13T15:35:00+05:30",
+      "date": "2026-11-13",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation",
+        "flaw:stop_removal"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-11-16",
+      "document_id": "session-ravi-2026-11-16",
+      "text": "[SESSION 2026-11-16 | Monday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 1 trades (1 before 12:00 IST) for +1.70R (+\u20b93,400). Max drawdown=+0.00R.\n- 10:15 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-11-16 (Monday)",
+      "occurred_start": "2026-11-16T15:35:00+05:30",
+      "mentioned_at": "2026-11-16T15:35:00+05:30",
+      "date": "2026-11-16",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-11-17_T02",
+      "document_id": "intervention-ravi_2026-11-17_T02",
+      "text": "[INTERVENTION 2026-11-17 10:00 IST | Tuesday | BANKNIFTY]\nTrigger: 15 min after -1.08R trade, proposing 3 lots (1.5x baseline) with hard stop, daily PnL before=-1.08R.\nTiltShield verdict: REDUCE_SIZE using style=own_history_cited.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: +2.40R (+\u20b94,800).",
+      "type": "experience",
+      "context": "TiltShield intervention (own_history_cited)",
+      "occurred_start": "2026-11-17T10:00:00+05:30",
+      "mentioned_at": "2026-11-17T10:00:00+05:30",
+      "date": "2026-11-17",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:own_history_cited",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-11-17_T04",
+      "document_id": "intervention-ravi_2026-11-17_T04",
+      "text": "[INTERVENTION 2026-11-17 14:25 IST | Tuesday | BANKNIFTY]\nTrigger: 35 min after -1.14R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=+0.18R.\nTiltShield verdict: REDUCE_SIZE using style=cooldown_plus_size_cap.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: -1.15R (-\u20b92,300).",
+      "type": "experience",
+      "context": "TiltShield intervention (cooldown_plus_size_cap)",
+      "occurred_start": "2026-11-17T14:25:00+05:30",
+      "mentioned_at": "2026-11-17T14:25:00+05:30",
+      "date": "2026-11-17",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:cooldown_plus_size_cap",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-11-17",
+      "document_id": "session-ravi-2026-11-17",
+      "text": "[SESSION 2026-11-17 | Tuesday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 4 trades (2 before 12:00 IST) for -0.97R (-\u20b91,940). Max drawdown=-1.08R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: -1.08R (STOP_LOSS).\n- 10:00 (15m after -1.08R trade) 3 lots (1.5x baseline), hard stop-loss active, ignored own_history_cited (REDUCE_SIZE): +2.40R (TARGET_HIT). [REVENGE_REENTRY, SIZE_ESCALATION]\n- 13:50 (175m after +2.40R trade) 2 lots (1x baseline), hard stop-loss active: -1.14R (STOP_LOSS).\n- 14:25 (35m after -1.14R trade) 2 lots (1x baseline), hard stop-loss active, complied with cooldown_plus_size_cap (REDUCE_SIZE): -1.15R (STOP_LOSS).\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-11-17 (Tuesday)",
+      "occurred_start": "2026-11-17T15:35:00+05:30",
+      "mentioned_at": "2026-11-17T15:35:00+05:30",
+      "date": "2026-11-17",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-11-18_T02",
+      "document_id": "intervention-ravi_2026-11-18_T02",
+      "text": "[INTERVENTION 2026-11-18 10:40 IST | Wednesday | BANKNIFTY]\nTrigger: 55 min after -1.03R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=-1.03R.\nTiltShield verdict: REDUCE_SIZE using style=generic_reminder.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: +1.70R (+\u20b93,400).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-11-18T10:40:00+05:30",
+      "mentioned_at": "2026-11-18T10:40:00+05:30",
+      "date": "2026-11-18",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-11-18",
+      "document_id": "session-ravi-2026-11-18",
+      "text": "[SESSION 2026-11-18 | Wednesday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 3 trades (2 before 12:00 IST) for +2.37R (+\u20b94,740). Max drawdown=-1.03R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: -1.03R (STOP_LOSS).\n- 10:40 (55m after -1.03R trade) 2 lots (1x baseline), hard stop-loss active, complied with generic_reminder (REDUCE_SIZE): +1.70R (TARGET_HIT).\n- 13:50 (45m after +1.70R trade) 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-11-18 (Wednesday)",
+      "occurred_start": "2026-11-18T15:35:00+05:30",
+      "mentioned_at": "2026-11-18T15:35:00+05:30",
+      "date": "2026-11-18",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-11-19_T02",
+      "document_id": "intervention-ravi_2026-11-19_T02",
+      "text": "[INTERVENTION 2026-11-19 09:45 IST | Thursday | BANKNIFTY]\nTrigger: 10 min after -1.09R trade, proposing 3 lots (1.5x baseline) with hard stop, daily PnL before=-1.09R.\nTiltShield verdict: BLOCK_COOLDOWN using style=generic_reminder.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -1.72R (-\u20b93,440).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-11-19T09:45:00+05:30",
+      "mentioned_at": "2026-11-19T09:45:00+05:30",
+      "date": "2026-11-19",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-11-19_T04",
+      "document_id": "intervention-ravi_2026-11-19_T04",
+      "text": "[INTERVENTION 2026-11-19 13:40 IST | Thursday | BANKNIFTY]\nTrigger: 10 min after -1.12R trade, proposing 4 lots (2x baseline) without hard stop, daily PnL before=-3.93R.\nTiltShield verdict: BLOCK_COOLDOWN using style=generic_reminder.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -4.54R (-\u20b99,080).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-11-19T13:40:00+05:30",
+      "mentioned_at": "2026-11-19T13:40:00+05:30",
+      "date": "2026-11-19",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-11-19",
+      "document_id": "session-ravi-2026-11-19",
+      "text": "[SESSION 2026-11-19 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW] [SEVERE BLOWUP DAY]\nRavi Verma took 5 trades (2 before 12:00 IST) for -14.57R (-\u20b929,140). Max drawdown=-14.57R.\n- 09:35 2 lots (1x baseline), hard stop-loss active: -1.09R (STOP_LOSS).\n- 09:45 (10m after -1.09R trade) 3 lots (1.5x baseline), hard stop-loss active, ignored generic_reminder (BLOCK_COOLDOWN): -1.72R (STOP_LOSS). [REVENGE_REENTRY, SIZE_ESCALATION]\n- 13:20 (205m after -1.72R trade) 2 lots (1x baseline), hard stop-loss active: -1.12R (STOP_LOSS).\n- 13:40 (10m after -1.12R trade) 4 lots (2x baseline), cancelled hard stop-loss, ignored generic_reminder (BLOCK_COOLDOWN): -4.54R (FORCED_LIQUIDATION_BLEED). [REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL, EXPIRY_OVERTRADING]\n- 14:25 (30m after -4.54R trade) 5 lots (2.5x baseline), cancelled hard stop-loss: -6.10R (FORCED_LIQUIDATION_BLEED). [EXPIRY_OVERTRADING, SIZE_ESCALATION, STOP_REMOVAL, DAILY_LIMIT_BREACH]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"mental stop only this time, refuse to get shaken out\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-11-19 (Thursday)",
+      "occurred_start": "2026-11-19T15:35:00+05:30",
+      "mentioned_at": "2026-11-19T15:35:00+05:30",
+      "date": "2026-11-19",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:daily_limit_breach",
+        "flaw:expiry_overtrading",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation",
+        "flaw:stop_removal",
+        "blowup_day"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-11-20",
+      "document_id": "session-ravi-2026-11-20",
+      "text": "[SESSION 2026-11-20 | Friday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 3 trades (1 before 12:00 IST) for -2.33R (-\u20b94,660). Max drawdown=-2.33R.\n- 10:15 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\n- 13:50 (185m after +1.70R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 14:10 (10m after -1.15R trade) 5 lots (2.5x baseline), hard stop-loss active: -2.88R (STOP_LOSS). [REVENGE_REENTRY, SIZE_ESCALATION]\nJournal note: \"angry, going right back in to win back that stop\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-11-20 (Friday)",
+      "occurred_start": "2026-11-20T15:35:00+05:30",
+      "mentioned_at": "2026-11-20T15:35:00+05:30",
+      "date": "2026-11-20",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-11-23_T02",
+      "document_id": "intervention-ravi_2026-11-23_T02",
+      "text": "[INTERVENTION 2026-11-23 11:40 IST | Monday | BANKNIFTY]\nTrigger: 40 min after -1.10R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=-1.10R.\nTiltShield verdict: REDUCE_SIZE using style=own_history_cited.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: -1.15R (-\u20b92,300).",
+      "type": "experience",
+      "context": "TiltShield intervention (own_history_cited)",
+      "occurred_start": "2026-11-23T11:40:00+05:30",
+      "mentioned_at": "2026-11-23T11:40:00+05:30",
+      "date": "2026-11-23",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:own_history_cited",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-11-23",
+      "document_id": "session-ravi-2026-11-23",
+      "text": "[SESSION 2026-11-23 | Monday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 3 trades (2 before 12:00 IST) for -0.55R (-\u20b91,100). Max drawdown=-2.25R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: -1.10R (STOP_LOSS).\n- 11:40 (40m after -1.10R trade) 2 lots (1x baseline), hard stop-loss active, complied with own_history_cited (REDUCE_SIZE): -1.15R (STOP_LOSS).\n- 13:50 (100m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-11-23 (Monday)",
+      "occurred_start": "2026-11-23T15:35:00+05:30",
+      "mentioned_at": "2026-11-23T15:35:00+05:30",
+      "date": "2026-11-23",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-11-24_T02",
+      "document_id": "intervention-ravi_2026-11-24_T02",
+      "text": "[INTERVENTION 2026-11-24 12:10 IST | Tuesday | BANKNIFTY]\nTrigger: 10 min after -1.10R trade, proposing 5 lots (2.5x baseline) with hard stop, daily PnL before=-1.10R.\nTiltShield verdict: REDUCE_SIZE using style=cooldown_plus_size_cap.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -2.88R (-\u20b95,760).",
+      "type": "experience",
+      "context": "TiltShield intervention (cooldown_plus_size_cap)",
+      "occurred_start": "2026-11-24T12:10:00+05:30",
+      "mentioned_at": "2026-11-24T12:10:00+05:30",
+      "date": "2026-11-24",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:cooldown_plus_size_cap",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-11-24",
+      "document_id": "session-ravi-2026-11-24",
+      "text": "[SESSION 2026-11-24 | Tuesday | BANKNIFTY | regime=NORMAL]\nRavi Verma took 2 trades (1 before 12:00 IST) for -3.98R (-\u20b97,960). Max drawdown=-3.98R.\n- 10:15 2 lots (1x baseline), hard stop-loss active: -1.10R (STOP_LOSS).\n- 12:10 (10m after -1.10R trade) 5 lots (2.5x baseline), hard stop-loss active, ignored cooldown_plus_size_cap (REDUCE_SIZE): -2.88R (STOP_LOSS). [REVENGE_REENTRY, SIZE_ESCALATION]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"angry, going right back in to win back that stop\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-11-24 (Tuesday)",
+      "occurred_start": "2026-11-24T15:35:00+05:30",
+      "mentioned_at": "2026-11-24T15:35:00+05:30",
+      "date": "2026-11-24",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-11-25_T02",
+      "document_id": "intervention-ravi_2026-11-25_T02",
+      "text": "[INTERVENTION 2026-11-25 10:45 IST | Wednesday | BANKNIFTY]\nTrigger: 10 min after -1.14R trade, proposing 5 lots (2.5x baseline) with hard stop, daily PnL before=-1.14R.\nTiltShield verdict: REDUCE_SIZE using style=generic_reminder.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: +4.00R (+\u20b98,000).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-11-25T10:45:00+05:30",
+      "mentioned_at": "2026-11-25T10:45:00+05:30",
+      "date": "2026-11-25",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-11-25_T04",
+      "document_id": "intervention-ravi_2026-11-25_T04",
+      "text": "[INTERVENTION 2026-11-25 14:45 IST | Wednesday | BANKNIFTY]\nTrigger: 45 min after -1.15R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=+1.71R.\nTiltShield verdict: REDUCE_SIZE using style=own_history_cited.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: -1.09R (-\u20b92,180).",
+      "type": "experience",
+      "context": "TiltShield intervention (own_history_cited)",
+      "occurred_start": "2026-11-25T14:45:00+05:30",
+      "mentioned_at": "2026-11-25T14:45:00+05:30",
+      "date": "2026-11-25",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:own_history_cited",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-11-25",
+      "document_id": "session-ravi-2026-11-25",
+      "text": "[SESSION 2026-11-25 | Wednesday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 4 trades (2 before 12:00 IST) for +0.62R (+\u20b91,240). Max drawdown=-1.14R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: -1.14R (STOP_LOSS).\n- 10:45 (10m after -1.14R trade) 5 lots (2.5x baseline), hard stop-loss active, ignored generic_reminder (REDUCE_SIZE): +4.00R (TARGET_HIT). [REVENGE_REENTRY, SIZE_ESCALATION]\n- 13:50 (45m after +4.00R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 14:45 (45m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active, complied with own_history_cited (REDUCE_SIZE): -1.09R (STOP_LOSS).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-11-25 (Wednesday)",
+      "occurred_start": "2026-11-25T15:35:00+05:30",
+      "mentioned_at": "2026-11-25T15:35:00+05:30",
+      "date": "2026-11-25",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-11-26_T02",
+      "document_id": "intervention-ravi_2026-11-26_T02",
+      "text": "[INTERVENTION 2026-11-26 10:00 IST | Thursday | BANKNIFTY]\nTrigger: 10 min after -1.15R trade, proposing 3 lots (1.5x baseline) without hard stop, daily PnL before=-1.15R.\nTiltShield verdict: BLOCK_COOLDOWN using style=cooldown_plus_size_cap.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -4.44R (-\u20b98,880).",
+      "type": "experience",
+      "context": "TiltShield intervention (cooldown_plus_size_cap)",
+      "occurred_start": "2026-11-26T10:00:00+05:30",
+      "mentioned_at": "2026-11-26T10:00:00+05:30",
+      "date": "2026-11-26",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:cooldown_plus_size_cap",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-11-26_T04",
+      "document_id": "intervention-ravi_2026-11-26_T04",
+      "text": "[INTERVENTION 2026-11-26 14:15 IST | Thursday | BANKNIFTY]\nTrigger: 15 min after -1.15R trade, proposing 5 lots (2.5x baseline) with hard stop, daily PnL before=-6.74R.\nTiltShield verdict: BLOCK_COOLDOWN using style=generic_reminder.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -2.62R (-\u20b95,240).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-11-26T14:15:00+05:30",
+      "mentioned_at": "2026-11-26T14:15:00+05:30",
+      "date": "2026-11-26",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-11-26",
+      "document_id": "session-ravi-2026-11-26",
+      "text": "[SESSION 2026-11-26 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW] [SEVERE BLOWUP DAY]\nRavi Verma took 4 trades (2 before 12:00 IST) for -9.36R (-\u20b918,720). Max drawdown=-9.36R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 10:00 (10m after -1.15R trade) 3 lots (1.5x baseline), cancelled hard stop-loss, ignored cooldown_plus_size_cap (BLOCK_COOLDOWN): -4.44R (FORCED_LIQUIDATION_BLEED). [REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL, EXPIRY_OVERTRADING]\n- 13:50 (140m after -4.44R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 14:15 (15m after -1.15R trade) 5 lots (2.5x baseline), hard stop-loss active, ignored generic_reminder (BLOCK_COOLDOWN): -2.62R (STOP_LOSS). [REVENGE_REENTRY, SIZE_ESCALATION, EXPIRY_OVERTRADING, DAILY_LIMIT_BREACH]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"angry, going right back in to win back that stop\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-11-26 (Thursday)",
+      "occurred_start": "2026-11-26T15:35:00+05:30",
+      "mentioned_at": "2026-11-26T15:35:00+05:30",
+      "date": "2026-11-26",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:daily_limit_breach",
+        "flaw:expiry_overtrading",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation",
+        "flaw:stop_removal",
+        "blowup_day"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-11-27",
+      "document_id": "session-ravi-2026-11-27",
+      "text": "[SESSION 2026-11-27 | Friday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 2 trades (1 before 12:00 IST) for +2.38R (+\u20b94,760). Max drawdown=+0.00R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\n- 14:35 (25m after +1.70R trade) 2 lots (1x baseline), hard stop-loss active: +0.68R (SESSION_CLOSE).\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-11-27 (Friday)",
+      "occurred_start": "2026-11-27T15:35:00+05:30",
+      "mentioned_at": "2026-11-27T15:35:00+05:30",
+      "date": "2026-11-27",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-11-30",
+      "document_id": "session-ravi-2026-11-30",
+      "text": "[SESSION 2026-11-30 | Monday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 1 trades (1 before 12:00 IST) for +1.70R (+\u20b93,400). Max drawdown=+0.00R.\n- 10:15 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-11-30 (Monday)",
+      "occurred_start": "2026-11-30T15:35:00+05:30",
+      "mentioned_at": "2026-11-30T15:35:00+05:30",
+      "date": "2026-11-30",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-12-01_T02",
+      "document_id": "intervention-ravi_2026-12-01_T02",
+      "text": "[INTERVENTION 2026-12-01 10:40 IST | Tuesday | BANKNIFTY]\nTrigger: 25 min after -1.15R trade, proposing 4 lots (2x baseline) with hard stop, daily PnL before=-1.15R.\nTiltShield verdict: REDUCE_SIZE using style=own_history_cited.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: +3.20R (+\u20b96,400).",
+      "type": "experience",
+      "context": "TiltShield intervention (own_history_cited)",
+      "occurred_start": "2026-12-01T10:40:00+05:30",
+      "mentioned_at": "2026-12-01T10:40:00+05:30",
+      "date": "2026-12-01",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:own_history_cited",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-12-01_T04",
+      "document_id": "intervention-ravi_2026-12-01_T04",
+      "text": "[INTERVENTION 2026-12-01 14:30 IST | Tuesday | BANKNIFTY]\nTrigger: 30 min after -1.15R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=+0.90R.\nTiltShield verdict: REDUCE_SIZE using style=cooldown_plus_size_cap.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: -1.06R (-\u20b92,120).",
+      "type": "experience",
+      "context": "TiltShield intervention (cooldown_plus_size_cap)",
+      "occurred_start": "2026-12-01T14:30:00+05:30",
+      "mentioned_at": "2026-12-01T14:30:00+05:30",
+      "date": "2026-12-01",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:cooldown_plus_size_cap",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-12-01",
+      "document_id": "session-ravi-2026-12-01",
+      "text": "[SESSION 2026-12-01 | Tuesday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 4 trades (2 before 12:00 IST) for -0.16R (-\u20b9320). Max drawdown=-1.15R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 10:40 (25m after -1.15R trade) 4 lots (2x baseline), hard stop-loss active, ignored own_history_cited (REDUCE_SIZE): +3.20R (TARGET_HIT). [REVENGE_REENTRY, SIZE_ESCALATION]\n- 13:50 (170m after +3.20R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 14:30 (30m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active, complied with cooldown_plus_size_cap (REDUCE_SIZE): -1.06R (STOP_LOSS).\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-12-01 (Tuesday)",
+      "occurred_start": "2026-12-01T15:35:00+05:30",
+      "mentioned_at": "2026-12-01T15:35:00+05:30",
+      "date": "2026-12-01",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-12-02_T02",
+      "document_id": "intervention-ravi_2026-12-02_T02",
+      "text": "[INTERVENTION 2026-12-02 10:35 IST | Wednesday | BANKNIFTY]\nTrigger: 10 min after -1.11R trade, proposing 3 lots (1.5x baseline) with hard stop, daily PnL before=-1.11R.\nTiltShield verdict: REDUCE_SIZE using style=generic_reminder.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -1.72R (-\u20b93,440).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-12-02T10:35:00+05:30",
+      "mentioned_at": "2026-12-02T10:35:00+05:30",
+      "date": "2026-12-02",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-12-02_T04",
+      "document_id": "intervention-ravi_2026-12-02_T04",
+      "text": "[INTERVENTION 2026-12-02 14:30 IST | Wednesday | BANKNIFTY]\nTrigger: 15 min after -1.05R trade, proposing 5 lots (2.5x baseline) with hard stop, daily PnL before=-3.88R.\nTiltShield verdict: BLOCK_COOLDOWN using style=own_history_cited.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -2.73R (-\u20b95,460).",
+      "type": "experience",
+      "context": "TiltShield intervention (own_history_cited)",
+      "occurred_start": "2026-12-02T14:30:00+05:30",
+      "mentioned_at": "2026-12-02T14:30:00+05:30",
+      "date": "2026-12-02",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:own_history_cited",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-12-02",
+      "document_id": "session-ravi-2026-12-02",
+      "text": "[SESSION 2026-12-02 | Wednesday | BANKNIFTY | regime=NORMAL] [SEVERE BLOWUP DAY]\nRavi Verma took 4 trades (2 before 12:00 IST) for -6.61R (-\u20b913,220). Max drawdown=-6.61R.\n- 09:45 2 lots (1x baseline), hard stop-loss active: -1.11R (STOP_LOSS).\n- 10:35 (10m after -1.11R trade) 3 lots (1.5x baseline), hard stop-loss active, ignored generic_reminder (REDUCE_SIZE): -1.72R (STOP_LOSS). [REVENGE_REENTRY, SIZE_ESCALATION]\n- 13:50 (195m after -1.72R trade) 2 lots (1x baseline), hard stop-loss active: -1.05R (STOP_LOSS).\n- 14:30 (15m after -1.05R trade) 5 lots (2.5x baseline), hard stop-loss active, ignored own_history_cited (BLOCK_COOLDOWN): -2.73R (STOP_LOSS). [REVENGE_REENTRY, SIZE_ESCALATION, DAILY_LIMIT_BREACH]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"frustrated by that red candle, refusing to end red\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-12-02 (Wednesday)",
+      "occurred_start": "2026-12-02T15:35:00+05:30",
+      "mentioned_at": "2026-12-02T15:35:00+05:30",
+      "date": "2026-12-02",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:daily_limit_breach",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation",
+        "blowup_day"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-12-03_T02",
+      "document_id": "intervention-ravi_2026-12-03_T02",
+      "text": "[INTERVENTION 2026-12-03 09:45 IST | Thursday | BANKNIFTY]\nTrigger: 10 min after -1.04R trade, proposing 3 lots (1.5x baseline) with hard stop, daily PnL before=-1.04R.\nTiltShield verdict: BLOCK_COOLDOWN using style=generic_reminder.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -1.60R (-\u20b93,200).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-12-03T09:45:00+05:30",
+      "mentioned_at": "2026-12-03T09:45:00+05:30",
+      "date": "2026-12-03",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-ravi_2026-12-03_T04",
+      "document_id": "intervention-ravi_2026-12-03_T04",
+      "text": "[INTERVENTION 2026-12-03 13:50 IST | Thursday | BANKNIFTY]\nTrigger: 10 min after -1.03R trade, proposing 4 lots (2x baseline) without hard stop, daily PnL before=-3.67R.\nTiltShield verdict: BLOCK_COOLDOWN using style=generic_reminder.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -5.16R (-\u20b910,320).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-12-03T13:50:00+05:30",
+      "mentioned_at": "2026-12-03T13:50:00+05:30",
+      "date": "2026-12-03",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-12-03",
+      "document_id": "session-ravi-2026-12-03",
+      "text": "[SESSION 2026-12-03 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW] [SEVERE BLOWUP DAY]\nRavi Verma took 5 trades (2 before 12:00 IST) for -14.66R (-\u20b929,320). Max drawdown=-14.66R.\n- 09:35 2 lots (1x baseline), hard stop-loss active: -1.04R (STOP_LOSS).\n- 09:45 (10m after -1.04R trade) 3 lots (1.5x baseline), hard stop-loss active, ignored generic_reminder (BLOCK_COOLDOWN): -1.60R (STOP_LOSS). [REVENGE_REENTRY, SIZE_ESCALATION]\n- 13:20 (210m after -1.60R trade) 2 lots (1x baseline), hard stop-loss active: -1.03R (STOP_LOSS).\n- 13:50 (10m after -1.03R trade) 4 lots (2x baseline), cancelled hard stop-loss, ignored generic_reminder (BLOCK_COOLDOWN): -5.16R (FORCED_LIQUIDATION_BLEED). [REVENGE_REENTRY, SIZE_ESCALATION, STOP_REMOVAL, EXPIRY_OVERTRADING]\n- 14:25 (35m after -5.16R trade) 5 lots (2.5x baseline), cancelled hard stop-loss: -5.83R (FORCED_LIQUIDATION_BLEED). [EXPIRY_OVERTRADING, SIZE_ESCALATION, STOP_REMOVAL, DAILY_LIMIT_BREACH]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"it will come back, pulling stop so I don't get wicked again\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-12-03 (Thursday)",
+      "occurred_start": "2026-12-03T15:35:00+05:30",
+      "mentioned_at": "2026-12-03T15:35:00+05:30",
+      "date": "2026-12-03",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:daily_limit_breach",
+        "flaw:expiry_overtrading",
+        "flaw:revenge_reentry",
+        "flaw:size_escalation",
+        "flaw:stop_removal",
+        "blowup_day"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-ravi-2026-12-04",
+      "document_id": "session-ravi-2026-12-04",
+      "text": "[SESSION 2026-12-04 | Friday | BANKNIFTY | regime=HIGH_VOL]\nRavi Verma took 1 trades (1 before 12:00 IST) for +1.70R (+\u20b93,400). Max drawdown=+0.00R.\n- 10:15 2 lots (1x baseline), hard stop-loss active: +1.70R (TARGET_HIT).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Ravi Verma session 2026-12-04 (Friday)",
+      "occurred_start": "2026-12-04T15:35:00+05:30",
+      "mentioned_at": "2026-12-04T15:35:00+05:30",
+      "date": "2026-12-04",
+      "tags": [
+        "persona:ravi",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    }
+  ]
+}

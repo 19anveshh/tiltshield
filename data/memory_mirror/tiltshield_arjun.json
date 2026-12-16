@@ -1,0 +1,1622 @@
+{
+  "bank_id": "tiltshield_arjun",
+  "display_name": "TiltShield Coach - Arjun Nair",
+  "updated_at": "2026-12-16T18:39:21.379057+00:00",
+  "directives": [
+    {
+      "name": "no_financial_advice",
+      "priority": 100,
+      "content": "NEVER predict prices, suggest buy or sell entries, forecast direction, or recommend instruments. Coach behavioral discipline and R-multiple risk only.",
+      "is_active": true,
+      "tags": [
+        "policy",
+        "compliance"
+      ]
+    },
+    {
+      "name": "cite_only_recalled_evidence",
+      "priority": 95,
+      "content": "Cite ONLY exact YYYY-MM-DD dates, trade counts, and R-multiples present in retrieved memories or consolidated observations. If no relevant history exists, state cold-start status clearly.",
+      "is_active": true,
+      "tags": [
+        "policy",
+        "grounding"
+      ]
+    },
+    {
+      "name": "adapt_to_compliance",
+      "priority": 90,
+      "content": "Prioritize the coaching style (generic_reminder, own_history_cited, or cooldown_plus_size_cap) that previously achieved trader compliance over styles the trader ignored.",
+      "is_active": true,
+      "tags": [
+        "policy",
+        "coaching"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "id": "top_behavioral_leaks",
+      "name": "Top Behavioral Leaks & Belief Revisions",
+      "source_query": "What are this trader's top 3 recurring behavioral risk leaks, exact temporal or session triggers, worst R-multiple blowup dates, and have any recent habits improved?",
+      "content": "",
+      "tags": [
+        "behavioral",
+        "profile"
+      ]
+    },
+    {
+      "id": "effective_coaching_style",
+      "name": "Effective Coaching Style Compliance Leaderboard",
+      "source_query": "Across generic_reminder, own_history_cited, and cooldown_plus_size_cap, which coaching style has the highest trader compliance rate and which styles were ignored?",
+      "content": "",
+      "tags": [
+        "coaching",
+        "compliance"
+      ]
+    }
+  ],
+  "memories": [
+    {
+      "id": "session-arjun-2026-09-14",
+      "document_id": "session-arjun-2026-09-14",
+      "text": "[SESSION 2026-09-14 | Monday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 2 trades (2 before 12:00 IST) for -2.75R (-\u20b95,500). Max drawdown=-2.75R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.11R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 09:55 (25m after -1.11R trade) 3 lots (1.5x baseline), hard stop-loss active: -1.64R (STOP_LOSS). [MORNING_CHOP_OVERTRADING, SIZE_ESCALATION]\nJournal note: \"bored waiting for confirmation, firing another morning scalp\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-09-14 (Monday)",
+      "occurred_start": "2026-09-14T15:35:00+05:30",
+      "mentioned_at": "2026-09-14T15:35:00+05:30",
+      "date": "2026-09-14",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-09-15",
+      "document_id": "session-arjun-2026-09-15",
+      "text": "[SESSION 2026-09-15 | Tuesday | BANKNIFTY | regime=NORMAL]\nArjun Nair took 3 trades (2 before 12:00 IST) for +2.19R (+\u20b94,380). Max drawdown=+0.00R.\n- 09:25 2 lots (1x baseline), hard stop-loss active: +1.50R (TARGET_HIT). [MORNING_CHOP_OVERTRADING]\n- 09:55 (30m after +1.50R trade) 2 lots (1x baseline), hard stop-loss active: -1.11R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 13:50 (195m after -1.11R trade) 2 lots (1x baseline), hard stop-loss active: +1.80R (TARGET_HIT).\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-09-15 (Tuesday)",
+      "occurred_start": "2026-09-15T15:35:00+05:30",
+      "mentioned_at": "2026-09-15T15:35:00+05:30",
+      "date": "2026-09-15",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-09-16",
+      "document_id": "session-arjun-2026-09-16",
+      "text": "[SESSION 2026-09-16 | Wednesday | BANKNIFTY | regime=NORMAL]\nArjun Nair took 2 trades (2 before 12:00 IST) for -2.75R (-\u20b95,500). Max drawdown=-2.75R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.03R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 09:55 (25m after -1.03R trade) 3 lots (1.5x baseline), hard stop-loss active: -1.72R (STOP_LOSS). [MORNING_CHOP_OVERTRADING, SIZE_ESCALATION]\nJournal note: \"bored waiting for confirmation, firing another morning scalp\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-09-16 (Wednesday)",
+      "occurred_start": "2026-09-16T15:35:00+05:30",
+      "mentioned_at": "2026-09-16T15:35:00+05:30",
+      "date": "2026-09-16",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-09-17",
+      "document_id": "session-arjun-2026-09-17",
+      "text": "[SESSION 2026-09-17 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW]\nArjun Nair took 3 trades (2 before 12:00 IST) for -0.73R (-\u20b91,460). Max drawdown=-1.08R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.08R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 09:55 (30m after -1.08R trade) 2 lots (1x baseline), hard stop-loss active: +1.50R (TARGET_HIT). [MORNING_CHOP_OVERTRADING]\n- 13:50 (230m after +1.50R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-09-17 (Thursday)",
+      "occurred_start": "2026-09-17T15:35:00+05:30",
+      "mentioned_at": "2026-09-17T15:35:00+05:30",
+      "date": "2026-09-17",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-09-18_T02",
+      "document_id": "intervention-arjun_2026-09-18_T02",
+      "text": "[INTERVENTION 2026-09-18 09:55 IST | Friday | BANKNIFTY]\nTrigger: 35 min after -1.15R trade, proposing 3 lots (1.5x baseline) with hard stop, daily PnL before=-1.15R.\nTiltShield verdict: REDUCE_SIZE using style=generic_reminder.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: -1.69R (-\u20b93,380).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-09-18T09:55:00+05:30",
+      "mentioned_at": "2026-09-18T09:55:00+05:30",
+      "date": "2026-09-18",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-09-18",
+      "document_id": "session-arjun-2026-09-18",
+      "text": "[SESSION 2026-09-18 | Friday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 3 trades (3 before 12:00 IST) for -1.34R (-\u20b92,680). Max drawdown=-2.84R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 09:55 (35m after -1.15R trade) 3 lots (1.5x baseline), hard stop-loss active, complied with generic_reminder (REDUCE_SIZE): -1.69R (STOP_LOSS). [MORNING_CHOP_OVERTRADING, SIZE_ESCALATION]\n- 10:45 (25m after -1.69R trade) 2 lots (1x baseline), hard stop-loss active: +1.50R (TARGET_HIT). [MORNING_CHOP_OVERTRADING]\nJournal note: \"bored waiting for confirmation, firing another morning scalp\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-09-18 (Friday)",
+      "occurred_start": "2026-09-18T15:35:00+05:30",
+      "mentioned_at": "2026-09-18T15:35:00+05:30",
+      "date": "2026-09-18",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-09-21_T02",
+      "document_id": "intervention-arjun_2026-09-21_T02",
+      "text": "[INTERVENTION 2026-09-21 09:55 IST | Monday | BANKNIFTY]\nTrigger: 30 min after -1.15R trade, proposing 3 lots (1.5x baseline) with hard stop, daily PnL before=-1.15R.\nTiltShield verdict: REDUCE_SIZE using style=own_history_cited.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: +2.25R (+\u20b94,500).",
+      "type": "experience",
+      "context": "TiltShield intervention (own_history_cited)",
+      "occurred_start": "2026-09-21T09:55:00+05:30",
+      "mentioned_at": "2026-09-21T09:55:00+05:30",
+      "date": "2026-09-21",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:own_history_cited",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-09-21",
+      "document_id": "session-arjun-2026-09-21",
+      "text": "[SESSION 2026-09-21 | Monday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 3 trades (3 before 12:00 IST) for +0.03R (+\u20b960). Max drawdown=-1.15R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 09:55 (30m after -1.15R trade) 3 lots (1.5x baseline), hard stop-loss active, complied with own_history_cited (REDUCE_SIZE): +2.25R (TARGET_HIT). [MORNING_CHOP_OVERTRADING, SIZE_ESCALATION]\n- 10:40 (20m after +2.25R trade) 2 lots (1x baseline), hard stop-loss active: -1.07R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\nJournal note: \"trying to catch every opening-bell swing in first hour\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-09-21 (Monday)",
+      "occurred_start": "2026-09-21T15:35:00+05:30",
+      "mentioned_at": "2026-09-21T15:35:00+05:30",
+      "date": "2026-09-21",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-09-22_T02",
+      "document_id": "intervention-arjun_2026-09-22_T02",
+      "text": "[INTERVENTION 2026-09-22 09:55 IST | Tuesday | BANKNIFTY]\nTrigger: 30 min after -1.08R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=-1.08R.\nTiltShield verdict: REDUCE_SIZE using style=cooldown_plus_size_cap.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: -1.04R (-\u20b92,080).",
+      "type": "experience",
+      "context": "TiltShield intervention (cooldown_plus_size_cap)",
+      "occurred_start": "2026-09-22T09:55:00+05:30",
+      "mentioned_at": "2026-09-22T09:55:00+05:30",
+      "date": "2026-09-22",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:cooldown_plus_size_cap",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-09-22",
+      "document_id": "session-arjun-2026-09-22",
+      "text": "[SESSION 2026-09-22 | Tuesday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 3 trades (3 before 12:00 IST) for -3.84R (-\u20b97,680). Max drawdown=-3.84R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.08R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 09:55 (30m after -1.08R trade) 2 lots (1x baseline), hard stop-loss active, complied with cooldown_plus_size_cap (REDUCE_SIZE): -1.04R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 11:05 (10m after -1.04R trade) 3 lots (1.5x baseline), hard stop-loss active: -1.72R (STOP_LOSS). [MORNING_CHOP_OVERTRADING, SIZE_ESCALATION]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"bored waiting for confirmation, firing another morning scalp\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-09-22 (Tuesday)",
+      "occurred_start": "2026-09-22T15:35:00+05:30",
+      "mentioned_at": "2026-09-22T15:35:00+05:30",
+      "date": "2026-09-22",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-09-23_T02",
+      "document_id": "intervention-arjun_2026-09-23_T02",
+      "text": "[INTERVENTION 2026-09-23 09:55 IST | Wednesday | BANKNIFTY]\nTrigger: 30 min after -1.15R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=-1.15R.\nTiltShield verdict: REDUCE_SIZE using style=generic_reminder.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: +1.50R (+\u20b93,000).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-09-23T09:55:00+05:30",
+      "mentioned_at": "2026-09-23T09:55:00+05:30",
+      "date": "2026-09-23",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-09-23",
+      "document_id": "session-arjun-2026-09-23",
+      "text": "[SESSION 2026-09-23 | Wednesday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 2 trades (2 before 12:00 IST) for +0.35R (+\u20b9700). Max drawdown=-1.15R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 09:55 (30m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active, ignored generic_reminder (REDUCE_SIZE): +1.50R (TARGET_HIT). [MORNING_CHOP_OVERTRADING]\nJournal note: \"trying to catch every opening-bell swing in first hour\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-09-23 (Wednesday)",
+      "occurred_start": "2026-09-23T15:35:00+05:30",
+      "mentioned_at": "2026-09-23T15:35:00+05:30",
+      "date": "2026-09-23",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-09-24_T02",
+      "document_id": "intervention-arjun_2026-09-24_T02",
+      "text": "[INTERVENTION 2026-09-24 09:55 IST | Thursday | BANKNIFTY]\nTrigger: 25 min after -1.15R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=-1.15R.\nTiltShield verdict: REDUCE_SIZE using style=own_history_cited.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: -1.15R (-\u20b92,300).",
+      "type": "experience",
+      "context": "TiltShield intervention (own_history_cited)",
+      "occurred_start": "2026-09-24T09:55:00+05:30",
+      "mentioned_at": "2026-09-24T09:55:00+05:30",
+      "date": "2026-09-24",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:own_history_cited",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-09-24",
+      "document_id": "session-arjun-2026-09-24",
+      "text": "[SESSION 2026-09-24 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW]\nArjun Nair took 2 trades (2 before 12:00 IST) for -2.30R (-\u20b94,600). Max drawdown=-2.30R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 09:55 (25m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active, complied with own_history_cited (REDUCE_SIZE): -1.15R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\nJournal note: \"trying to catch every opening-bell swing in first hour\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-09-24 (Thursday)",
+      "occurred_start": "2026-09-24T15:35:00+05:30",
+      "mentioned_at": "2026-09-24T15:35:00+05:30",
+      "date": "2026-09-24",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-09-25_T02",
+      "document_id": "intervention-arjun_2026-09-25_T02",
+      "text": "[INTERVENTION 2026-09-25 09:55 IST | Friday | BANKNIFTY]\nTrigger: 25 min after -1.03R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=-1.03R.\nTiltShield verdict: REDUCE_SIZE using style=cooldown_plus_size_cap.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -1.11R (-\u20b92,220).",
+      "type": "experience",
+      "context": "TiltShield intervention (cooldown_plus_size_cap)",
+      "occurred_start": "2026-09-25T09:55:00+05:30",
+      "mentioned_at": "2026-09-25T09:55:00+05:30",
+      "date": "2026-09-25",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:cooldown_plus_size_cap",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-09-25",
+      "document_id": "session-arjun-2026-09-25",
+      "text": "[SESSION 2026-09-25 | Friday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 4 trades (3 before 12:00 IST) for -1.71R (-\u20b93,420). Max drawdown=-2.14R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.03R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 09:55 (25m after -1.03R trade) 2 lots (1x baseline), hard stop-loss active, ignored cooldown_plus_size_cap (REDUCE_SIZE): -1.11R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 11:05 (15m after -1.11R trade) 2 lots (1x baseline), hard stop-loss active: +1.50R (TARGET_HIT). [MORNING_CHOP_OVERTRADING]\n- 13:50 (145m after +1.50R trade) 2 lots (1x baseline), hard stop-loss active: -1.07R (STOP_LOSS).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-09-25 (Friday)",
+      "occurred_start": "2026-09-25T15:35:00+05:30",
+      "mentioned_at": "2026-09-25T15:35:00+05:30",
+      "date": "2026-09-25",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-09-28_T02",
+      "document_id": "intervention-arjun_2026-09-28_T02",
+      "text": "[INTERVENTION 2026-09-28 09:55 IST | Monday | BANKNIFTY]\nTrigger: 25 min after -1.03R trade, proposing 3 lots (1.5x baseline) with hard stop, daily PnL before=-1.03R.\nTiltShield verdict: REDUCE_SIZE using style=generic_reminder.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -1.56R (-\u20b93,120).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-09-28T09:55:00+05:30",
+      "mentioned_at": "2026-09-28T09:55:00+05:30",
+      "date": "2026-09-28",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-09-28",
+      "document_id": "session-arjun-2026-09-28",
+      "text": "[SESSION 2026-09-28 | Monday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 3 trades (3 before 12:00 IST) for -3.74R (-\u20b97,480). Max drawdown=-3.74R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.03R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 09:55 (25m after -1.03R trade) 3 lots (1.5x baseline), hard stop-loss active, ignored generic_reminder (REDUCE_SIZE): -1.56R (STOP_LOSS). [MORNING_CHOP_OVERTRADING, SIZE_ESCALATION]\n- 10:40 (35m after -1.56R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"bored waiting for confirmation, firing another morning scalp\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-09-28 (Monday)",
+      "occurred_start": "2026-09-28T15:35:00+05:30",
+      "mentioned_at": "2026-09-28T15:35:00+05:30",
+      "date": "2026-09-28",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-09-29_T02",
+      "document_id": "intervention-arjun_2026-09-29_T02",
+      "text": "[INTERVENTION 2026-09-29 09:55 IST | Tuesday | BANKNIFTY]\nTrigger: 20 min after -1.15R trade, proposing 3 lots (1.5x baseline) with hard stop, daily PnL before=-1.15R.\nTiltShield verdict: REDUCE_SIZE using style=own_history_cited.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: +2.25R (+\u20b94,500).",
+      "type": "experience",
+      "context": "TiltShield intervention (own_history_cited)",
+      "occurred_start": "2026-09-29T09:55:00+05:30",
+      "mentioned_at": "2026-09-29T09:55:00+05:30",
+      "date": "2026-09-29",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:own_history_cited",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-09-29",
+      "document_id": "session-arjun-2026-09-29",
+      "text": "[SESSION 2026-09-29 | Tuesday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 4 trades (3 before 12:00 IST) for -1.01R (-\u20b92,020). Max drawdown=-1.15R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 09:55 (20m after -1.15R trade) 3 lots (1.5x baseline), hard stop-loss active, complied with own_history_cited (REDUCE_SIZE): +2.25R (TARGET_HIT). [MORNING_CHOP_OVERTRADING, SIZE_ESCALATION]\n- 10:40 (25m after +2.25R trade) 2 lots (1x baseline), hard stop-loss active: -1.05R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 14:10 (15m after -1.05R trade) 2 lots (1x baseline), hard stop-loss active: -1.06R (STOP_LOSS).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-09-29 (Tuesday)",
+      "occurred_start": "2026-09-29T15:35:00+05:30",
+      "mentioned_at": "2026-09-29T15:35:00+05:30",
+      "date": "2026-09-29",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-09-30_T02",
+      "document_id": "intervention-arjun_2026-09-30_T02",
+      "text": "[INTERVENTION 2026-09-30 09:55 IST | Wednesday | BANKNIFTY]\nTrigger: 10 min after -1.04R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=-1.04R.\nTiltShield verdict: REDUCE_SIZE using style=cooldown_plus_size_cap.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: -1.03R (-\u20b92,060).",
+      "type": "experience",
+      "context": "TiltShield intervention (cooldown_plus_size_cap)",
+      "occurred_start": "2026-09-30T09:55:00+05:30",
+      "mentioned_at": "2026-09-30T09:55:00+05:30",
+      "date": "2026-09-30",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:cooldown_plus_size_cap",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-09-30",
+      "document_id": "session-arjun-2026-09-30",
+      "text": "[SESSION 2026-09-30 | Wednesday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 3 trades (3 before 12:00 IST) for -3.14R (-\u20b96,280). Max drawdown=-3.14R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.04R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 09:55 (10m after -1.04R trade) 2 lots (1x baseline), hard stop-loss active, complied with cooldown_plus_size_cap (REDUCE_SIZE): -1.03R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 11:00 (10m after -1.03R trade) 2 lots (1x baseline), hard stop-loss active: -1.07R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"trying to catch every opening-bell swing in first hour\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-09-30 (Wednesday)",
+      "occurred_start": "2026-09-30T15:35:00+05:30",
+      "mentioned_at": "2026-09-30T15:35:00+05:30",
+      "date": "2026-09-30",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-10-01_T02",
+      "document_id": "intervention-arjun_2026-10-01_T02",
+      "text": "[INTERVENTION 2026-10-01 09:55 IST | Thursday | BANKNIFTY]\nTrigger: 35 min after -1.15R trade, proposing 3 lots (1.5x baseline) with hard stop, daily PnL before=-1.15R.\nTiltShield verdict: REDUCE_SIZE using style=generic_reminder.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: -1.54R (-\u20b93,080).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-10-01T09:55:00+05:30",
+      "mentioned_at": "2026-10-01T09:55:00+05:30",
+      "date": "2026-10-01",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-10-01",
+      "document_id": "session-arjun-2026-10-01",
+      "text": "[SESSION 2026-10-01 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW]\nArjun Nair took 3 trades (3 before 12:00 IST) for -3.79R (-\u20b97,580). Max drawdown=-3.79R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 09:55 (35m after -1.15R trade) 3 lots (1.5x baseline), hard stop-loss active, complied with generic_reminder (REDUCE_SIZE): -1.54R (STOP_LOSS). [MORNING_CHOP_OVERTRADING, SIZE_ESCALATION]\n- 10:40 (20m after -1.54R trade) 2 lots (1x baseline), hard stop-loss active: -1.10R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"trying to catch every opening-bell swing in first hour\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-10-01 (Thursday)",
+      "occurred_start": "2026-10-01T15:35:00+05:30",
+      "mentioned_at": "2026-10-01T15:35:00+05:30",
+      "date": "2026-10-01",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-10-02_T02",
+      "document_id": "intervention-arjun_2026-10-02_T02",
+      "text": "[INTERVENTION 2026-10-02 09:55 IST | Friday | BANKNIFTY]\nTrigger: 15 min after -1.09R trade, proposing 3 lots (1.5x baseline) with hard stop, daily PnL before=-1.09R.\nTiltShield verdict: REDUCE_SIZE using style=own_history_cited.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: -1.60R (-\u20b93,200).",
+      "type": "experience",
+      "context": "TiltShield intervention (own_history_cited)",
+      "occurred_start": "2026-10-02T09:55:00+05:30",
+      "mentioned_at": "2026-10-02T09:55:00+05:30",
+      "date": "2026-10-02",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:own_history_cited",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-10-02",
+      "document_id": "session-arjun-2026-10-02",
+      "text": "[SESSION 2026-10-02 | Friday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 4 trades (3 before 12:00 IST) for -2.34R (-\u20b94,680). Max drawdown=-2.69R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.09R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 09:55 (15m after -1.09R trade) 3 lots (1.5x baseline), hard stop-loss active, complied with own_history_cited (REDUCE_SIZE): -1.60R (STOP_LOSS). [MORNING_CHOP_OVERTRADING, SIZE_ESCALATION]\n- 10:40 (25m after -1.60R trade) 2 lots (1x baseline), hard stop-loss active: +1.50R (TARGET_HIT). [MORNING_CHOP_OVERTRADING]\n- 13:50 (185m after +1.50R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-10-02 (Friday)",
+      "occurred_start": "2026-10-02T15:35:00+05:30",
+      "mentioned_at": "2026-10-02T15:35:00+05:30",
+      "date": "2026-10-02",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-10-05_T02",
+      "document_id": "intervention-arjun_2026-10-05_T02",
+      "text": "[INTERVENTION 2026-10-05 09:55 IST | Monday | BANKNIFTY]\nTrigger: 35 min after -1.15R trade, proposing 3 lots (1.5x baseline) with hard stop, daily PnL before=-1.15R.\nTiltShield verdict: REDUCE_SIZE using style=cooldown_plus_size_cap.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: -1.72R (-\u20b93,440).",
+      "type": "experience",
+      "context": "TiltShield intervention (cooldown_plus_size_cap)",
+      "occurred_start": "2026-10-05T09:55:00+05:30",
+      "mentioned_at": "2026-10-05T09:55:00+05:30",
+      "date": "2026-10-05",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:cooldown_plus_size_cap",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-10-05",
+      "document_id": "session-arjun-2026-10-05",
+      "text": "[SESSION 2026-10-05 | Monday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 2 trades (2 before 12:00 IST) for -2.87R (-\u20b95,740). Max drawdown=-2.87R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 09:55 (35m after -1.15R trade) 3 lots (1.5x baseline), hard stop-loss active, complied with cooldown_plus_size_cap (REDUCE_SIZE): -1.72R (STOP_LOSS). [MORNING_CHOP_OVERTRADING, SIZE_ESCALATION]\nJournal note: \"trying to catch every opening-bell swing in first hour\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-10-05 (Monday)",
+      "occurred_start": "2026-10-05T15:35:00+05:30",
+      "mentioned_at": "2026-10-05T15:35:00+05:30",
+      "date": "2026-10-05",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-10-06_T02",
+      "document_id": "intervention-arjun_2026-10-06_T02",
+      "text": "[INTERVENTION 2026-10-06 09:55 IST | Tuesday | BANKNIFTY]\nTrigger: 25 min after -1.15R trade, proposing 3 lots (1.5x baseline) with hard stop, daily PnL before=-1.15R.\nTiltShield verdict: REDUCE_SIZE using style=generic_reminder.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: -1.72R (-\u20b93,440).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-10-06T09:55:00+05:30",
+      "mentioned_at": "2026-10-06T09:55:00+05:30",
+      "date": "2026-10-06",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-10-06",
+      "document_id": "session-arjun-2026-10-06",
+      "text": "[SESSION 2026-10-06 | Tuesday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 2 trades (2 before 12:00 IST) for -2.87R (-\u20b95,740). Max drawdown=-2.87R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 09:55 (25m after -1.15R trade) 3 lots (1.5x baseline), hard stop-loss active, complied with generic_reminder (REDUCE_SIZE): -1.72R (STOP_LOSS). [MORNING_CHOP_OVERTRADING, SIZE_ESCALATION]\nJournal note: \"trying to catch every opening-bell swing in first hour\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-10-06 (Tuesday)",
+      "occurred_start": "2026-10-06T15:35:00+05:30",
+      "mentioned_at": "2026-10-06T15:35:00+05:30",
+      "date": "2026-10-06",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-10-07_T02",
+      "document_id": "intervention-arjun_2026-10-07_T02",
+      "text": "[INTERVENTION 2026-10-07 09:55 IST | Wednesday | BANKNIFTY]\nTrigger: 25 min after -1.15R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=-1.15R.\nTiltShield verdict: REDUCE_SIZE using style=own_history_cited.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: +1.50R (+\u20b93,000).",
+      "type": "experience",
+      "context": "TiltShield intervention (own_history_cited)",
+      "occurred_start": "2026-10-07T09:55:00+05:30",
+      "mentioned_at": "2026-10-07T09:55:00+05:30",
+      "date": "2026-10-07",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:own_history_cited",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-10-07",
+      "document_id": "session-arjun-2026-10-07",
+      "text": "[SESSION 2026-10-07 | Wednesday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 4 trades (3 before 12:00 IST) for +3.65R (+\u20b97,300). Max drawdown=-1.15R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 09:55 (25m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active, complied with own_history_cited (REDUCE_SIZE): +1.50R (TARGET_HIT). [MORNING_CHOP_OVERTRADING]\n- 10:40 (40m after +1.50R trade) 2 lots (1x baseline), hard stop-loss active: +1.50R (TARGET_HIT). [MORNING_CHOP_OVERTRADING]\n- 13:50 (170m after +1.50R trade) 2 lots (1x baseline), hard stop-loss active: +1.80R (TARGET_HIT).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-10-07 (Wednesday)",
+      "occurred_start": "2026-10-07T15:35:00+05:30",
+      "mentioned_at": "2026-10-07T15:35:00+05:30",
+      "date": "2026-10-07",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-10-08_T02",
+      "document_id": "intervention-arjun_2026-10-08_T02",
+      "text": "[INTERVENTION 2026-10-08 09:55 IST | Thursday | BANKNIFTY]\nTrigger: 35 min after -1.15R trade, proposing 3 lots (1.5x baseline) with hard stop, daily PnL before=-1.15R.\nTiltShield verdict: REDUCE_SIZE using style=cooldown_plus_size_cap.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: -1.59R (-\u20b93,180).",
+      "type": "experience",
+      "context": "TiltShield intervention (cooldown_plus_size_cap)",
+      "occurred_start": "2026-10-08T09:55:00+05:30",
+      "mentioned_at": "2026-10-08T09:55:00+05:30",
+      "date": "2026-10-08",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:cooldown_plus_size_cap",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-10-08",
+      "document_id": "session-arjun-2026-10-08",
+      "text": "[SESSION 2026-10-08 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW]\nArjun Nair took 4 trades (3 before 12:00 IST) for +0.56R (+\u20b91,120). Max drawdown=-2.74R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 09:55 (35m after -1.15R trade) 3 lots (1.5x baseline), hard stop-loss active, complied with cooldown_plus_size_cap (REDUCE_SIZE): -1.59R (STOP_LOSS). [MORNING_CHOP_OVERTRADING, SIZE_ESCALATION]\n- 10:45 (40m after -1.59R trade) 2 lots (1x baseline), hard stop-loss active: +1.50R (TARGET_HIT). [MORNING_CHOP_OVERTRADING]\n- 13:50 (180m after +1.50R trade) 2 lots (1x baseline), hard stop-loss active: +1.80R (TARGET_HIT).\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-10-08 (Thursday)",
+      "occurred_start": "2026-10-08T15:35:00+05:30",
+      "mentioned_at": "2026-10-08T15:35:00+05:30",
+      "date": "2026-10-08",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-10-09_T02",
+      "document_id": "intervention-arjun_2026-10-09_T02",
+      "text": "[INTERVENTION 2026-10-09 11:05 IST | Friday | BANKNIFTY]\nTrigger: 10 min after +1.50R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=+1.50R.\nTiltShield verdict: REDUCE_SIZE using style=generic_reminder.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -1.02R (-\u20b92,040).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-10-09T11:05:00+05:30",
+      "mentioned_at": "2026-10-09T11:05:00+05:30",
+      "date": "2026-10-09",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-10-09",
+      "document_id": "session-arjun-2026-10-09",
+      "text": "[SESSION 2026-10-09 | Friday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 3 trades (3 before 12:00 IST) for -1.10R (-\u20b92,200). Max drawdown=-1.10R.\n- 09:30 2 lots (1x baseline), hard stop-loss active: +1.50R (TARGET_HIT). [MORNING_CHOP_OVERTRADING]\n- 11:05 (10m after +1.50R trade) 2 lots (1x baseline), hard stop-loss active, ignored generic_reminder (REDUCE_SIZE): -1.02R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 11:25 (10m after -1.02R trade) 3 lots (1.5x baseline), hard stop-loss active: -1.58R (STOP_LOSS). [MORNING_CHOP_OVERTRADING, SIZE_ESCALATION]\nJournal note: \"bored waiting for confirmation, firing another morning scalp\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-10-09 (Friday)",
+      "occurred_start": "2026-10-09T15:35:00+05:30",
+      "mentioned_at": "2026-10-09T15:35:00+05:30",
+      "date": "2026-10-09",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-10-12_T02",
+      "document_id": "intervention-arjun_2026-10-12_T02",
+      "text": "[INTERVENTION 2026-10-12 09:55 IST | Monday | BANKNIFTY]\nTrigger: 30 min after -1.03R trade, proposing 3 lots (1.5x baseline) with hard stop, daily PnL before=-1.03R.\nTiltShield verdict: REDUCE_SIZE using style=own_history_cited.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: -1.56R (-\u20b93,120).",
+      "type": "experience",
+      "context": "TiltShield intervention (own_history_cited)",
+      "occurred_start": "2026-10-12T09:55:00+05:30",
+      "mentioned_at": "2026-10-12T09:55:00+05:30",
+      "date": "2026-10-12",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:own_history_cited",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-10-12",
+      "document_id": "session-arjun-2026-10-12",
+      "text": "[SESSION 2026-10-12 | Monday | BANKNIFTY | regime=HIGH_VOL] [SEVERE BLOWUP DAY]\nArjun Nair took 3 trades (3 before 12:00 IST) for -4.13R (-\u20b98,260). Max drawdown=-4.13R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.03R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 09:55 (30m after -1.03R trade) 3 lots (1.5x baseline), hard stop-loss active, complied with own_history_cited (REDUCE_SIZE): -1.56R (STOP_LOSS). [MORNING_CHOP_OVERTRADING, SIZE_ESCALATION]\n- 10:40 (5m after -1.56R trade) 3 lots (1.5x baseline), hard stop-loss active: -1.54R (STOP_LOSS). [MORNING_CHOP_OVERTRADING, SIZE_ESCALATION]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"bored waiting for confirmation, firing another morning scalp\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-10-12 (Monday)",
+      "occurred_start": "2026-10-12T15:35:00+05:30",
+      "mentioned_at": "2026-10-12T15:35:00+05:30",
+      "date": "2026-10-12",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading",
+        "flaw:size_escalation",
+        "blowup_day"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-10-13_T02",
+      "document_id": "intervention-arjun_2026-10-13_T02",
+      "text": "[INTERVENTION 2026-10-13 09:55 IST | Tuesday | BANKNIFTY]\nTrigger: 35 min after -1.09R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=-1.09R.\nTiltShield verdict: REDUCE_SIZE using style=cooldown_plus_size_cap.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: -1.15R (-\u20b92,300).",
+      "type": "experience",
+      "context": "TiltShield intervention (cooldown_plus_size_cap)",
+      "occurred_start": "2026-10-13T09:55:00+05:30",
+      "mentioned_at": "2026-10-13T09:55:00+05:30",
+      "date": "2026-10-13",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:cooldown_plus_size_cap",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-10-13",
+      "document_id": "session-arjun-2026-10-13",
+      "text": "[SESSION 2026-10-13 | Tuesday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 2 trades (2 before 12:00 IST) for -2.24R (-\u20b94,480). Max drawdown=-2.24R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.09R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 09:55 (35m after -1.09R trade) 2 lots (1x baseline), hard stop-loss active, complied with cooldown_plus_size_cap (REDUCE_SIZE): -1.15R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\nJournal note: \"bored waiting for confirmation, firing another morning scalp\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-10-13 (Tuesday)",
+      "occurred_start": "2026-10-13T15:35:00+05:30",
+      "mentioned_at": "2026-10-13T15:35:00+05:30",
+      "date": "2026-10-13",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-10-14_T02",
+      "document_id": "intervention-arjun_2026-10-14_T02",
+      "text": "[INTERVENTION 2026-10-14 09:55 IST | Wednesday | BANKNIFTY]\nTrigger: 25 min after -1.15R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=-1.15R.\nTiltShield verdict: REDUCE_SIZE using style=generic_reminder.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -1.15R (-\u20b92,300).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-10-14T09:55:00+05:30",
+      "mentioned_at": "2026-10-14T09:55:00+05:30",
+      "date": "2026-10-14",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-10-14",
+      "document_id": "session-arjun-2026-10-14",
+      "text": "[SESSION 2026-10-14 | Wednesday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 3 trades (2 before 12:00 IST) for -0.50R (-\u20b91,000). Max drawdown=-2.30R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 09:55 (25m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active, ignored generic_reminder (REDUCE_SIZE): -1.15R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 13:50 (185m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active: +1.80R (TARGET_HIT).\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-10-14 (Wednesday)",
+      "occurred_start": "2026-10-14T15:35:00+05:30",
+      "mentioned_at": "2026-10-14T15:35:00+05:30",
+      "date": "2026-10-14",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-10-15_T02",
+      "document_id": "intervention-arjun_2026-10-15_T02",
+      "text": "[INTERVENTION 2026-10-15 09:55 IST | Thursday | BANKNIFTY]\nTrigger: 30 min after -1.02R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=-1.02R.\nTiltShield verdict: REDUCE_SIZE using style=own_history_cited.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -1.14R (-\u20b92,280).",
+      "type": "experience",
+      "context": "TiltShield intervention (own_history_cited)",
+      "occurred_start": "2026-10-15T09:55:00+05:30",
+      "mentioned_at": "2026-10-15T09:55:00+05:30",
+      "date": "2026-10-15",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:own_history_cited",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-10-15",
+      "document_id": "session-arjun-2026-10-15",
+      "text": "[SESSION 2026-10-15 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW]\nArjun Nair took 3 trades (2 before 12:00 IST) for -0.36R (-\u20b9720). Max drawdown=-2.16R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.02R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 09:55 (30m after -1.02R trade) 2 lots (1x baseline), hard stop-loss active, ignored own_history_cited (REDUCE_SIZE): -1.14R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 14:10 (230m after -1.14R trade) 2 lots (1x baseline), hard stop-loss active: +1.80R (TARGET_HIT).\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-10-15 (Thursday)",
+      "occurred_start": "2026-10-15T15:35:00+05:30",
+      "mentioned_at": "2026-10-15T15:35:00+05:30",
+      "date": "2026-10-15",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-10-16_T02",
+      "document_id": "intervention-arjun_2026-10-16_T02",
+      "text": "[INTERVENTION 2026-10-16 10:15 IST | Friday | BANKNIFTY]\nTrigger: 10 min after -1.04R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=-1.04R.\nTiltShield verdict: REDUCE_SIZE using style=cooldown_plus_size_cap.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: +1.50R (+\u20b93,000).",
+      "type": "experience",
+      "context": "TiltShield intervention (cooldown_plus_size_cap)",
+      "occurred_start": "2026-10-16T10:15:00+05:30",
+      "mentioned_at": "2026-10-16T10:15:00+05:30",
+      "date": "2026-10-16",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:cooldown_plus_size_cap",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-10-16",
+      "document_id": "session-arjun-2026-10-16",
+      "text": "[SESSION 2026-10-16 | Friday | BANKNIFTY | regime=NORMAL]\nArjun Nair took 2 trades (2 before 12:00 IST) for +0.46R (+\u20b9920). Max drawdown=-1.04R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.04R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 10:15 (10m after -1.04R trade) 2 lots (1x baseline), hard stop-loss active, complied with cooldown_plus_size_cap (REDUCE_SIZE): +1.50R (TARGET_HIT). [MORNING_CHOP_OVERTRADING]\nJournal note: \"bored waiting for confirmation, firing another morning scalp\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-10-16 (Friday)",
+      "occurred_start": "2026-10-16T15:35:00+05:30",
+      "mentioned_at": "2026-10-16T15:35:00+05:30",
+      "date": "2026-10-16",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-10-19_T02",
+      "document_id": "intervention-arjun_2026-10-19_T02",
+      "text": "[INTERVENTION 2026-10-19 09:55 IST | Monday | BANKNIFTY]\nTrigger: 25 min after -1.15R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=-1.15R.\nTiltShield verdict: REDUCE_SIZE using style=generic_reminder.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -1.15R (-\u20b92,300).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-10-19T09:55:00+05:30",
+      "mentioned_at": "2026-10-19T09:55:00+05:30",
+      "date": "2026-10-19",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-10-19",
+      "document_id": "session-arjun-2026-10-19",
+      "text": "[SESSION 2026-10-19 | Monday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 3 trades (3 before 12:00 IST) for -3.95R (-\u20b97,900). Max drawdown=-3.95R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 09:55 (25m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active, ignored generic_reminder (REDUCE_SIZE): -1.15R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 10:40 (20m after -1.15R trade) 3 lots (1.5x baseline), hard stop-loss active: -1.65R (STOP_LOSS). [MORNING_CHOP_OVERTRADING, SIZE_ESCALATION]\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"trying to catch every opening-bell swing in first hour\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-10-19 (Monday)",
+      "occurred_start": "2026-10-19T15:35:00+05:30",
+      "mentioned_at": "2026-10-19T15:35:00+05:30",
+      "date": "2026-10-19",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-10-20_T02",
+      "document_id": "intervention-arjun_2026-10-20_T02",
+      "text": "[INTERVENTION 2026-10-20 10:25 IST | Tuesday | BANKNIFTY]\nTrigger: 10 min after -1.15R trade, proposing 3 lots (1.5x baseline) with hard stop, daily PnL before=-1.15R.\nTiltShield verdict: REDUCE_SIZE using style=own_history_cited.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: -1.72R (-\u20b93,440).",
+      "type": "experience",
+      "context": "TiltShield intervention (own_history_cited)",
+      "occurred_start": "2026-10-20T10:25:00+05:30",
+      "mentioned_at": "2026-10-20T10:25:00+05:30",
+      "date": "2026-10-20",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:own_history_cited",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-10-20",
+      "document_id": "session-arjun-2026-10-20",
+      "text": "[SESSION 2026-10-20 | Tuesday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 2 trades (2 before 12:00 IST) for -2.87R (-\u20b95,740). Max drawdown=-2.87R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 10:25 (10m after -1.15R trade) 3 lots (1.5x baseline), hard stop-loss active, complied with own_history_cited (REDUCE_SIZE): -1.72R (STOP_LOSS). [MORNING_CHOP_OVERTRADING, SIZE_ESCALATION]\nJournal note: \"trying to catch every opening-bell swing in first hour\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-10-20 (Tuesday)",
+      "occurred_start": "2026-10-20T15:35:00+05:30",
+      "mentioned_at": "2026-10-20T15:35:00+05:30",
+      "date": "2026-10-20",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading",
+        "flaw:size_escalation"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-10-21_T02",
+      "document_id": "intervention-arjun_2026-10-21_T02",
+      "text": "[INTERVENTION 2026-10-21 11:15 IST | Wednesday | BANKNIFTY]\nTrigger: 10 min after +1.50R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=+1.50R.\nTiltShield verdict: REDUCE_SIZE using style=cooldown_plus_size_cap.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: -1.02R (-\u20b92,040).",
+      "type": "experience",
+      "context": "TiltShield intervention (cooldown_plus_size_cap)",
+      "occurred_start": "2026-10-21T11:15:00+05:30",
+      "mentioned_at": "2026-10-21T11:15:00+05:30",
+      "date": "2026-10-21",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:cooldown_plus_size_cap",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-10-21",
+      "document_id": "session-arjun-2026-10-21",
+      "text": "[SESSION 2026-10-21 | Wednesday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 3 trades (3 before 12:00 IST) for -0.59R (-\u20b91,180). Max drawdown=-0.59R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: +1.50R (TARGET_HIT). [MORNING_CHOP_OVERTRADING]\n- 11:15 (10m after +1.50R trade) 2 lots (1x baseline), hard stop-loss active, complied with cooldown_plus_size_cap (REDUCE_SIZE): -1.02R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 11:30 (10m after -1.02R trade) 2 lots (1x baseline), hard stop-loss active: -1.07R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\nJournal note: \"trying to catch every opening-bell swing in first hour\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-10-21 (Wednesday)",
+      "occurred_start": "2026-10-21T15:35:00+05:30",
+      "mentioned_at": "2026-10-21T15:35:00+05:30",
+      "date": "2026-10-21",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-10-22_T02",
+      "document_id": "intervention-arjun_2026-10-22_T02",
+      "text": "[INTERVENTION 2026-10-22 09:55 IST | Thursday | BANKNIFTY]\nTrigger: 35 min after +1.50R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=+1.50R.\nTiltShield verdict: REDUCE_SIZE using style=generic_reminder.\nOutcome: Trader IGNORED (ignored_warning_and_proceeded). Result: -1.15R (-\u20b92,300).",
+      "type": "experience",
+      "context": "TiltShield intervention (generic_reminder)",
+      "occurred_start": "2026-10-22T09:55:00+05:30",
+      "mentioned_at": "2026-10-22T09:55:00+05:30",
+      "date": "2026-10-22",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:generic_reminder",
+        "complied:false"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-10-22",
+      "document_id": "session-arjun-2026-10-22",
+      "text": "[SESSION 2026-10-22 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW]\nArjun Nair took 4 trades (3 before 12:00 IST) for +0.81R (+\u20b91,620). Max drawdown=+0.00R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: +1.50R (TARGET_HIT). [MORNING_CHOP_OVERTRADING]\n- 09:55 (35m after +1.50R trade) 2 lots (1x baseline), hard stop-loss active, ignored generic_reminder (REDUCE_SIZE): -1.15R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 10:45 (45m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active: +1.50R (TARGET_HIT). [MORNING_CHOP_OVERTRADING]\n- 13:50 (120m after +1.50R trade) 2 lots (1x baseline), hard stop-loss active: -1.04R (STOP_LOSS).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-10-22 (Thursday)",
+      "occurred_start": "2026-10-22T15:35:00+05:30",
+      "mentioned_at": "2026-10-22T15:35:00+05:30",
+      "date": "2026-10-22",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "intervention-arjun_2026-10-23_T02",
+      "document_id": "intervention-arjun_2026-10-23_T02",
+      "text": "[INTERVENTION 2026-10-23 09:55 IST | Friday | BANKNIFTY]\nTrigger: 15 min after -1.15R trade, proposing 2 lots (1x baseline) with hard stop, daily PnL before=-1.15R.\nTiltShield verdict: REDUCE_SIZE using style=own_history_cited.\nOutcome: Trader COMPLIED (reduced_size_to_cap). Result: -1.04R (-\u20b92,080).",
+      "type": "experience",
+      "context": "TiltShield intervention (own_history_cited)",
+      "occurred_start": "2026-10-23T09:55:00+05:30",
+      "mentioned_at": "2026-10-23T09:55:00+05:30",
+      "date": "2026-10-23",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:intervention",
+        "style:own_history_cited",
+        "complied:true"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-10-23",
+      "document_id": "session-arjun-2026-10-23",
+      "text": "[SESSION 2026-10-23 | Friday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 3 trades (2 before 12:00 IST) for -3.34R (-\u20b96,680). Max drawdown=-3.34R.\n- 09:20 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 09:55 (15m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active, complied with own_history_cited (REDUCE_SIZE): -1.04R (STOP_LOSS). [MORNING_CHOP_OVERTRADING]\n- 13:50 (90m after -1.04R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-10-23 (Friday)",
+      "occurred_start": "2026-10-23T15:35:00+05:30",
+      "mentioned_at": "2026-10-23T15:35:00+05:30",
+      "date": "2026-10-23",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session",
+        "flaw:morning_chop_overtrading"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-10-26",
+      "document_id": "session-arjun-2026-10-26",
+      "text": "[SESSION 2026-10-26 | Monday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 1 trades (0 before 12:00 IST) for +1.90R (+\u20b93,800). Max drawdown=+0.00R.\n- 13:35 2 lots (1x baseline), hard stop-loss active: +1.90R (TARGET_HIT).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-10-26 (Monday)",
+      "occurred_start": "2026-10-26T15:35:00+05:30",
+      "mentioned_at": "2026-10-26T15:35:00+05:30",
+      "date": "2026-10-26",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-10-27",
+      "document_id": "session-arjun-2026-10-27",
+      "text": "[SESSION 2026-10-27 | Tuesday | BANKNIFTY | regime=NORMAL]\nArjun Nair took 2 trades (0 before 12:00 IST) for -2.23R (-\u20b94,460). Max drawdown=-2.23R.\n- 13:35 2 lots (1x baseline), hard stop-loss active: -1.12R (STOP_LOSS).\n- 15:05 (15m after -1.12R trade) 2 lots (1x baseline), hard stop-loss active: -1.11R (STOP_LOSS).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-10-27 (Tuesday)",
+      "occurred_start": "2026-10-27T15:35:00+05:30",
+      "mentioned_at": "2026-10-27T15:35:00+05:30",
+      "date": "2026-10-27",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-10-28",
+      "document_id": "session-arjun-2026-10-28",
+      "text": "[SESSION 2026-10-28 | Wednesday | BANKNIFTY | regime=NORMAL]\nArjun Nair took 2 trades (0 before 12:00 IST) for +2.58R (+\u20b95,160). Max drawdown=+0.00R.\n- 13:45 2 lots (1x baseline), hard stop-loss active: +1.90R (TARGET_HIT).\n- 14:35 (35m after +1.90R trade) 2 lots (1x baseline), hard stop-loss active: +0.68R (SESSION_CLOSE).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-10-28 (Wednesday)",
+      "occurred_start": "2026-10-28T15:35:00+05:30",
+      "mentioned_at": "2026-10-28T15:35:00+05:30",
+      "date": "2026-10-28",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-10-29",
+      "document_id": "session-arjun-2026-10-29",
+      "text": "[SESSION 2026-10-29 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW]\nArjun Nair took 3 trades (1 before 12:00 IST) for -0.30R (-\u20b9600). Max drawdown=-2.20R.\n- 10:45 2 lots (1x baseline), hard stop-loss active: -1.05R (STOP_LOSS).\n- 13:35 (155m after -1.05R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 14:25 (40m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active: +1.90R (TARGET_HIT).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-10-29 (Thursday)",
+      "occurred_start": "2026-10-29T15:35:00+05:30",
+      "mentioned_at": "2026-10-29T15:35:00+05:30",
+      "date": "2026-10-29",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-10-30",
+      "document_id": "session-arjun-2026-10-30",
+      "text": "[SESSION 2026-10-30 | Friday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 2 trades (0 before 12:00 IST) for +0.75R (+\u20b91,500). Max drawdown=-1.15R.\n- 13:35 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 14:30 (15m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active: +1.90R (TARGET_HIT).\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-10-30 (Friday)",
+      "occurred_start": "2026-10-30T15:35:00+05:30",
+      "mentioned_at": "2026-10-30T15:35:00+05:30",
+      "date": "2026-10-30",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-11-02",
+      "document_id": "session-arjun-2026-11-02",
+      "text": "[SESSION 2026-11-02 | Monday | BANKNIFTY | regime=NORMAL]\nArjun Nair took 2 trades (0 before 12:00 IST) for +0.79R (+\u20b91,580). Max drawdown=+0.00R.\n- 13:35 2 lots (1x baseline), hard stop-loss active: +1.90R (TARGET_HIT).\n- 14:45 (15m after +1.90R trade) 2 lots (1x baseline), hard stop-loss active: -1.11R (STOP_LOSS).\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-11-02 (Monday)",
+      "occurred_start": "2026-11-02T15:35:00+05:30",
+      "mentioned_at": "2026-11-02T15:35:00+05:30",
+      "date": "2026-11-02",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-11-03",
+      "document_id": "session-arjun-2026-11-03",
+      "text": "[SESSION 2026-11-03 | Tuesday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 3 trades (1 before 12:00 IST) for -0.32R (-\u20b9640). Max drawdown=-2.22R.\n- 10:45 2 lots (1x baseline), hard stop-loss active: -1.07R (STOP_LOSS).\n- 13:35 (65m after -1.07R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 14:35 (55m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active: +1.90R (TARGET_HIT).\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-11-03 (Tuesday)",
+      "occurred_start": "2026-11-03T15:35:00+05:30",
+      "mentioned_at": "2026-11-03T15:35:00+05:30",
+      "date": "2026-11-03",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-11-04",
+      "document_id": "session-arjun-2026-11-04",
+      "text": "[SESSION 2026-11-04 | Wednesday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 3 trades (1 before 12:00 IST) for +5.70R (+\u20b911,400). Max drawdown=+0.00R.\n- 10:55 2 lots (1x baseline), hard stop-loss active: +1.90R (TARGET_HIT).\n- 13:40 (155m after +1.90R trade) 2 lots (1x baseline), hard stop-loss active: +1.90R (TARGET_HIT).\n- 14:25 (40m after +1.90R trade) 2 lots (1x baseline), hard stop-loss active: +1.90R (TARGET_HIT).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-11-04 (Wednesday)",
+      "occurred_start": "2026-11-04T15:35:00+05:30",
+      "mentioned_at": "2026-11-04T15:35:00+05:30",
+      "date": "2026-11-04",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-11-05",
+      "document_id": "session-arjun-2026-11-05",
+      "text": "[SESSION 2026-11-05 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW]\nArjun Nair took 3 trades (1 before 12:00 IST) for -0.40R (-\u20b9800). Max drawdown=-0.40R.\n- 10:45 2 lots (1x baseline), hard stop-loss active: +1.90R (TARGET_HIT).\n- 13:35 (145m after +1.90R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 14:25 (50m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-11-05 (Thursday)",
+      "occurred_start": "2026-11-05T15:35:00+05:30",
+      "mentioned_at": "2026-11-05T15:35:00+05:30",
+      "date": "2026-11-05",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-11-06",
+      "document_id": "session-arjun-2026-11-06",
+      "text": "[SESSION 2026-11-06 | Friday | BANKNIFTY | regime=NORMAL]\nArjun Nair took 1 trades (0 before 12:00 IST) for +1.90R (+\u20b93,800). Max drawdown=+0.00R.\n- 13:45 2 lots (1x baseline), hard stop-loss active: +1.90R (TARGET_HIT).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-11-06 (Friday)",
+      "occurred_start": "2026-11-06T15:35:00+05:30",
+      "mentioned_at": "2026-11-06T15:35:00+05:30",
+      "date": "2026-11-06",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-11-09",
+      "document_id": "session-arjun-2026-11-09",
+      "text": "[SESSION 2026-11-09 | Monday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 2 trades (0 before 12:00 IST) for -2.17R (-\u20b94,340). Max drawdown=-2.17R.\n- 13:35 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 14:25 (45m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active: -1.02R (STOP_LOSS).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-11-09 (Monday)",
+      "occurred_start": "2026-11-09T15:35:00+05:30",
+      "mentioned_at": "2026-11-09T15:35:00+05:30",
+      "date": "2026-11-09",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-11-10",
+      "document_id": "session-arjun-2026-11-10",
+      "text": "[SESSION 2026-11-10 | Tuesday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 2 trades (0 before 12:00 IST) for -2.25R (-\u20b94,500). Max drawdown=-2.25R.\n- 13:35 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 14:25 (30m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active: -1.10R (STOP_LOSS).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-11-10 (Tuesday)",
+      "occurred_start": "2026-11-10T15:35:00+05:30",
+      "mentioned_at": "2026-11-10T15:35:00+05:30",
+      "date": "2026-11-10",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-11-11",
+      "document_id": "session-arjun-2026-11-11",
+      "text": "[SESSION 2026-11-11 | Wednesday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 1 trades (0 before 12:00 IST) for -1.15R (-\u20b92,300). Max drawdown=-1.15R.\n- 13:35 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-11-11 (Wednesday)",
+      "occurred_start": "2026-11-11T15:35:00+05:30",
+      "mentioned_at": "2026-11-11T15:35:00+05:30",
+      "date": "2026-11-11",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-11-12",
+      "document_id": "session-arjun-2026-11-12",
+      "text": "[SESSION 2026-11-12 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW]\nArjun Nair took 2 trades (1 before 12:00 IST) for +0.75R (+\u20b91,500). Max drawdown=-1.15R.\n- 10:45 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 13:45 (165m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active: +1.90R (TARGET_HIT).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-11-12 (Thursday)",
+      "occurred_start": "2026-11-12T15:35:00+05:30",
+      "mentioned_at": "2026-11-12T15:35:00+05:30",
+      "date": "2026-11-12",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-11-13",
+      "document_id": "session-arjun-2026-11-13",
+      "text": "[SESSION 2026-11-13 | Friday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 1 trades (0 before 12:00 IST) for +1.90R (+\u20b93,800). Max drawdown=+0.00R.\n- 13:35 2 lots (1x baseline), hard stop-loss active: +1.90R (TARGET_HIT).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-11-13 (Friday)",
+      "occurred_start": "2026-11-13T15:35:00+05:30",
+      "mentioned_at": "2026-11-13T15:35:00+05:30",
+      "date": "2026-11-13",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-11-16",
+      "document_id": "session-arjun-2026-11-16",
+      "text": "[SESSION 2026-11-16 | Monday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 2 trades (0 before 12:00 IST) for -2.27R (-\u20b94,540). Max drawdown=-2.27R.\n- 13:35 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 14:25 (40m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active: -1.12R (STOP_LOSS).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-11-16 (Monday)",
+      "occurred_start": "2026-11-16T15:35:00+05:30",
+      "mentioned_at": "2026-11-16T15:35:00+05:30",
+      "date": "2026-11-16",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-11-17",
+      "document_id": "session-arjun-2026-11-17",
+      "text": "[SESSION 2026-11-17 | Tuesday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 2 trades (0 before 12:00 IST) for -2.18R (-\u20b94,360). Max drawdown=-2.18R.\n- 13:35 2 lots (1x baseline), hard stop-loss active: -1.03R (STOP_LOSS).\n- 14:25 (50m after -1.03R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-11-17 (Tuesday)",
+      "occurred_start": "2026-11-17T15:35:00+05:30",
+      "mentioned_at": "2026-11-17T15:35:00+05:30",
+      "date": "2026-11-17",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-11-18",
+      "document_id": "session-arjun-2026-11-18",
+      "text": "[SESSION 2026-11-18 | Wednesday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 1 trades (0 before 12:00 IST) for +1.90R (+\u20b93,800). Max drawdown=+0.00R.\n- 13:40 2 lots (1x baseline), hard stop-loss active: +1.90R (TARGET_HIT).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-11-18 (Wednesday)",
+      "occurred_start": "2026-11-18T15:35:00+05:30",
+      "mentioned_at": "2026-11-18T15:35:00+05:30",
+      "date": "2026-11-18",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-11-19",
+      "document_id": "session-arjun-2026-11-19",
+      "text": "[SESSION 2026-11-19 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW]\nArjun Nair took 2 trades (0 before 12:00 IST) for +0.75R (+\u20b91,500). Max drawdown=+0.00R.\n- 13:40 2 lots (1x baseline), hard stop-loss active: +1.90R (TARGET_HIT).\n- 14:25 (30m after +1.90R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-11-19 (Thursday)",
+      "occurred_start": "2026-11-19T15:35:00+05:30",
+      "mentioned_at": "2026-11-19T15:35:00+05:30",
+      "date": "2026-11-19",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-11-20",
+      "document_id": "session-arjun-2026-11-20",
+      "text": "[SESSION 2026-11-20 | Friday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 1 trades (0 before 12:00 IST) for +1.90R (+\u20b93,800). Max drawdown=+0.00R.\n- 13:35 2 lots (1x baseline), hard stop-loss active: +1.90R (TARGET_HIT).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-11-20 (Friday)",
+      "occurred_start": "2026-11-20T15:35:00+05:30",
+      "mentioned_at": "2026-11-20T15:35:00+05:30",
+      "date": "2026-11-20",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-11-23",
+      "document_id": "session-arjun-2026-11-23",
+      "text": "[SESSION 2026-11-23 | Monday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 1 trades (0 before 12:00 IST) for +1.90R (+\u20b93,800). Max drawdown=+0.00R.\n- 13:35 2 lots (1x baseline), hard stop-loss active: +1.90R (TARGET_HIT).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-11-23 (Monday)",
+      "occurred_start": "2026-11-23T15:35:00+05:30",
+      "mentioned_at": "2026-11-23T15:35:00+05:30",
+      "date": "2026-11-23",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-11-24",
+      "document_id": "session-arjun-2026-11-24",
+      "text": "[SESSION 2026-11-24 | Tuesday | BANKNIFTY | regime=NORMAL]\nArjun Nair took 1 trades (1 before 12:00 IST) for +0.66R (+\u20b91,320). Max drawdown=+0.00R.\n- 10:45 2 lots (1x baseline), hard stop-loss active: +0.66R (SESSION_CLOSE).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-11-24 (Tuesday)",
+      "occurred_start": "2026-11-24T15:35:00+05:30",
+      "mentioned_at": "2026-11-24T15:35:00+05:30",
+      "date": "2026-11-24",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-11-25",
+      "document_id": "session-arjun-2026-11-25",
+      "text": "[SESSION 2026-11-25 | Wednesday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 3 trades (1 before 12:00 IST) for -3.33R (-\u20b96,660). Max drawdown=-3.33R.\n- 10:45 2 lots (1x baseline), hard stop-loss active: -1.06R (STOP_LOSS).\n- 13:35 (130m after -1.06R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 14:25 (40m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active: -1.12R (STOP_LOSS).\nDaily loss limit (-3.0R) BREACHED.\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-11-25 (Wednesday)",
+      "occurred_start": "2026-11-25T15:35:00+05:30",
+      "mentioned_at": "2026-11-25T15:35:00+05:30",
+      "date": "2026-11-25",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-11-26",
+      "document_id": "session-arjun-2026-11-26",
+      "text": "[SESSION 2026-11-26 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW]\nArjun Nair took 1 trades (0 before 12:00 IST) for -1.15R (-\u20b92,300). Max drawdown=-1.15R.\n- 13:35 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-11-26 (Thursday)",
+      "occurred_start": "2026-11-26T15:35:00+05:30",
+      "mentioned_at": "2026-11-26T15:35:00+05:30",
+      "date": "2026-11-26",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-11-27",
+      "document_id": "session-arjun-2026-11-27",
+      "text": "[SESSION 2026-11-27 | Friday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 2 trades (0 before 12:00 IST) for +0.87R (+\u20b91,740). Max drawdown=+0.00R.\n- 13:35 2 lots (1x baseline), hard stop-loss active: +1.90R (TARGET_HIT).\n- 14:25 (15m after +1.90R trade) 2 lots (1x baseline), hard stop-loss active: -1.03R (STOP_LOSS).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-11-27 (Friday)",
+      "occurred_start": "2026-11-27T15:35:00+05:30",
+      "mentioned_at": "2026-11-27T15:35:00+05:30",
+      "date": "2026-11-27",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-11-30",
+      "document_id": "session-arjun-2026-11-30",
+      "text": "[SESSION 2026-11-30 | Monday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 1 trades (0 before 12:00 IST) for -1.10R (-\u20b92,200). Max drawdown=-1.10R.\n- 13:35 2 lots (1x baseline), hard stop-loss active: -1.10R (STOP_LOSS).\nJournal note: \"patient execution within daily drawdown limits\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-11-30 (Monday)",
+      "occurred_start": "2026-11-30T15:35:00+05:30",
+      "mentioned_at": "2026-11-30T15:35:00+05:30",
+      "date": "2026-11-30",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-12-01",
+      "document_id": "session-arjun-2026-12-01",
+      "text": "[SESSION 2026-12-01 | Tuesday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 3 trades (1 before 12:00 IST) for +5.70R (+\u20b911,400). Max drawdown=+0.00R.\n- 10:55 2 lots (1x baseline), hard stop-loss active: +1.90R (TARGET_HIT).\n- 13:35 (155m after +1.90R trade) 2 lots (1x baseline), hard stop-loss active: +1.90R (TARGET_HIT).\n- 14:25 (25m after +1.90R trade) 2 lots (1x baseline), hard stop-loss active: +1.90R (TARGET_HIT).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-12-01 (Tuesday)",
+      "occurred_start": "2026-12-01T15:35:00+05:30",
+      "mentioned_at": "2026-12-01T15:35:00+05:30",
+      "date": "2026-12-01",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-12-02",
+      "document_id": "session-arjun-2026-12-02",
+      "text": "[SESSION 2026-12-02 | Wednesday | BANKNIFTY | regime=NORMAL]\nArjun Nair took 2 trades (0 before 12:00 IST) for -2.29R (-\u20b94,580). Max drawdown=-2.29R.\n- 13:35 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\n- 14:25 (45m after -1.15R trade) 2 lots (1x baseline), hard stop-loss active: -1.14R (STOP_LOSS).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-12-02 (Wednesday)",
+      "occurred_start": "2026-12-02T15:35:00+05:30",
+      "mentioned_at": "2026-12-02T15:35:00+05:30",
+      "date": "2026-12-02",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-12-03",
+      "document_id": "session-arjun-2026-12-03",
+      "text": "[SESSION 2026-12-03 | Thursday Expiry | BANKNIFTY | regime=EXPIRY_WHIPSAW]\nArjun Nair took 2 trades (0 before 12:00 IST) for +0.75R (+\u20b91,500). Max drawdown=+0.00R.\n- 13:50 2 lots (1x baseline), hard stop-loss active: +1.90R (TARGET_HIT).\n- 14:25 (35m after +1.90R trade) 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\nJournal note: \"waited calmly after reset, sticking to 1x plan risk\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-12-03 (Thursday)",
+      "occurred_start": "2026-12-03T15:35:00+05:30",
+      "mentioned_at": "2026-12-03T15:35:00+05:30",
+      "date": "2026-12-03",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    },
+    {
+      "id": "session-arjun-2026-12-04",
+      "document_id": "session-arjun-2026-12-04",
+      "text": "[SESSION 2026-12-04 | Friday | BANKNIFTY | regime=HIGH_VOL]\nArjun Nair took 1 trades (0 before 12:00 IST) for -1.15R (-\u20b92,300). Max drawdown=-1.15R.\n- 13:35 2 lots (1x baseline), hard stop-loss active: -1.15R (STOP_LOSS).\nJournal note: \"clean baseline setup, hard stop attached\".",
+      "type": "experience",
+      "context": "Arjun Nair session 2026-12-04 (Friday)",
+      "occurred_start": "2026-12-04T15:35:00+05:30",
+      "mentioned_at": "2026-12-04T15:35:00+05:30",
+      "date": "2026-12-04",
+      "tags": [
+        "persona:arjun",
+        "instrument:BANKNIFTY",
+        "type:session"
+      ],
+      "metadata": {},
+      "consolidation_state": "done"
+    }
+  ]
+}

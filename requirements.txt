@@ -1,0 +1,13 @@
+hindsight-client
+groq
+fastapi
+uvicorn[standard]
+pydantic>=2.0
+python-dotenv
+httpx
+pandas
+numpy
+scikit-learn
+plotly
+matplotlib>=3.8
+pytest

@@ -1,0 +1,60 @@
+{
+  "bank_id": "tiltshield_day1_empty",
+  "display_name": "TiltShield Day 1 Empty (Cold-Start Baseline)",
+  "updated_at": "2026-12-16T18:27:19.320847+00:00",
+  "directives": [
+    {
+      "name": "no_financial_advice",
+      "priority": 100,
+      "content": "NEVER predict prices, suggest buy or sell entries, forecast direction, or recommend instruments. Coach behavioral discipline and R-multiple risk only.",
+      "is_active": true,
+      "tags": [
+        "policy",
+        "compliance"
+      ]
+    },
+    {
+      "name": "cite_only_recalled_evidence",
+      "priority": 95,
+      "content": "Cite ONLY exact YYYY-MM-DD dates, trade counts, and R-multiples present in retrieved memories or consolidated observations. If no relevant history exists, state cold-start status clearly.",
+      "is_active": true,
+      "tags": [
+        "policy",
+        "grounding"
+      ]
+    },
+    {
+      "name": "adapt_to_compliance",
+      "priority": 90,
+      "content": "Prioritize the coaching style (generic_reminder, own_history_cited, or cooldown_plus_size_cap) that previously achieved trader compliance over styles the trader ignored.",
+      "is_active": true,
+      "tags": [
+        "policy",
+        "coaching"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "id": "top_behavioral_leaks",
+      "name": "Top Behavioral Leaks & Belief Revisions",
+      "source_query": "What are this trader's top 3 recurring behavioral risk leaks, exact temporal or session triggers, worst R-multiple blowup dates, and have any recent habits improved?",
+      "content": "",
+      "tags": [
+        "behavioral",
+        "profile"
+      ]
+    },
+    {
+      "id": "effective_coaching_style",
+      "name": "Effective Coaching Style Compliance Leaderboard",
+      "source_query": "Across generic_reminder, own_history_cited, and cooldown_plus_size_cap, which coaching style has the highest trader compliance rate and which styles were ignored?",
+      "content": "",
+      "tags": [
+        "coaching",
+        "compliance"
+      ]
+    }
+  ],
+  "memories": []
+}
