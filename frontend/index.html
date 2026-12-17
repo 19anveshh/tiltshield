@@ -9,6 +9,8 @@
   <script src="/static/vendor/gsap.min.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#mainContent">Skip to workspace</a>
+
   <header class="topbar">
     <div class="brand-wrap">
       <div class="brand-mark" aria-hidden="true">
@@ -33,8 +35,8 @@
         </select>
       </div>
 
-      <div class="ticker-pill" id="tickerPill">
-        <span class="pulse-dot" id="tickerDot"></span>
+      <div class="ticker-pill" id="tickerPill" aria-live="polite">
+        <span class="pulse-dot" id="tickerDot" aria-hidden="true"></span>
         <span id="tickerSymbol" class="mono">BANKNIFTY</span>
         <strong id="tickerPrice" class="mono">--</strong>
         <span id="tickerSource" class="muted mono">loading</span>
@@ -49,32 +51,37 @@
   </header>
 
   <nav class="nav-rail" role="tablist" aria-label="TiltShield Views">
-    <button class="tab-btn" role="tab" aria-selected="true" data-view="view-terminal">
-      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="18" rx="1"/><rect x="13" y="3" width="8" height="18" rx="1"/></svg>
-      Split-Screen Firewall
+    <button type="button" id="tab-terminal" class="tab-btn" role="tab" aria-selected="true" aria-controls="view-terminal" tabindex="0" data-view="view-terminal">
+      <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="18" rx="1"/><rect x="13" y="3" width="8" height="18" rx="1"/></svg>
+      <span>Split-Screen Firewall</span>
     </button>
-    <button class="tab-btn" role="tab" aria-selected="false" data-view="view-memory">
-      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
-      Hindsight Memory Inspector
+    <button type="button" id="tab-memory" class="tab-btn" role="tab" aria-selected="false" aria-controls="view-memory" tabindex="-1" data-view="view-memory">
+      <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+      <span>Hindsight Memory Inspector</span>
     </button>
-    <button class="tab-btn" role="tab" aria-selected="false" data-view="view-eval">
-      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m7 14 4-4 4 3 5-7"/></svg>
-      3-Way Learning Curve
+    <button type="button" id="tab-eval" class="tab-btn" role="tab" aria-selected="false" aria-controls="view-eval" tabindex="-1" data-view="view-eval">
+      <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m7 14 4-4 4 3 5-7"/></svg>
+      <span>3-Way Learning Curve</span>
     </button>
-    <button class="tab-btn" role="tab" aria-selected="false" data-view="view-ledger">
-      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6h13"/><path d="M8 12h13"/><path d="M8 18h13"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg>
-      Intervention Ledger
+    <button type="button" id="tab-ledger" class="tab-btn" role="tab" aria-selected="false" aria-controls="view-ledger" tabindex="-1" data-view="view-ledger">
+      <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6h13"/><path d="M8 12h13"/><path d="M8 18h13"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg>
+      <span>Intervention Ledger</span>
     </button>
-    <button class="tab-btn" role="tab" aria-selected="false" data-view="view-impact">
-      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-      Risk Impact &amp; B2B2C
+    <button type="button" id="tab-impact" class="tab-btn" role="tab" aria-selected="false" aria-controls="view-impact" tabindex="-1" data-view="view-impact">
+      <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+      <span>Risk Impact &amp; B2B2C</span>
     </button>
   </nav>
 
-  <main class="shell">
+  <main id="mainContent" class="shell" tabindex="-1">
+    <div id="systemBanner" class="system-banner" role="alert" hidden>
+      <span id="systemBannerText">Backend unavailable. Check local Uvicorn server on port 8000.</span>
+      <button type="button" id="systemRetryBtn" class="banner-action-btn">Retry Connection</button>
+    </div>
+
     <!-- VIEW 1: Order Ticket + Split-Screen Day 1 vs Day 60 -->
-    <section id="view-terminal" class="view-panel active">
-      <div class="preset-strip" id="presetStrip">
+    <section id="view-terminal" class="view-panel active" role="tabpanel" aria-labelledby="tab-terminal">
+      <div class="preset-strip" id="presetStrip" aria-label="Stage Scenarios">
         <span class="preset-label">Stage Scenarios:</span>
       </div>
 
@@ -86,7 +93,7 @@
             <span id="oneRTag" class="mono muted">1R = &#8377;2,000</span>
           </div>
 
-          <form id="orderForm">
+          <form id="orderForm" novalidate>
             <div class="form-grid">
               <div class="field">
                 <label for="symbolInput">Instrument</label>
@@ -104,11 +111,11 @@
               </div>
               <div class="field">
                 <label for="sizeInput">Proposed Size (<span id="sizeUnitLabel">lots</span>)</label>
-                <input id="sizeInput" type="number" step="0.5" min="0.5" value="4" />
+                <input id="sizeInput" type="number" step="0.5" min="0.5" value="4" required />
               </div>
               <div class="field">
                 <label for="dailyPnlInput">Daily PnL So Far (R)</label>
-                <input id="dailyPnlInput" type="number" step="0.05" value="-2.20" />
+                <input id="dailyPnlInput" type="number" step="0.05" value="-2.20" required />
               </div>
               <div class="field">
                 <label for="minsSinceInput">Min Since Last Trade</label>
@@ -136,12 +143,13 @@
               </div>
               <div class="field">
                 <label for="timestampInput">Timestamp (IST)</label>
-                <input id="timestampInput" type="text" value="2026-12-10T14:15:00+05:30" />
+                <input id="timestampInput" type="text" value="2026-12-10T14:15:00+05:30" required />
               </div>
               <div class="field">
                 <label for="regimeInput">Regime</label>
                 <select id="regimeInput">
                   <option value="NORMAL">NORMAL</option>
+                  <option value="HIGH_VOL">HIGH_VOL</option>
                   <option value="EXPIRY_WHIPSAW">EXPIRY_WHIPSAW</option>
                   <option value="HIGH_VOL_TREND">HIGH_VOL_TREND</option>
                   <option value="OPENING_CHOP">OPENING_CHOP</option>
@@ -159,6 +167,8 @@
               </div>
             </div>
 
+            <div id="formErrorText" class="form-error-msg" role="alert" hidden></div>
+
             <button type="submit" id="runSplitBtn" class="primary-btn">
               Run Day 1 vs. Day 60 Split Check
             </button>
@@ -167,20 +177,48 @@
 
         <!-- Right Column: Split-Screen Comparison -->
         <div class="comparison-column">
+          <!-- Slow-check staged progress (B2) -->
+          <div id="splitProgressBanner" class="progress-banner" role="status" aria-live="polite" hidden>
+            <div class="progress-head">
+              <span id="splitProgressHeadline" class="mono">Evaluating concurrent Day 1 vs. Day 60 firewall check...</span>
+              <span id="splitElapsedTimer" class="timer-pill mono">0.0s</span>
+            </div>
+            <div class="stage-steps" aria-label="Evaluation Progress Stages">
+              <div id="stepRecall" class="stage-chip active"><span class="stage-dot" aria-hidden="true"></span><span>1. Recalling history</span></div>
+              <div id="stepReason" class="stage-chip"><span class="stage-dot" aria-hidden="true"></span><span>2. Reasoning</span></div>
+              <div id="stepValidate" class="stage-chip"><span class="stage-dot" aria-hidden="true"></span><span>3. Validating guards</span></div>
+            </div>
+          </div>
+
+          <!-- Split-check error/timeout notice preserving prior verdict (B2) -->
+          <div id="splitErrorBanner" class="error-banner" role="alert" hidden>
+            <div>
+              <strong id="splitErrorTitle">Split check timed out or failed</strong>
+              <div id="splitErrorDetail" class="muted" style="font-size:0.82rem;">Previous verdict cards remain visible below.</div>
+            </div>
+            <button type="button" id="retrySplitBtn" class="banner-action-btn">Retry Check</button>
+          </div>
+
           <div class="delta-banner">
             <div class="gauge-wrap">
-              <svg class="gauge-svg" viewBox="0 0 80 80" aria-label="Behavioral Tilt Risk Score">
+              <svg class="gauge-svg" viewBox="0 0 80 80" role="img" aria-label="Behavioral Tilt Risk Score">
                 <circle class="gauge-track" cx="40" cy="40" r="32"></circle>
                 <circle id="gaugeFill" class="gauge-fill" cx="40" cy="40" r="32" stroke-dasharray="201.06" stroke-dashoffset="201.06"></circle>
               </svg>
-              <div>
-                <div class="muted" style="font-size:0.74rem; text-transform:uppercase; letter-spacing:0.05em;">Learned Risk Score</div>
-                <div id="gaugeScoreText" class="mono" style="font-size:1.55rem; font-weight:700;">-- / 100</div>
-                <div id="deltaLine" style="font-size:0.86rem; color:var(--sky); margin-top:2px;">Select a preset or run split check</div>
+              <div class="delta-summary-block">
+                <div class="delta-kicker">Learned Risk Score &amp; Delta</div>
+                <div id="gaugeScoreText" class="mono score-readout">-- / 100</div>
+                <div id="deltaLine" class="delta-subtitle">Select a preset or run split check</div>
+                <div id="deltaStrip" class="delta-strip" aria-label="Split-Screen Delta Breakdown">
+                  <span id="deltaDecisionChip" class="delta-chip">Verdict: --</span>
+                  <span id="deltaStyleChip" class="delta-chip">Style: --</span>
+                  <span id="deltaCitesChip" class="delta-chip">Citations: 0</span>
+                  <span id="deltaScoreChip" class="delta-chip">Risk &Delta;: --</span>
+                </div>
               </div>
             </div>
-            <div class="mono muted" style="font-size:0.78rem;">
-              Daily Limit: <strong style="color:var(--crimson);">-3.0R</strong> &middot; Concurrency: <strong style="color:var(--text-primary);">asyncio.gather()</strong>
+            <div class="mono muted delta-meta">
+              Daily Limit: <strong style="color:var(--crimson-text);">-3.0R</strong> &middot; Concurrency: <strong style="color:var(--text-primary);">asyncio.gather()</strong>
             </div>
           </div>
 
@@ -190,7 +228,7 @@
               <div class="panel-head">
                 <div>
                   <h3 class="panel-title">Day 1 Empty (No Memory)</h3>
-                  <span class="muted mono" style="font-size:0.74rem;">bank: tiltshield_day1_empty</span>
+                  <span class="muted mono card-submeta">bank: tiltshield_day1_empty</span>
                 </div>
                 <span id="day1Pill" class="verdict-pill APPROVE">--</span>
               </div>
@@ -198,13 +236,13 @@
               <div class="metric-row">
                 <div class="mini-stat"><span class="lbl">Max Size</span><span id="day1MaxSize" class="val">--</span></div>
                 <div class="mini-stat"><span class="lbl">Cooldown</span><span id="day1Cooldown" class="val">--</span></div>
-                <div class="mini-stat"><span class="lbl">Style</span><span id="day1Style" class="val">--</span></div>
+                <div class="mini-stat stat-wide"><span class="lbl">Style</span><span id="day1Style" class="val">--</span></div>
               </div>
 
               <div id="day1Message" class="coach-msg">Awaiting check...</div>
 
               <div>
-                <div class="muted" style="font-size:0.74rem; font-weight:600; margin-bottom:6px;">RECALLED EVIDENCE (0 MEMORIES)</div>
+                <div class="section-microhead">RECALLED EVIDENCE (0 MEMORIES)</div>
                 <div id="day1Evidence" class="evidence-list"><div class="evidence-item muted">No personal history citations available on Day 1.</div></div>
               </div>
 
@@ -216,7 +254,7 @@
               <div class="panel-head">
                 <div>
                   <h3 class="panel-title">Day 60 Learned (Hindsight)</h3>
-                  <span id="learnedBankMeta" class="muted mono" style="font-size:0.74rem;">bank: tiltshield_ravi</span>
+                  <span id="learnedBankMeta" class="muted mono card-submeta">bank: tiltshield_ravi</span>
                 </div>
                 <span id="learnedPill" class="verdict-pill APPROVE">--</span>
               </div>
@@ -224,13 +262,13 @@
               <div class="metric-row">
                 <div class="mini-stat"><span class="lbl">Max Size</span><span id="learnedMaxSize" class="val">--</span></div>
                 <div class="mini-stat"><span class="lbl">Cooldown</span><span id="learnedCooldown" class="val">--</span></div>
-                <div class="mini-stat"><span class="lbl">Adaptive Style</span><span id="learnedStyle" class="val" style="color:var(--sky);">--</span></div>
+                <div class="mini-stat stat-wide"><span class="lbl">Adaptive Style</span><span id="learnedStyle" class="val" style="color:var(--sky-text);">--</span></div>
               </div>
 
               <div id="learnedMessage" class="coach-msg">Awaiting check...</div>
 
               <div>
-                <div class="muted" style="font-size:0.74rem; font-weight:600; margin-bottom:6px;">VERIFIED HINDSIGHT EVIDENCE CITATIONS</div>
+                <div class="section-microhead">VERIFIED HINDSIGHT EVIDENCE CITATIONS (SELECT TO INSPECT SOURCE)</div>
                 <div id="learnedEvidence" class="evidence-list"></div>
               </div>
 
@@ -241,8 +279,8 @@
           <!-- Post-Trade Outcome Retain Loop -->
           <div class="retain-bar">
             <div>
-              <strong style="font-size:0.9rem;">Closed-Loop Memory Feedback (`Hindsight.aretain()`)</strong>
-              <div class="muted" style="font-size:0.8rem;">Simulate trader compliance or override to watch Hindsight memory &amp; coaching style compliance update live.</div>
+              <strong style="font-size:0.9rem;">Closed-Loop Memory Feedback (Hindsight.aretain())</strong>
+              <div class="muted" style="font-size:0.82rem;">Simulate trader compliance or override to observe live memory and coaching style adaptation.</div>
             </div>
             <div class="retain-actions">
               <button type="button" id="complyOutcomeBtn" class="btn-comply">Comply &amp; Log Disciplined (-0.45R)</button>
@@ -256,12 +294,12 @@
     </section>
 
     <!-- VIEW 2: Hindsight Memory Inspector -->
-    <section id="view-memory" class="view-panel">
+    <section id="view-memory" class="view-panel" role="tabpanel" aria-labelledby="tab-memory" hidden>
       <div class="kpi-strip">
         <div class="kpi-box"><span class="k-label">Bank Memory Mode</span><span id="memModeVal" class="k-val mono">--</span></div>
         <div class="kpi-box"><span class="k-label">Stored Memory Nodes</span><span id="memNodesVal" class="k-val mono">--</span></div>
         <div class="kpi-box"><span class="k-label">Consolidated Observations</span><span id="memObsVal" class="k-val mono">--</span></div>
-        <div class="kpi-box"><span class="k-label">Learned Best Coaching Style</span><span id="memBestStyleVal" class="k-val mono" style="font-size:1.05rem; color:var(--sky);">--</span></div>
+        <div class="kpi-box"><span class="k-label">Learned Best Coaching Style</span><span id="memBestStyleVal" class="k-val mono" style="font-size:1.02rem; color:var(--sky-text);">--</span></div>
       </div>
 
       <div class="two-col">
@@ -272,7 +310,7 @@
         </div>
 
         <div class="panel-card">
-          <div class="panel-head"><h2 class="panel-title">Longitudinal Belief Revision (60-Day Evolution)</h2></div>
+          <div class="panel-head"><h2 class="panel-title">Longitudinal Behavioral Trend (60-Day Evolution)</h2></div>
           <div id="beliefRevisionChart" class="chart-slot"></div>
           <div class="panel-head" style="margin-top:12px;"><h2 class="panel-title">Hard Hindsight Directives</h2></div>
           <div id="directivesContainer"></div>
@@ -281,39 +319,50 @@
     </section>
 
     <!-- VIEW 3: 3-Way Learning Curve -->
-    <section id="view-eval" class="view-panel">
+    <section id="view-eval" class="view-panel" role="tabpanel" aria-labelledby="tab-eval" hidden>
+      <!-- Dynamic Evaluation Honesty & Provenance Bar (A4) -->
+      <div id="evalProvenanceStrip" class="provenance-bar">
+        <div class="provenance-badges">
+          <span id="evalModeBadge" class="status-badge">Mode: loading...</span>
+          <span id="evalNBadge" class="guard-tag">Scenarios (n): --</span>
+          <span id="evalSeedsBadge" class="guard-tag">Seeds: --</span>
+          <span id="evalSamplingNote" class="guard-tag">Sampling: --</span>
+        </div>
+        <p id="evalDisclaimerText" class="muted provenance-disclaimer">Loading simulation disclaimer from /api/eval/results...</p>
+      </div>
+
       <div class="kpi-strip">
-        <div class="kpi-box"><span class="k-label">Day 60 Hindsight F1</span><span id="evalF1Val" class="k-val mono" style="color:var(--emerald);">--</span></div>
-        <div class="kpi-box"><span class="k-label">Non-Obvious Catch Rate</span><span id="evalNonObvVal" class="k-val mono" style="color:var(--sky);">--</span></div>
-        <div class="kpi-box"><span class="k-label">Hallucination-Free Precision</span><span id="evalCiteVal" class="k-val mono" style="color:var(--emerald);">--</span></div>
-        <div class="kpi-box"><span class="k-label">Simulated R Saved (45 Evals)</span><span id="evalRSavedVal" class="k-val mono" style="color:var(--amber);">--</span></div>
+        <div class="kpi-box"><span class="k-label">Day 60 Hindsight F1</span><span id="evalF1Val" class="k-val mono" style="color:var(--emerald-text);">--</span></div>
+        <div class="kpi-box"><span class="k-label">Non-Obvious Catch Rate</span><span id="evalNonObvVal" class="k-val mono" style="color:var(--sky-text);">--</span></div>
+        <div class="kpi-box"><span class="k-label">Citation Precision</span><span id="evalCiteVal" class="k-val mono" style="color:var(--emerald-text);">--</span></div>
+        <div class="kpi-box"><span id="evalRSavedLabel" class="k-label">Simulated R Saved</span><span id="evalRSavedVal" class="k-val mono" style="color:var(--amber-text);">--</span></div>
       </div>
 
       <div class="two-col">
         <div class="panel-card">
-          <div class="panel-head"><h2 class="panel-title">Intervention F1 Across 0 -> 60 Days (Mean &plusmn; SD)</h2></div>
+          <div class="panel-head"><h2 class="panel-title">Intervention F1 Across 0 -&gt; 60 Days</h2></div>
           <div id="plotlyF1Chart" class="chart-slot"></div>
         </div>
         <div class="panel-card">
-          <div class="panel-head"><h2 class="panel-title">Flaw-Grounded Historical Evidence Rate (%)</h2></div>
+          <div class="panel-head"><h2 class="panel-title">Grounded Historical Evidence Rate (%)</h2></div>
           <div id="plotlyEvidenceChart" class="chart-slot"></div>
         </div>
       </div>
 
       <div class="panel-card" style="margin-top:16px;">
-        <div class="panel-head"><h2 class="panel-title">Day 60 Held-Out Comparison Table (Aggregate Across 3 Traders &times; 3 Seeds)</h2></div>
-        <div style="overflow-x:auto;">
-          <table class="data-table" id="evalSummaryTable">
+        <div class="panel-head"><h2 id="evalTableTitle" class="panel-title">Day 60 Held-Out Comparison Table</h2></div>
+        <div class="table-scroll">
+          <table class="data-table" id="evalSummaryTable" aria-label="Day 60 Evaluation Condition Comparison">
             <thead>
               <tr>
-                <th>Condition</th>
-                <th>F1</th>
-                <th>Action Acc</th>
-                <th>Pattern Acc</th>
-                <th>Non-Obvious Catch</th>
-                <th>Grounded Evidence</th>
-                <th>Style Accuracy</th>
-                <th>Simulated R Saved</th>
+                <th scope="col">Condition</th>
+                <th scope="col">F1</th>
+                <th scope="col">Action Acc</th>
+                <th scope="col">Pattern Acc</th>
+                <th scope="col">Non-Obvious Catch</th>
+                <th scope="col">Grounded Evidence</th>
+                <th scope="col">Style Accuracy</th>
+                <th scope="col">Simulated R Saved</th>
               </tr>
             </thead>
             <tbody></tbody>
@@ -323,10 +372,10 @@
     </section>
 
     <!-- VIEW 4: Intervention Ledger & Coaching Style Adaptation -->
-    <section id="view-ledger" class="view-panel">
+    <section id="view-ledger" class="view-panel" role="tabpanel" aria-labelledby="tab-ledger" hidden>
       <div class="two-col">
         <div class="panel-card">
-          <div class="panel-head"><h2 class="panel-title">Closed-Loop Explore -> Exploit Compliance Curve</h2></div>
+          <div class="panel-head"><h2 class="panel-title">Closed-Loop Explore -&gt; Exploit Compliance Curve</h2></div>
           <div id="plotlyComplianceChart" class="chart-slot"></div>
         </div>
         <div class="panel-card">
@@ -337,15 +386,15 @@
 
       <div class="panel-card" style="margin-top:16px;">
         <div class="panel-head"><h2 class="panel-title">Recent Hindsight Intervention Events (Historical + Live Retained)</h2></div>
-        <div style="overflow-x:auto;">
-          <table class="data-table" id="ledgerTable">
+        <div class="table-scroll">
+          <table class="data-table" id="ledgerTable" aria-label="Recent Hindsight Intervention Ledger">
             <thead>
               <tr>
-                <th>Date</th>
-                <th>Document ID</th>
-                <th>Coaching Style</th>
-                <th>Outcome</th>
-                <th>Retained Summary</th>
+                <th scope="col">Date</th>
+                <th scope="col">Document ID</th>
+                <th scope="col">Coaching Style</th>
+                <th scope="col">Outcome</th>
+                <th scope="col">Retained Summary</th>
               </tr>
             </thead>
             <tbody></tbody>
@@ -355,37 +404,67 @@
     </section>
 
     <!-- VIEW 5: Risk Impact & Commercial B2B2C Case -->
-    <section id="view-impact" class="view-panel">
+    <section id="view-impact" class="view-panel" role="tabpanel" aria-labelledby="tab-impact" hidden>
       <div class="kpi-strip">
-        <div class="kpi-box"><span class="k-label">SEBI FY26 Persistent Loss</span><span class="k-val mono" style="color:var(--crimson);">87.7%</span></div>
-        <div class="kpi-box"><span class="k-label">2-Year Repeat Loss Rate</span><span class="k-val mono" style="color:var(--amber);">90–92%</span></div>
-        <div class="kpi-box"><span class="k-label">5-Year Consistently Profitable</span><span class="k-val mono" style="color:var(--sky);">0.5%</span></div>
-        <div class="kpi-box"><span class="k-label">Target SaaS Pricing</span><span class="k-val mono" style="color:var(--emerald);">$29–$49/mo</span></div>
+        <div class="kpi-box"><span class="k-label">SEBI FY26 Persistent Loss</span><span class="k-val mono" style="color:var(--crimson-text);">87.7%</span></div>
+        <div class="kpi-box"><span class="k-label">2-Year Repeat Loss Rate</span><span class="k-val mono" style="color:var(--amber-text);">90–92%</span></div>
+        <div class="kpi-box"><span class="k-label">5-Year Consistently Profitable</span><span class="k-val mono" style="color:var(--sky-text);">0.5%</span></div>
+        <div class="kpi-box"><span class="k-label">Target SaaS Pricing</span><span class="k-val mono" style="color:var(--emerald-text);">$29–$49/mo</span></div>
       </div>
 
       <div class="two-col">
         <div class="panel-card">
-          <div class="panel-head"><h2 class="panel-title">Why TiltShield Beats Post-Trade Journals &amp; Static Rules</h2></div>
-          <div class="obs-item"><strong>1. Personal Tilt Signature:</strong> Catches Ravi's Thursday expiry afternoon tilt vs. Meera's Friday night 2.5x SOL leverage &amp; post-win euphoria — multi-factor patterns generic threshold rules miss.</div>
+          <div class="panel-head"><h2 class="panel-title">Behavioral Firewall vs. Post-Trade Journals &amp; Static Rules</h2></div>
+          <div class="obs-item"><strong>1. Personal Tilt Telemetry:</strong> <span id="impactSignatureText">Retrieves prior loss-timing, position-size multiplier, and stop-cancellation episodes tailored to the selected trader rather than relying solely on fixed thresholds.</span></div>
           <div class="obs-item"><strong>2. Anti-Hallucination Grounding:</strong> Every cited date is validated programmatically against retrieved Hindsight memories and scrubbed if unverified.</div>
-          <div class="obs-item"><strong>3. Style-Adaptive Compliance Loop:</strong> Learns per-trader compliance rates (e.g., 12.5% generic vs. 72.7% cooldown+size cap on Ravi) and adapts automatically.</div>
-          <div class="obs-item"><strong>4. Belief Revision (Not Static Nagging):</strong> Tracks Arjun cutting morning overtrading by 89.5% from Days 1–30 to Days 31–60 and relaxes unnecessary blocks.</div>
+          <div class="obs-item"><strong>3. Style-Adaptive Compliance Loop:</strong> <span id="impactComplianceDynamic">Loading live intervention compliance rates from /api/memory/...</span></div>
+          <div class="obs-item"><strong>4. Longitudinal Habit Tracking:</strong> <span id="impactTrendDynamic">Loading 60-day morning &amp; flawed-trade window trend from /api/memory/...</span></div>
         </div>
 
         <div class="panel-card">
           <div class="panel-head"><h2 class="panel-title">B2B2C Go-To-Market &amp; Strict Compliance Guardrails</h2></div>
-          <div class="obs-item"><strong>B2C Retail &amp; Prop Challenges ($29–$49/mo):</strong> Pre-trade browser/broker extension + Binance Futures risk copilot helping traders pass evaluation challenges without emotional daily-limit breaches.</div>
-          <div class="obs-item"><strong>B2B Prop Firms &amp; Brokers:</strong> White-label risk gateway enforced before order routing to reduce funded account blowups.</div>
-          <div class="obs-item"><strong>Strict Non-Advisory Scope:</strong> Bank directives + output sanitizers block ticker picks, directional forecasts, or price targets. All savings shown are simulated historical R-multiple counterfactuals.</div>
+          <div class="obs-item"><strong>B2C Retail &amp; Prop Challenges ($29–$49/mo):</strong> Pre-trade browser/broker extension + Binance Futures risk copilot helping traders guard funded evaluation accounts against daily-limit breaches.</div>
+          <div class="obs-item"><strong>B2B Prop Firms &amp; Brokers:</strong> White-label risk gateway enforced before order routing to reduce funded account drawdowns.</div>
+          <div class="obs-item"><strong>Strict Non-Advisory Scope:</strong> Bank directives + output sanitizers block ticker picks, directional forecasts, or price targets. All savings metrics shown are simulated historical R-multiple counterfactuals.</div>
         </div>
       </div>
     </section>
 
     <footer class="disclaimer-footer">
       <span>TiltShield &middot; Pre-Trade Behavioral Firewall Only (Not Investment Advice)</span>
-      <span>All R-multiples &amp; savings metrics are simulated counterfactuals walked on deterministic 5m candles (`seed=42`).</span>
+      <span id="footerDisclaimerText">All R-multiples &amp; savings metrics are simulated counterfactuals walked on deterministic 5m candles (seed=42).</span>
     </footer>
   </main>
+
+  <!-- B3 Slide-over Evidence Citation Source Drawer -->
+  <div id="drawerBackdrop" class="drawer-backdrop" hidden></div>
+  <aside id="citationDrawer" class="citation-drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" tabindex="-1" hidden>
+    <div class="drawer-head">
+      <div>
+        <h2 id="drawerTitle" class="panel-title">Recalled Memory Evidence</h2>
+        <div class="drawer-badges">
+          <span id="drawerDateBadge" class="evidence-date mono">--</span>
+          <span id="drawerVerifyBadge" class="guard-tag">Verified in memory</span>
+          <span id="drawerPatternBadge" class="guard-tag">--</span>
+        </div>
+      </div>
+      <button type="button" id="closeDrawerBtn" class="drawer-close-btn" aria-label="Close evidence drawer">&times;</button>
+    </div>
+    <div class="drawer-body">
+      <div class="drawer-section">
+        <div class="section-microhead">CITATION SUMMARY SHOWN IN VERDICT</div>
+        <div id="drawerCitedSummary" class="obs-item"></div>
+      </div>
+      <div class="drawer-section">
+        <div class="section-microhead">MATCHING RECALLED SOURCE MEMORY TEXT</div>
+        <div id="drawerSourceText" class="coach-msg drawer-source"></div>
+      </div>
+      <div class="drawer-section">
+        <div class="section-microhead">MEMORY METADATA &amp; TAGS</div>
+        <div id="drawerMetaList" class="guard-chips"></div>
+      </div>
+    </div>
+  </aside>
 
   <script src="/static/app.js"></script>
 </body>
